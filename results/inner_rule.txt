@@ -1,0 +1,210 @@
+elliptic 1e-6              full         tolerance 0.03:  10 iterations, rho: largest 0.0311, median 0.0012; largest decrease of D(y_t) relative to the gap 0.0e+00
+elliptic 1e-6              prox         tolerance 0.03:  11 iterations, rho: largest 0.0074, median 0.0009; largest decrease of D(y_t) relative to the gap 0.0e+00
+elliptic 1e-6              prox w1 t10  tolerance 0.03:  11 iterations, rho: largest 0.0120, median 0.0008; largest decrease of D(y_t) relative to the gap 0.0e+00
+elliptic 1e-6              full         tolerance 0.0003:  10 iterations, rho: largest 0.0000, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+elliptic 1e-6              prox         tolerance 0.0003:  11 iterations, rho: largest 0.0000, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+elliptic 1e-6              prox w1 t10  tolerance 0.0003:  11 iterations, rho: largest 0.0001, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+terminal 1e-3              full         tolerance 0.03:  31 iterations, rho: largest 0.0316, median 0.0034; largest decrease of D(y_t) relative to the gap 0.0e+00
+terminal 1e-3              prox         tolerance 0.03:  27 iterations, rho: largest 0.0259, median 0.0015; largest decrease of D(y_t) relative to the gap 0.0e+00
+terminal 1e-3              prox w1 t10  tolerance 0.03:  30 iterations, rho: largest 0.0293, median 0.0013; largest decrease of D(y_t) relative to the gap 0.0e+00
+terminal 1e-3              full         tolerance 0.0003:  31 iterations, rho: largest 0.0003, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+terminal 1e-3              prox         tolerance 0.0003:  27 iterations, rho: largest 0.0002, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+terminal 1e-3              prox w1 t10  tolerance 0.0003:  30 iterations, rho: largest 0.0002, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+cylinder 1e-3              full         tolerance 0.03:  12 iterations, rho: largest 0.0333, median 0.0013; largest decrease of D(y_t) relative to the gap 0.0e+00
+cylinder 1e-3              prox         tolerance 0.03:  11 iterations, rho: largest 0.0271, median 0.0005; largest decrease of D(y_t) relative to the gap 0.0e+00
+cylinder 1e-3              prox w1 t10  tolerance 0.03:  11 iterations, rho: largest 0.0271, median 0.0004; largest decrease of D(y_t) relative to the gap 0.0e+00
+cylinder 1e-3              full         tolerance 0.0003:  12 iterations, rho: largest 0.0003, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+cylinder 1e-3              prox         tolerance 0.0003:  11 iterations, rho: largest 0.0001, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+cylinder 1e-3              prox w1 t10  tolerance 0.0003:  11 iterations, rho: largest 0.0001, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl smooth 1e-02       full         tolerance 0.03:   9 iterations, rho: largest 0.0314, median 0.0044; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl smooth 1e-02       prox         tolerance 0.03:   9 iterations, rho: largest 0.0073, median 0.0022; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl smooth 1e-02       prox w1 t10  tolerance 0.03:   9 iterations, rho: largest 0.0073, median 0.0022; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl smooth 1e-02       full         tolerance 0.0003:   9 iterations, rho: largest 0.0003, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl smooth 1e-02       prox         tolerance 0.0003:   9 iterations, rho: largest 0.0000, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl smooth 1e-02       prox w1 t10  tolerance 0.0003:   9 iterations, rho: largest 0.0000, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl smooth 1e-03       full         tolerance 0.03:  17 iterations, rho: largest 0.0526, median 0.0048; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl smooth 1e-03       prox         tolerance 0.03:  15 iterations, rho: largest 0.0301, median 0.0106; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl smooth 1e-03       prox w1 t10  tolerance 0.03:  15 iterations, rho: largest 0.0251, median 0.0105; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl smooth 1e-03       full         tolerance 0.0003:  17 iterations, rho: largest 0.0004, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl smooth 1e-03       prox         tolerance 0.0003:  15 iterations, rho: largest 0.0001, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl smooth 1e-03       prox w1 t10  tolerance 0.0003:  15 iterations, rho: largest 0.0001, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl smooth 1e-04       full         tolerance 0.03:  31 iterations, rho: largest 0.0309, median 0.0022; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl smooth 1e-04       prox         tolerance 0.03:  28 iterations, rho: largest 0.0445, median 0.0097; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl smooth 1e-04       prox w1 t10  tolerance 0.03:  31 iterations, rho: largest 0.0276, median 0.0013; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl smooth 1e-04       full         tolerance 0.0003:  31 iterations, rho: largest 0.0002, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl smooth 1e-04       prox         tolerance 0.0003:  28 iterations, rho: largest 0.0002, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl smooth 1e-04       prox w1 t10  tolerance 0.0003:  31 iterations, rho: largest 0.0002, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl smooth 1e-05       full         tolerance 0.03:  50 iterations, rho: largest 0.0305, median 0.0035; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl smooth 1e-05       prox         tolerance 0.03:  39 iterations, rho: largest 0.0231, median 0.0045; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl smooth 1e-05       prox w1 t10  tolerance 0.03:  52 iterations, rho: largest 0.0249, median 0.0017; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl smooth 1e-05       full         tolerance 0.0003:  50 iterations, rho: largest 0.0003, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl smooth 1e-05       prox         tolerance 0.0003:  39 iterations, rho: largest 0.0002, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl smooth 1e-05       prox w1 t10  tolerance 0.0003:  54 iterations, rho: largest 0.0002, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl rough 1e-02        full         tolerance 0.03:  12 iterations, rho: largest 0.0295, median 0.0044; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl rough 1e-02        prox         tolerance 0.03:  12 iterations, rho: largest 0.0235, median 0.0056; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl rough 1e-02        prox w1 t10  tolerance 0.03:  12 iterations, rho: largest 0.0235, median 0.0056; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl rough 1e-02        full         tolerance 0.0003:  12 iterations, rho: largest 0.0000, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl rough 1e-02        prox         tolerance 0.0003:  12 iterations, rho: largest 0.0002, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl rough 1e-02        prox w1 t10  tolerance 0.0003:  12 iterations, rho: largest 0.0002, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl rough 1e-03        full         tolerance 0.03:  20 iterations, rho: largest 0.0239, median 0.0023; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl rough 1e-03        prox         tolerance 0.03:  20 iterations, rho: largest 0.0330, median 0.0030; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl rough 1e-03        prox w1 t10  tolerance 0.03:  20 iterations, rho: largest 0.0330, median 0.0030; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl rough 1e-03        full         tolerance 0.0003:  20 iterations, rho: largest 0.0002, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl rough 1e-03        prox         tolerance 0.0003:  20 iterations, rho: largest 0.0002, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl rough 1e-03        prox w1 t10  tolerance 0.0003:  20 iterations, rho: largest 0.0002, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl rough 1e-04        full         tolerance 0.03:  29 iterations, rho: largest 0.0302, median 0.0071; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl rough 1e-04        prox         tolerance 0.03:  27 iterations, rho: largest 0.0352, median 0.0074; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl rough 1e-04        prox w1 t10  tolerance 0.03:  28 iterations, rho: largest 0.0302, median 0.0051; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl rough 1e-04        full         tolerance 0.0003:  29 iterations, rho: largest 0.0003, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl rough 1e-04        prox         tolerance 0.0003:  27 iterations, rho: largest 0.0002, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl rough 1e-04        prox w1 t10  tolerance 0.0003:  28 iterations, rho: largest 0.0002, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl rough 1e-05        full         tolerance 0.03:  53 iterations, rho: largest 0.0333, median 0.0030; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl rough 1e-05        prox         tolerance 0.03:  36 iterations, rho: largest 0.0311, median 0.0142; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl rough 1e-05        prox w1 t10  tolerance 0.03:  41 iterations, rho: largest 0.0311, median 0.0068; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl rough 1e-05        full         tolerance 0.0003:  52 iterations, rho: largest 0.0003, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl rough 1e-05        prox         tolerance 0.0003:  35 iterations, rho: largest 0.0002, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_cyl rough 1e-05        prox w1 t10  tolerance 0.0003:  42 iterations, rho: largest 0.0003, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term smooth 1e-02      full         tolerance 0.03:  14 iterations, rho: largest 0.0334, median 0.0037; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term smooth 1e-02      prox         tolerance 0.03:  14 iterations, rho: largest 0.0272, median 0.0030; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term smooth 1e-02      prox w1 t10  tolerance 0.03:  14 iterations, rho: largest 0.0272, median 0.0030; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term smooth 1e-02      full         tolerance 0.0003:  14 iterations, rho: largest 0.0001, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term smooth 1e-02      prox         tolerance 0.0003:  14 iterations, rho: largest 0.0001, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term smooth 1e-02      prox w1 t10  tolerance 0.0003:  14 iterations, rho: largest 0.0001, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term smooth 1e-03      full         tolerance 0.03:  37 iterations, rho: largest 0.0293, median 0.0007; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term smooth 1e-03      prox         tolerance 0.03:  35 iterations, rho: largest 0.0280, median 0.0019; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term smooth 1e-03      prox w1 t10  tolerance 0.03:  39 iterations, rho: largest 0.0280, median 0.0019; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term smooth 1e-03      full         tolerance 0.0003:  37 iterations, rho: largest 0.0003, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term smooth 1e-03      prox         tolerance 0.0003:  35 iterations, rho: largest 0.0002, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term smooth 1e-03      prox w1 t10  tolerance 0.0003:  39 iterations, rho: largest 0.0002, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term smooth 1e-04      full         tolerance 0.03:  81 iterations, rho: largest 0.0306, median 0.0007; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term smooth 1e-04      prox         tolerance 0.03:  79 iterations, rho: largest 0.0234, median 0.0005; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term smooth 1e-04      prox w1 t10  tolerance 0.03: 123 iterations, rho: largest 0.0273, median 0.0010; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term smooth 1e-04      full         tolerance 0.0003:  81 iterations, rho: largest 0.0003, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term smooth 1e-04      prox         tolerance 0.0003:  79 iterations, rho: largest 0.0003, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term smooth 1e-04      prox w1 t10  tolerance 0.0003: 122 iterations, rho: largest 0.0003, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term smooth 1e-05      full         tolerance 0.03: 167 iterations, rho: largest 0.0300, median 0.0019; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term smooth 1e-05      prox         tolerance 0.03: 166 iterations, rho: largest 0.0291, median 0.0012; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term smooth 1e-05      prox w1 t10  tolerance 0.03: 376 iterations, rho: largest 0.0302, median 0.0012; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term smooth 1e-05      full         tolerance 0.0003: 167 iterations, rho: largest 0.0003, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term smooth 1e-05      prox         tolerance 0.0003: 166 iterations, rho: largest 0.0002, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term smooth 1e-05      prox w1 t10  tolerance 0.0003: 371 iterations, rho: largest 0.0003, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term rough 1e-02       full         tolerance 0.03:   8 iterations, rho: largest 0.0473, median 0.0021; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term rough 1e-02       prox         tolerance 0.03:   8 iterations, rho: largest 0.0079, median 0.0036; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term rough 1e-02       prox w1 t10  tolerance 0.03:   8 iterations, rho: largest 0.0079, median 0.0036; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term rough 1e-02       full         tolerance 0.0003:   8 iterations, rho: largest 0.0002, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term rough 1e-02       prox         tolerance 0.0003:   8 iterations, rho: largest 0.0000, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term rough 1e-02       prox w1 t10  tolerance 0.0003:   8 iterations, rho: largest 0.0000, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term rough 1e-03       full         tolerance 0.03:   9 iterations, rho: largest 0.0293, median 0.0040; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term rough 1e-03       prox         tolerance 0.03:   9 iterations, rho: largest 0.0302, median 0.0002; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term rough 1e-03       prox w1 t10  tolerance 0.03:   9 iterations, rho: largest 0.0345, median 0.0027; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term rough 1e-03       full         tolerance 0.0003:   9 iterations, rho: largest 0.0001, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term rough 1e-03       prox         tolerance 0.0003:   9 iterations, rho: largest 0.0000, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term rough 1e-03       prox w1 t10  tolerance 0.0003:   9 iterations, rho: largest 0.0004, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term rough 1e-04       full         tolerance 0.03:   9 iterations, rho: largest 0.0335, median 0.0109; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term rough 1e-04       prox         tolerance 0.03:   9 iterations, rho: largest 0.0165, median 0.0136; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term rough 1e-04       prox w1 t10  tolerance 0.03:   9 iterations, rho: largest 0.0312, median 0.0136; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term rough 1e-04       full         tolerance 0.0003:   9 iterations, rho: largest 0.0002, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term rough 1e-04       prox         tolerance 0.0003:   9 iterations, rho: largest 0.0000, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term rough 1e-04       prox w1 t10  tolerance 0.0003:   9 iterations, rho: largest 0.0005, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term rough 1e-05       full         tolerance 0.03:   9 iterations, rho: largest 0.0388, median 0.0276; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term rough 1e-05       prox         tolerance 0.03:   9 iterations, rho: largest 0.0346, median 0.0093; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term rough 1e-05       prox w1 t10  tolerance 0.03:   9 iterations, rho: largest 0.0379, median 0.0093; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term rough 1e-05       full         tolerance 0.0003:   9 iterations, rho: largest 0.0004, median 0.0001; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term rough 1e-05       prox         tolerance 0.0003:   9 iterations, rho: largest 0.0002, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_term rough 1e-05       prox w1 t10  tolerance 0.0003:   9 iterations, rho: largest 0.0004, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial smooth 1e-02   full         tolerance 0.03:   8 iterations, rho: largest 0.0165, median 0.0039; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial smooth 1e-02   prox         tolerance 0.03:   8 iterations, rho: largest 0.0036, median 0.0006; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial smooth 1e-02   prox w1 t10  tolerance 0.03:   8 iterations, rho: largest 0.0036, median 0.0006; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial smooth 1e-02   full         tolerance 0.0003:   8 iterations, rho: largest 0.0002, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial smooth 1e-02   prox         tolerance 0.0003:   8 iterations, rho: largest 0.0000, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial smooth 1e-02   prox w1 t10  tolerance 0.0003:   8 iterations, rho: largest 0.0000, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial smooth 1e-03   full         tolerance 0.03:  12 iterations, rho: largest 0.0164, median 0.0027; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial smooth 1e-03   prox         tolerance 0.03:  12 iterations, rho: largest 0.0074, median 0.0025; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial smooth 1e-03   prox w1 t10  tolerance 0.03:  12 iterations, rho: largest 0.0091, median 0.0024; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial smooth 1e-03   full         tolerance 0.0003:  13 iterations, rho: largest 0.0002, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial smooth 1e-03   prox         tolerance 0.0003:  12 iterations, rho: largest 0.0000, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial smooth 1e-03   prox w1 t10  tolerance 0.0003:  12 iterations, rho: largest 0.0000, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial smooth 1e-04   full         tolerance 0.03:  18 iterations, rho: largest 0.0246, median 0.0065; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial smooth 1e-04   prox         tolerance 0.03:  16 iterations, rho: largest 0.0319, median 0.0036; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial smooth 1e-04   prox w1 t10  tolerance 0.03:  16 iterations, rho: largest 0.0285, median 0.0070; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial smooth 1e-04   full         tolerance 0.0003:  18 iterations, rho: largest 0.0003, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial smooth 1e-04   prox         tolerance 0.0003:  16 iterations, rho: largest 0.0001, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial smooth 1e-04   prox w1 t10  tolerance 0.0003:  16 iterations, rho: largest 0.0004, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial smooth 1e-05   full         tolerance 0.03:  28 iterations, rho: largest 0.0471, median 0.0043; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial smooth 1e-05   prox         tolerance 0.03:  24 iterations, rho: largest 0.0380, median 0.0085; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial smooth 1e-05   prox w1 t10  tolerance 0.03:  26 iterations, rho: largest 0.0419, median 0.0019; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial smooth 1e-05   full         tolerance 0.0003:  29 iterations, rho: largest 0.0003, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial smooth 1e-05   prox         tolerance 0.0003:  24 iterations, rho: largest 0.0002, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial smooth 1e-05   prox w1 t10  tolerance 0.0003:  26 iterations, rho: largest 0.0002, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial rough 1e-02    full         tolerance 0.03:  10 iterations, rho: largest 0.0221, median 0.0019; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial rough 1e-02    prox         tolerance 0.03:  10 iterations, rho: largest 0.0173, median 0.0005; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial rough 1e-02    prox w1 t10  tolerance 0.03:  10 iterations, rho: largest 0.0173, median 0.0005; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial rough 1e-02    full         tolerance 0.0003:  10 iterations, rho: largest 0.0004, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial rough 1e-02    prox         tolerance 0.0003:  10 iterations, rho: largest 0.0003, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial rough 1e-02    prox w1 t10  tolerance 0.0003:  10 iterations, rho: largest 0.0003, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial rough 1e-03    full         tolerance 0.03:  18 iterations, rho: largest 0.0173, median 0.0029; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial rough 1e-03    prox         tolerance 0.03:  17 iterations, rho: largest 0.0367, median 0.0007; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial rough 1e-03    prox w1 t10  tolerance 0.03:  17 iterations, rho: largest 0.0367, median 0.0007; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial rough 1e-03    full         tolerance 0.0003:  18 iterations, rho: largest 0.0002, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial rough 1e-03    prox         tolerance 0.0003:  17 iterations, rho: largest 0.0004, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial rough 1e-03    prox w1 t10  tolerance 0.0003:  17 iterations, rho: largest 0.0001, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial rough 1e-04    full         tolerance 0.03:  29 iterations, rho: largest 0.0324, median 0.0032; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial rough 1e-04    prox         tolerance 0.03:  26 iterations, rho: largest 0.0339, median 0.0097; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial rough 1e-04    prox w1 t10  tolerance 0.03:  28 iterations, rho: largest 0.0339, median 0.0021; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial rough 1e-04    full         tolerance 0.0003:  29 iterations, rho: largest 0.0002, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial rough 1e-04    prox         tolerance 0.0003:  26 iterations, rho: largest 0.0003, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial rough 1e-04    prox w1 t10  tolerance 0.0003:  28 iterations, rho: largest 0.0002, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial rough 1e-05    full         tolerance 0.03:  50 iterations, rho: largest 0.0332, median 0.0050; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial rough 1e-05    prox         tolerance 0.03:  42 iterations, rho: largest 0.0326, median 0.0013; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial rough 1e-05    prox w1 t10  tolerance 0.03:  58 iterations, rho: largest 0.0326, median 0.0004; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial rough 1e-05    full         tolerance 0.0003:  50 iterations, rho: largest 0.0002, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial rough 1e-05    prox         tolerance 0.0003:  42 iterations, rho: largest 0.0003, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_partial rough 1e-05    prox w1 t10  tolerance 0.0003:  57 iterations, rho: largest 0.0003, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry smooth 1e-02      full         tolerance 0.03:  20 iterations, rho: largest 0.0305, median 0.0014; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry smooth 1e-02      prox         tolerance 0.03:  17 iterations, rho: largest 0.0038, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry smooth 1e-02      prox w1 t10  tolerance 0.03:  17 iterations, rho: largest 0.0038, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry smooth 1e-02      full         tolerance 0.0003:  20 iterations, rho: largest 0.0000, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry smooth 1e-02      prox         tolerance 0.0003:  17 iterations, rho: largest 0.0000, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry smooth 1e-02      prox w1 t10  tolerance 0.0003:  17 iterations, rho: largest 0.0000, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry smooth 1e-03      full         tolerance 0.03:  42 iterations, rho: largest 0.0239, median 0.0007; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry smooth 1e-03      prox         tolerance 0.03:  31 iterations, rho: largest 0.0282, median 0.0019; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry smooth 1e-03      prox w1 t10  tolerance 0.03:  35 iterations, rho: largest 0.0282, median 0.0004; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry smooth 1e-03      full         tolerance 0.0003:  42 iterations, rho: largest 0.0003, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry smooth 1e-03      prox         tolerance 0.0003:  31 iterations, rho: largest 0.0003, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry smooth 1e-03      prox w1 t10  tolerance 0.0003:  35 iterations, rho: largest 0.0003, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry smooth 1e-04      full         tolerance 0.03:  79 iterations, rho: largest 0.0299, median 0.0017; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry smooth 1e-04      prox         tolerance 0.03:  48 iterations, rho: largest 0.0345, median 0.0010; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry smooth 1e-04      prox w1 t10  tolerance 0.03:  67 iterations, rho: largest 0.0345, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry smooth 1e-04      full         tolerance 0.0003:  79 iterations, rho: largest 0.0001, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry smooth 1e-04      prox         tolerance 0.0003:  48 iterations, rho: largest 0.0002, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry smooth 1e-04      prox w1 t10  tolerance 0.0003:  68 iterations, rho: largest 0.0003, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry smooth 1e-05      full         tolerance 0.03: 145 iterations, rho: largest 0.0310, median 0.0027; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry smooth 1e-05      prox         tolerance 0.03:  67 iterations, rho: largest 0.0262, median 0.0057; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry smooth 1e-05      prox w1 t10  tolerance 0.03: 122 iterations, rho: largest 0.0251, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry smooth 1e-05      full         tolerance 0.0003: 144 iterations, rho: largest 0.0003, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry smooth 1e-05      prox         tolerance 0.0003:  67 iterations, rho: largest 0.0003, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry smooth 1e-05      prox w1 t10  tolerance 0.0003: 120 iterations, rho: largest 0.0003, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry rough 1e-02       full         tolerance 0.03:  17 iterations, rho: largest 0.0154, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry rough 1e-02       prox         tolerance 0.03:  17 iterations, rho: largest 0.0035, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry rough 1e-02       prox w1 t10  tolerance 0.03:  17 iterations, rho: largest 0.0056, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry rough 1e-02       full         tolerance 0.0003:  17 iterations, rho: largest 0.0003, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry rough 1e-02       prox         tolerance 0.0003:  17 iterations, rho: largest 0.0003, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry rough 1e-02       prox w1 t10  tolerance 0.0003:  17 iterations, rho: largest 0.0003, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry rough 1e-03       full         tolerance 0.03:  41 iterations, rho: largest 0.0329, median 0.0010; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry rough 1e-03       prox         tolerance 0.03:  34 iterations, rho: largest 0.0318, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry rough 1e-03       prox w1 t10  tolerance 0.03:  40 iterations, rho: largest 0.0324, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry rough 1e-03       full         tolerance 0.0003:  41 iterations, rho: largest 0.0001, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry rough 1e-03       prox         tolerance 0.0003:  34 iterations, rho: largest 0.0003, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry rough 1e-03       prox w1 t10  tolerance 0.0003:  40 iterations, rho: largest 0.0002, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry rough 1e-04       full         tolerance 0.03:  84 iterations, rho: largest 0.0335, median 0.0010; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry rough 1e-04       prox         tolerance 0.03:  69 iterations, rho: largest 0.0287, median 0.0004; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry rough 1e-04       prox w1 t10  tolerance 0.03: 130 iterations, rho: largest 0.0291, median 0.0006; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry rough 1e-04       full         tolerance 0.0003:  84 iterations, rho: largest 0.0003, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry rough 1e-04       prox         tolerance 0.0003:  69 iterations, rho: largest 0.0003, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry rough 1e-04       prox w1 t10  tolerance 0.0003: 132 iterations, rho: largest 0.0003, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry rough 1e-05       full         tolerance 0.03: 157 iterations, rho: largest 0.0352, median 0.0020; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry rough 1e-05       prox         tolerance 0.03:  92 iterations, rho: largest 0.0328, median 0.0018; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry rough 1e-05       prox w1 t10  tolerance 0.03: 307 iterations, rho: largest 0.0344, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry rough 1e-05       full         tolerance 0.0003: 157 iterations, rho: largest 0.0003, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry rough 1e-05       prox         tolerance 0.0003:  92 iterations, rho: largest 0.0003, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00
+par_bdry rough 1e-05       prox w1 t10  tolerance 0.0003: 304 iterations, rho: largest 0.0002, median 0.0000; largest decrease of D(y_t) relative to the gap 0.0e+00

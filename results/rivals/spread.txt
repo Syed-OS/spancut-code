@@ -1,0 +1,12 @@
+35 problems                    true 1e-2  L-BFGS-B m=100 unscaled      mean 1.34  smallest 0.55  quartiles 1.12 1.39 1.62  largest 2.17  below 1: 4 of 35
+35 problems                    true 1e-4  L-BFGS-B m=100 unscaled      mean 1.41  smallest 0.84  quartiles 1.19 1.36 1.64  largest 3.58  below 1: 5 of 35
+35 problems                    true 1e-6  L-BFGS-B m=100 unscaled      mean 1.58  smallest 0.89  quartiles 1.27 1.43 1.75  largest 7.56  below 1: 2 of 35
+35 problems                    gap  1e-2  L-BFGS-B m=100 unscaled      mean 1.53  smallest 1.08  quartiles 1.33 1.50 1.62  largest 3.25  below 1: 0 of 35
+35 problems                    gap  1e-4  L-BFGS-B m=100 unscaled      mean 1.68  smallest 1.12  quartiles 1.42 1.56 1.92  largest 5.36  below 1: 0 of 35
+35 problems                    gap  1e-6  L-BFGS dual full one         mean 1.66  smallest 1.11  quartiles 1.33 1.54 1.97  largest 4.19  below 1: 0 of 35
+32 problems of the validation  true 1e-2  L-BFGS dual full bb scaled   mean 1.43  smallest 0.50  quartiles 1.00 1.42 1.86  largest 8.50  below 1: 6 of 32
+32 problems of the validation  true 1e-4  L-BFGS dual full bb scaled   mean 1.44  smallest 0.50  quartiles 1.07 1.31 1.85  largest 4.45  below 1: 6 of 32
+32 problems of the validation  true 1e-6  L-BFGS dual full bb scaled   mean 1.45  smallest 0.50  quartiles 1.17 1.40 1.77  largest 3.83  below 1: 6 of 32
+32 problems of the validation  gap  1e-2  L-BFGS dual full bb scaled   mean 1.48  smallest 0.75  quartiles 1.10 1.29 1.82  largest 5.83  below 1: 3 of 32
+32 problems of the validation  gap  1e-4  L-BFGS dual full bb scaled   mean 1.54  smallest 1.00  quartiles 1.17 1.39 1.80  largest 4.33  below 1: 0 of 32
+32 problems of the validation  gap  1e-6  L-BFGS dual full one         mean 1.48  smallest 1.00  quartiles 1.31 1.40 1.67  largest 4.48  below 1: 0 of 32

@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spancut"
+version = "1.0.0"
+description = "Certified subspace method for min 1/2|Gx-b|^2 + r(x) when products with G are expensive"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Syed Mahir Ahamed" }]
+dependencies = ["numpy>=1.26", "scipy>=1.11"]
+
+[project.optional-dependencies]
+compare = ["numba"]
+paper = ["matplotlib"]
+test = ["pytest", "cvxpy", "clarabel", "numba"]
+
+[project.urls]
+Repository = "https://github.com/Syed-OS/spancut-code"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

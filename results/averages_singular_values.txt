@@ -1,0 +1,6 @@
+par_cyl   w 0  thirteen largest singular values: 0.5506 0.4446 0.4446 0.3688 0.3303 0.3303 0.2837 0.2837 0.2385 0.2385 0.2282 0.2118 0.2118
+par_cyl   w 1  thirteen largest singular values: 2.378 1.762 1.762 1.397 1.367 1.364 1.146 1.146 0.9801 0.3135 0.3135 0.3132 0.2966
+par_cyl   w 10000  thirteen largest singular values: 232.8 172.7 172.7 137.2 134.5 134.2 113 113 96.88 0.3172 0.3171 0.3171 0.2994
+par_bdry  w 0  thirteen largest singular values: 1.265 1.057 0.622 0.5909 0.5623 0.5529 0.48 0.3968 0.3944 0.3859 0.3819 0.3568 0.3299
+par_bdry  w 1  thirteen largest singular values: 5.597 4.373 2.423 2.289 1.858 1.265 1.253 0.8398 0.7577 0.5945 0.5181 0.4748 0.4488
+par_bdry  w 10000  thirteen largest singular values: 548.4 428.9 237.7 224.8 181.5 124.2 123.3 57.73 14.49 0.7667 0.528 0.5205 0.475

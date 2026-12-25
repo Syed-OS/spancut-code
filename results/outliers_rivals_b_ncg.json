@@ -1,0 +1,30 @@
+[
+ {
+  "k": 5,
+  "factor": 1000.0,
+  "Algorithm 1, full memory": 84.0,
+  "nonlinear CG": 1000.0,
+  "nonlinear CG setting": "{'beta': 'hybrid', 'scaled': False}"
+ },
+ {
+  "k": 10,
+  "factor": 1000.0,
+  "Algorithm 1, full memory": 94.0,
+  "nonlinear CG": 970.0,
+  "nonlinear CG setting": "{'beta': 'hybrid', 'scaled': True}"
+ },
+ {
+  "k": 20,
+  "factor": 1000.0,
+  "Algorithm 1, full memory": 110.0,
+  "nonlinear CG": 1462.0,
+  "nonlinear CG setting": "{'beta': 'hybrid', 'scaled': True}"
+ },
+ {
+  "k": 40,
+  "factor": 1000.0,
+  "Algorithm 1, full memory": 146.0,
+  "nonlinear CG": 2252.0,
+  "nonlinear CG setting": "{'beta': 'hybrid', 'scaled': True}"
+ }
+]

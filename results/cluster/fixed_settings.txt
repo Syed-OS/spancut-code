@@ -1,0 +1,146 @@
+table   16  best                               Newton best   1.80  9/ 4/ 3 (0) |  1.46  9/ 5/ 2 (0) |  1.12  8/ 3/ 5 (0)
+table   16  spancut X w0 t0                    Newton best   0.92  7/ 1/ 8 (0) |  0.82  4/ 3/ 9 (0) |  0.73  1/ 5/10 (0)
+table   16  spancut X w0 t0 prox               Newton best   1.04  6/ 3/ 7 (0) |  1.01  5/ 5/ 6 (0) |  0.80  4/ 2/10 (0)
+table   16  spancut twolevel ml.5 nested alt   Newton best   1.43  9/ 4/ 3 (0) |  0.95  6/ 4/ 6 (0) |  0.74  6/ 3/ 7 (0)
+table   16  spancut X w0 t0 prox               Newton kind   1.30  8/ 2/ 6 (0) |  1.24  6/ 6/ 4 (0) |  0.97  7/ 2/ 7 (1)
+table   16  spancut X w0 t0 prox               Newton one    1.77 10/ 1/ 5 (2) |  1.85 10/ 1/ 5 (3) |  1.72 11/ 1/ 4 (3)
+nobdry  13  best                               Newton best   1.38  6/ 4/ 3 (0) |  1.21  6/ 5/ 2 (0) |  0.98  5/ 3/ 5 (0)
+nobdry  13  spancut X w0 t0 prox               Newton best   0.72  3/ 3/ 7 (0) |  0.78  3/ 4/ 6 (0) |  0.66  1/ 2/10 (0)
+coarse  14  best                               Newton best   1.75 10/ 2/ 2 (0) |  1.68 11/ 1/ 2 (0) |  1.33  7/ 4/ 3 (0)
+fine    14  best                               Newton best   1.12  5/ 1/ 8 (0) |  1.38  7/ 2/ 5 (0) |  1.17  5/ 4/ 5 (0)
+fine    14  spancut X w0 t0 prox               Newton best   0.49  2/ 0/12 (0) |  0.79  6/ 1/ 7 (0) |  0.69  5/ 0/ 9 (0)
+fine    14  spancut X nested prox              Newton best   0.92  4/ 2/ 8 (0) |  1.08  5/ 3/ 6 (0) |  0.82  5/ 0/ 9 (0)
+fine    14  spancut X nested prox              Newton kind   0.98  5/ 1/ 8 (0) |  1.44  7/ 4/ 3 (0) |  0.98  5/ 3/ 6 (1)
+cube     8  span-alt                           Newton best   1.71  6/ 2/ 0 (0) |  0.91  2/ 2/ 4 (0) |  0.91  3/ 1/ 4 (0)
+nobdry  13  spancut X w0 t0                    Newton best   0.76  5/ 1/ 7 (0) |  0.76  3/ 2/ 8 (0) |  0.69  1/ 2/10 (0)
+nobdry  13  spancut X nested prox              Newton best   0.88  4/ 2/ 7 (0) |  0.84  3/ 2/ 8 (0) |  0.68  1/ 3/ 9 (0)
+nobdry  13  spancut twolevel ml.5 nested alt   Newton best   1.23  6/ 4/ 3 (0) |  0.90  5/ 2/ 6 (0) |  0.72  5/ 3/ 5 (0)
+
+other settings
+table   16  spancut X w0 t0                    Newton best   0.92  7/ 1/ 8 (0) |  0.82  4/ 3/ 9 (0) |  0.73  1/ 5/10 (0)
+table   16  spancut X w0 t0                    Newton kind   1.15 10/ 0/ 6 (0) |  1.00  5/ 5/ 6 (0) |  0.89  5/ 5/ 6 (1)
+table   16  spancut X w0 t0                    Newton one    1.67 10/ 0/ 6 (2) |  1.79  9/ 2/ 5 (3) |  1.81 11/ 3/ 2 (3)
+table   16  spancut X w0 t0 prox               Newton best   1.04  6/ 3/ 7 (0) |  1.01  5/ 5/ 6 (0) |  0.80  4/ 2/10 (0)
+table   16  spancut X w0 t0 prox               Newton kind   1.30  8/ 2/ 6 (0) |  1.24  6/ 6/ 4 (0) |  0.97  7/ 2/ 7 (1)
+table   16  spancut X w0 t0 prox               Newton one    1.77 10/ 1/ 5 (2) |  1.85 10/ 1/ 5 (3) |  1.72 11/ 1/ 4 (3)
+table   16  spancut X nested prox              Newton best   1.20  7/ 2/ 7 (0) |  1.02  6/ 2/ 8 (0) |  0.79  4/ 3/ 9 (0)
+table   16  spancut X nested prox              Newton kind   1.51  9/ 1/ 6 (0) |  1.25  6/ 4/ 6 (0) |  0.96  7/ 3/ 6 (1)
+table   16  spancut X nested prox              Newton one    2.14 11/ 1/ 4 (2) |  2.02 11/ 2/ 3 (3) |  1.78 11/ 3/ 2 (3)
+table   16  spancut X w5 t10 prox              Newton best   1.05  7/ 2/ 7 (0) |  1.02  5/ 5/ 6 (0) |  0.79  3/ 4/ 9 (0)
+table   16  spancut X w5 t10 prox              Newton kind   1.32  9/ 1/ 6 (0) |  1.25  5/ 7/ 4 (0) |  0.97  6/ 3/ 7 (1)
+table   16  spancut X w5 t10 prox              Newton one    1.78 10/ 1/ 5 (2) |  1.88 10/ 1/ 5 (3) |  1.74 11/ 1/ 4 (3)
+table   16  spancut twolevel ml.5 nested alt   Newton best   1.43  9/ 4/ 3 (0) |  0.95  6/ 4/ 6 (0) |  0.74  6/ 3/ 7 (0)
+table   16  spancut twolevel ml.5 nested alt   Newton kind   1.81 11/ 3/ 2 (0) |  1.16 11/ 1/ 4 (0) |  0.97  9/ 1/ 6 (1)
+table   16  spancut twolevel ml.5 nested alt   Newton one    2.80 13/ 1/ 2 (2) |  2.33 15/ 1/ 0 (3) |  2.14 16/ 0/ 0 (3)
+coarse  14  spancut X w0 t0                    Newton best   1.21  6/ 6/ 2 (0) |  1.14  6/ 5/ 3 (0) |  0.99  5/ 3/ 6 (0)
+coarse  14  spancut X w0 t0                    Newton kind   1.37  7/ 5/ 2 (0) |  1.60 11/ 2/ 1 (0) |  1.27  8/ 4/ 2 (0)
+coarse  14  spancut X w0 t0                    Newton one    3.14 12/ 2/ 0 (1) |  3.11 14/ 0/ 0 (2) |  2.55 14/ 0/ 0 (2)
+coarse  14  spancut X w0 t0 prox               Newton best   1.42  6/ 6/ 2 (0) |  1.41  9/ 2/ 3 (0) |  1.14  5/ 4/ 5 (0)
+coarse  14  spancut X w0 t0 prox               Newton kind   1.61  7/ 5/ 2 (0) |  1.99 12/ 1/ 1 (0) |  1.47  9/ 3/ 2 (0)
+coarse  14  spancut X w0 t0 prox               Newton one    3.46 12/ 2/ 0 (1) |  3.48 14/ 0/ 0 (2) |  2.66 13/ 1/ 0 (2)
+coarse  14  spancut X nested prox              Newton best   0.93  4/ 3/ 7 (0) |  0.96  4/ 5/ 5 (0) |  0.88  3/ 3/ 8 (0)
+coarse  14  spancut X nested prox              Newton kind   1.05  5/ 4/ 5 (0) |  1.36  8/ 5/ 1 (0) |  1.13  5/ 6/ 3 (0)
+coarse  14  spancut X nested prox              Newton one    2.36 11/ 2/ 1 (1) |  2.49 14/ 0/ 0 (2) |  2.09 12/ 2/ 0 (2)
+coarse  14  spancut X w5 t10 prox              Newton best   1.50  9/ 3/ 2 (0) |  1.46  9/ 2/ 3 (0) |  1.13  5/ 4/ 5 (0)
+coarse  14  spancut X w5 t10 prox              Newton kind   1.71  9/ 3/ 2 (0) |  2.06 12/ 1/ 1 (0) |  1.47  9/ 4/ 1 (0)
+coarse  14  spancut X w5 t10 prox              Newton one    3.69 13/ 1/ 0 (1) |  3.58 14/ 0/ 0 (2) |  2.70 14/ 0/ 0 (2)
+coarse  14  spancut twolevel ml.5 nested alt   Newton best   1.16  4/ 6/ 4 (0) |  0.88  4/ 1/ 9 (0) |  0.67  5/ 0/ 9 (0)
+coarse  14  spancut twolevel ml.5 nested alt   Newton kind   1.31  6/ 4/ 4 (0) |  1.24  7/ 1/ 6 (0) |  0.86  7/ 0/ 7 (0)
+coarse  14  spancut twolevel ml.5 nested alt   Newton one    3.22 12/ 2/ 0 (1) |  2.60 14/ 0/ 0 (2) |  1.89 14/ 0/ 0 (2)
+middle  14  spancut X w0 t0                    Newton best   0.93  6/ 1/ 7 (0) |  0.92  4/ 3/ 7 (0) |  0.86  1/ 5/ 8 (0)
+middle  14  spancut X w0 t0                    Newton kind   1.21  9/ 0/ 5 (0) |  1.15  5/ 5/ 4 (0) |  1.06  5/ 5/ 4 (1)
+middle  14  spancut X w0 t0                    Newton one    1.32  8/ 0/ 6 (2) |  1.73  7/ 2/ 5 (2) |  1.74  9/ 3/ 2 (2)
+middle  14  spancut X w0 t0 prox               Newton best   1.02  5/ 3/ 6 (0) |  1.09  5/ 4/ 5 (0) |  0.88  4/ 2/ 8 (0)
+middle  14  spancut X w0 t0 prox               Newton kind   1.33  7/ 2/ 5 (0) |  1.35  6/ 5/ 3 (0) |  1.08  7/ 2/ 5 (1)
+middle  14  spancut X w0 t0 prox               Newton one    1.34  8/ 1/ 5 (2) |  1.77  8/ 1/ 5 (2) |  1.65  9/ 1/ 4 (2)
+middle  14  spancut X nested prox              Newton best   1.26  6/ 2/ 6 (0) |  1.14  6/ 2/ 6 (0) |  0.90  4/ 3/ 7 (0)
+middle  14  spancut X nested prox              Newton kind   1.63  8/ 1/ 5 (0) |  1.42  6/ 4/ 4 (0) |  1.10  7/ 3/ 4 (1)
+middle  14  spancut X nested prox              Newton one    1.75  9/ 1/ 4 (2) |  2.00  9/ 2/ 3 (2) |  1.72  9/ 3/ 2 (2)
+middle  14  spancut X w5 t10 prox              Newton best   1.03  6/ 2/ 6 (0) |  1.10  5/ 4/ 5 (0) |  0.88  3/ 4/ 7 (0)
+middle  14  spancut X w5 t10 prox              Newton kind   1.33  8/ 1/ 5 (0) |  1.37  5/ 6/ 3 (0) |  1.08  6/ 3/ 5 (1)
+middle  14  spancut X w5 t10 prox              Newton one    1.32  8/ 1/ 5 (2) |  1.81  8/ 1/ 5 (2) |  1.67  9/ 1/ 4 (2)
+middle  14  spancut twolevel ml.5 nested alt   Newton best   1.57  8/ 4/ 2 (0) |  1.11  6/ 4/ 4 (0) |  0.90  6/ 3/ 5 (0)
+middle  14  spancut twolevel ml.5 nested alt   Newton kind   2.03 10/ 3/ 1 (0) |  1.38 11/ 1/ 2 (0) |  1.21  9/ 1/ 4 (1)
+middle  14  spancut twolevel ml.5 nested alt   Newton one    2.43 11/ 1/ 2 (2) |  2.32 13/ 1/ 0 (2) |  2.13 14/ 0/ 0 (2)
+fine    14  spancut X w0 t0                    Newton best   0.44  2/ 1/11 (0) |  0.66  4/ 3/ 7 (0) |  0.66  3/ 2/ 9 (0)
+fine    14  spancut X w0 t0                    Newton kind   0.47  2/ 1/11 (0) |  0.88  5/ 3/ 6 (0) |  0.81  4/ 3/ 7 (1)
+fine    14  spancut X w0 t0                    Newton one    0.85  6/ 0/ 8 (1) |  0.89  7/ 1/ 6 (2) |  0.90  6/ 2/ 6 (2)
+fine    14  spancut X w0 t0 prox               Newton best   0.49  2/ 0/12 (0) |  0.79  6/ 1/ 7 (0) |  0.69  5/ 0/ 9 (0)
+fine    14  spancut X w0 t0 prox               Newton kind   0.52  2/ 0/12 (0) |  1.05  7/ 2/ 5 (0) |  0.80  5/ 2/ 7 (1)
+fine    14  spancut X w0 t0 prox               Newton one    0.87  6/ 1/ 7 (1) |  0.95  7/ 1/ 6 (2) |  0.87  6/ 2/ 6 (2)
+fine    14  spancut X nested prox              Newton best   0.92  4/ 2/ 8 (0) |  1.08  5/ 3/ 6 (0) |  0.82  5/ 0/ 9 (0)
+fine    14  spancut X nested prox              Newton kind   0.98  5/ 1/ 8 (0) |  1.44  7/ 4/ 3 (0) |  0.98  5/ 3/ 6 (1)
+fine    14  spancut X nested prox              Newton one    1.71  8/ 2/ 4 (1) |  1.44  9/ 2/ 3 (2) |  1.08  6/ 3/ 5 (2)
+fine    14  spancut X w5 t10 prox              Newton best   0.49  2/ 0/12 (0) |  0.77  6/ 1/ 7 (0) |  0.66  4/ 1/ 9 (0)
+fine    14  spancut X w5 t10 prox              Newton kind   0.52  2/ 0/12 (0) |  1.03  7/ 2/ 5 (0) |  0.77  4/ 3/ 7 (1)
+fine    14  spancut X w5 t10 prox              Newton one    0.86  6/ 1/ 7 (1) |  0.95  7/ 0/ 7 (2) |  0.86  6/ 2/ 6 (2)
+fine    14  spancut twolevel ml.5 nested alt   Newton best   0.96  5/ 1/ 8 (0) |  1.04  6/ 2/ 6 (0) |  1.01  3/ 5/ 6 (0)
+fine    14  spancut twolevel ml.5 nested alt   Newton kind   1.03  6/ 0/ 8 (0) |  1.39  9/ 1/ 4 (0) |  1.31  6/ 5/ 3 (1)
+fine    14  spancut twolevel ml.5 nested alt   Newton one    1.95  9/ 1/ 4 (1) |  1.62 10/ 2/ 2 (2) |  1.57  8/ 5/ 1 (2)
+cube     8  span-two (no bound)                Newton best   1.57  6/ 2/ 0 (0) |  1.11  2/ 2/ 4 (0) |  1.25  4/ 2/ 2 (0)
+cube     8  span                               Newton best   1.44  6/ 1/ 1 (0) |  0.61  0/ 2/ 6 (0) |  0.55  0/ 1/ 7 (0)
+
+chosen Newton variants (number of problems, first grid, rule, gap, kind)
+   16 64 kind 0.01 par3d_cyl : schur-pcg dilu1 eta0.3
+   16 64 kind 0.01 par_bdry : schur-pcg chol1 eta0.1
+   16 64 kind 0.01 par_cyl : schur-pcg dilu1 eta0.3
+   16 64 kind 0.01 par_partial : newton twolevel eta0.3 ml0.5 ctol0.1
+   16 64 kind 0.01 par_term_var : newton twolevel eta0.3 ml0.5 ctol0.1
+   16 64 kind 0.0001 par3d_cyl : schur-pcg dilu1 eta0.3
+   16 64 kind 0.0001 par_bdry : schur-pcg chol1 eta0.1
+   16 64 kind 0.0001 par_cyl : schur-pcg dilu1 eta0.3
+   16 64 kind 0.0001 par_partial : reduced-ssn-cg X eta0.3 nested
+   16 64 kind 0.0001 par_term_var : newton twolevel eta0.3 ml0.5 ctol0.1
+   16 64 kind 1e-06 par3d_cyl : schur-pcg dilu1 eta0.1
+   16 64 kind 1e-06 par_bdry : schur-pcg chol1 eta0.1
+   16 64 kind 1e-06 par_cyl : schur-pcg dilu1 eta0.3
+   16 64 kind 1e-06 par_partial : reduced-ssn-cg X eta0.3 nested
+   16 64 kind 1e-06 par_term_var : newton twolevel eta0.3 ml0.5 ctol0.1
+   16 64 one 0.01 all : newton twolevel eta0.3 ml0.5 ctol0.1
+   16 64 one 0.0001 all : newton twolevel eta0.3 ml0.5 ctol0.1
+   16 64 one 1e-06 all : reduced-ssn-cg X eta0.3 nested
+   14 128 kind 0.01 par_bdry : schur-pcg dilu1 eta0.3
+   14 128 kind 0.01 par_cyl : schur-pcg dilu1 eta0.3
+   14 128 kind 0.01 par_partial : newton twolevel eta0.3 ml0.2 ctol0.1
+   14 128 kind 0.01 par_term_var : newton twolevel eta0.3 ml0.5 ctol0.1
+   14 128 kind 0.0001 par_bdry : schur-pcg hypre1 eta0.3
+   14 128 kind 0.0001 par_cyl : schur-pcg dilu4 eta0.3
+   14 128 kind 0.0001 par_partial : reduced-ssn-cg X eta0.3 nested
+   14 128 kind 0.0001 par_term_var : newton twolevel eta0.3 ml0.5 ctol0.1
+   14 128 kind 1e-06 par_bdry : newton twolevel eta0.3 ml0.5 ctol0.1
+   14 128 kind 1e-06 par_cyl : schur-pcg dilu4 eta0.3
+   14 128 kind 1e-06 par_partial : newton twolevel eta0.3 ml0.5 ctol0.1
+   14 128 kind 1e-06 par_term_var : newton twolevel eta0.3 ml0.5 ctol0.1
+   14 32 kind 0.01 par_bdry : schur-pcg dilu1 eta0.3
+   14 32 kind 0.01 par_cyl : schur-pcg dilu1 eta0.3
+   14 32 kind 0.01 par_partial : newton twolevel eta0.3 ml0.2 ctol0.01
+   14 32 kind 0.01 par_term_var : newton twolevel eta0.3 ml0.5 ctol0.1
+   14 32 kind 0.0001 par_bdry : schur-pcg chol1 eta0.1
+   14 32 kind 0.0001 par_cyl : schur-pcg dilu1 eta0.3 path
+   14 32 kind 0.0001 par_partial : reduced-ssn-cg X eta0.3
+   14 32 kind 0.0001 par_term_var : newton twolevel eta0.3 ml0.5 ctol0.1
+   14 32 kind 1e-06 par_bdry : schur-pcg chol1 eta0.1
+   14 32 kind 1e-06 par_cyl : schur-pcg dilu1 eta0.3 path
+   14 32 kind 1e-06 par_partial : reduced-ssn-cg X eta0.3
+   14 32 kind 1e-06 par_term_var : newton twolevel eta0.3 ml0.5 ctol0.1
+   14 32 one 0.01 all : reduced-ssn-cg X eta0.3
+   14 32 one 0.0001 all : reduced-ssn-cg X eta0.3
+   14 32 one 1e-06 all : reduced-ssn-cg X eta0.3
+   14 64 kind 0.01 par_bdry : schur-pcg chol1 eta0.1
+   14 64 kind 0.01 par_cyl : schur-pcg dilu1 eta0.3
+   14 64 kind 0.01 par_partial : newton twolevel eta0.3 ml0.5 ctol0.1
+   14 64 kind 0.01 par_term_var : newton twolevel eta0.3 ml0.5 ctol0.1
+   14 64 kind 0.0001 par_bdry : schur-pcg chol1 eta0.1
+   14 64 kind 0.0001 par_cyl : schur-pcg dilu1 eta0.3
+   14 64 kind 0.0001 par_partial : reduced-ssn-cg X eta0.3 nested
+   14 64 kind 0.0001 par_term_var : newton twolevel eta0.3 ml0.5 ctol0.1
+   14 64 kind 1e-06 par_bdry : schur-pcg chol1 eta0.1
+   14 64 kind 1e-06 par_cyl : schur-pcg dilu1 eta0.3
+   14 64 kind 1e-06 par_partial : reduced-ssn-cg X eta0.3 nested
+   14 64 kind 1e-06 par_term_var : newton twolevel eta0.3 ml0.5 ctol0.1
+   14 64 one 0.01 all : newton twolevel eta0.3 ml0.5 ctol0.1
+   14 64 one 0.0001 all : newton twolevel eta0.3 ml0.5 ctol0.1
+   14 64 one 1e-06 all : reduced-ssn-cg X eta0.3 nested
+   14 128 one 0.01 all : newton twolevel eta0.3 ml0.5 ctol0.1
+   14 128 one 0.0001 all : newton twolevel eta0.3 ml0.5 ctol0.1
+   14 128 one 1e-06 all : newton twolevel eta0.3 ml0.5 ctol0.1

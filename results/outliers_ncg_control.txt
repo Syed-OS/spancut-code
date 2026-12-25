@@ -1,0 +1,11 @@
+k = 10 outliers of size s; median products of three instances, true relative error 1e-8
+with bounds, about 70 % active   s = 1e0   nonlinear CG     88   Algorithm 1 (certified gap)   72
+with bounds, about 70 % active   s = 1e1   nonlinear CG    456   Algorithm 1 (certified gap)   92
+with bounds, about 70 % active   s = 1e2   nonlinear CG    786   Algorithm 1 (certified gap)   94
+with bounds, about 70 % active   s = 1e3   nonlinear CG    970   Algorithm 1 (certified gap)   94
+with bounds, about 70 % active   s = 1e4   nonlinear CG   1240   Algorithm 1 (certified gap)   94
+without bounds                   s = 1e0   nonlinear CG     21   Algorithm 1 (certified gap)   22
+without bounds                   s = 1e1   nonlinear CG     29   Algorithm 1 (certified gap)   28
+without bounds                   s = 1e2   nonlinear CG     31   Algorithm 1 (certified gap)   30
+without bounds                   s = 1e3   nonlinear CG     35   Algorithm 1 (certified gap)   36
+without bounds                   s = 1e4   nonlinear CG     41   Algorithm 1 (certified gap)   40

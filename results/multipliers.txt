@@ -1,0 +1,8 @@
+par_cyl   mu 1e-03 w 1e+01  cold 46 46 46 46 46 46 = 276   start 46 35 23 15 11 13 = 143   space 46 13 3 3 3 3 = 71   largest violation 5.0e-03 1.8e-04 2.3e-05 2.2e-06 5.3e-06 4.5e-06
+par_cyl   mu 1e-03 w 1e+03  cold 46 46 46 48 46 46 = 278   start 46 25 15 17 17 17 = 137   space 46 3 3 3 3 3 = 61   largest violation 5.2e-05 2.7e-07 3.7e-08 1.2e-07 9.3e-08 3.8e-08
+par_cyl   mu 1e-05 w 1e+01  cold 56 56 58 58 58 58 = 344   start 56 51 29 23 19 11 = 189   space 56 23 5 3 3 3 = 93   largest violation 5.0e-03 1.8e-04 1.8e-05 1.2e-05 4.4e-06 2.9e-06
+par_cyl   mu 1e-05 w 1e+03  cold 64 64 64 64 64 64 = 384   start 64 29 25 19 21 21 = 179   space 64 9 3 3 3 3 = 85   largest violation 5.2e-05 5.8e-08 3.7e-08 1.9e-08 1.2e-08 3.1e-08
+par_bdry  mu 1e-03 w 1e+01  cold 72 72 72 70 70 70 = 426   start 72 63 59 49 45 39 = 327   space 72 27 17 7 5 5 = 133   largest violation 2.0e-02 2.9e-03 1.4e-03 7.1e-04 3.5e-04 1.7e-04
+par_bdry  mu 1e-03 w 1e+03  cold 76 76 76 76 76 76 = 456   start 76 45 27 25 25 25 = 223   space 76 7 3 3 3 3 = 95   largest violation 2.4e-04 9.0e-07 6.0e-07 1.2e-07 2.0e-07 2.6e-07
+par_bdry  mu 1e-05 w 1e+01  cold 134 134 132 132 132 130 = 794   start 134 129 115 97 87 75 = 637   space 134 77 53 35 17 11 = 327   largest violation 2.0e-02 2.9e-03 1.4e-03 7.0e-04 3.5e-04 1.8e-04
+par_bdry  mu 1e-05 w 1e+03  cold 140 138 138 138 138 138 = 830   start 140 75 33 27 25 23 = 323   space 140 41 3 3 3 3 = 193   largest violation 2.4e-04 1.0e-06 1.0e-06 9.1e-07 7.6e-07 4.7e-07

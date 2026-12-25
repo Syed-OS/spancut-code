@@ -1,0 +1,70 @@
+elliptic 1e-6              tolerance 0.03: products 8/14/22, inner iterations   39, largest quotient 0.041, condition holds in 5 of 5 regular steps
+elliptic 1e-6              tolerance 0.0003: products 8/14/22, inner iterations   52, largest quotient 0.000, condition holds in 5 of 5 regular steps
+terminal 1e-3              tolerance 0.03: products 24/40/54, inner iterations   83, largest quotient 0.087, condition holds in 13 of 13 regular steps
+terminal 1e-3              tolerance 0.0003: products 24/40/54, inner iterations  118, largest quotient 0.001, condition holds in 13 of 13 regular steps
+cylinder 1e-3              tolerance 0.03: products 8/16/22, inner iterations   32, largest quotient 0.151, condition holds in 4 of 5 regular steps
+cylinder 1e-3              tolerance 0.0003: products 8/16/22, inner iterations   45, largest quotient 0.001, condition holds in 5 of 5 regular steps
+par_cyl smooth 1e-02       tolerance 0.03: products 8/12/18, inner iterations   19, largest quotient 0.022, condition holds in 4 of 4 regular steps
+par_cyl smooth 1e-02       tolerance 0.0003: products 8/12/18, inner iterations   28, largest quotient 0.000, condition holds in 4 of 4 regular steps
+par_cyl smooth 1e-03       tolerance 0.03: products 10/18/30, inner iterations   40, largest quotient 0.226, condition holds in 6 of 7 regular steps
+par_cyl smooth 1e-03       tolerance 0.0003: products 10/18/30, inner iterations   58, largest quotient 0.000, condition holds in 7 of 7 regular steps
+par_cyl smooth 1e-04       tolerance 0.03: products 10/34/56, inner iterations   97, largest quotient 0.518, condition holds in 10 of 14 regular steps
+par_cyl smooth 1e-04       tolerance 0.0003: products 10/34/56, inner iterations  142, largest quotient 0.004, condition holds in 14 of 14 regular steps
+par_cyl smooth 1e-05       tolerance 0.03: products 12/44/78, inner iterations  161, largest quotient 1.272, condition holds in 16 of 19 regular steps
+par_cyl smooth 1e-05       tolerance 0.0003: products 12/44/78, inner iterations  230, largest quotient 0.007, condition holds in 19 of 19 regular steps
+par_cyl rough 1e-02        tolerance 0.03: products 12/18/24, inner iterations   26, largest quotient 0.053, condition holds in 6 of 6 regular steps
+par_cyl rough 1e-02        tolerance 0.0003: products 12/18/24, inner iterations   40, largest quotient 0.000, condition holds in 6 of 6 regular steps
+par_cyl rough 1e-03        tolerance 0.03: products 18/30/40, inner iterations   68, largest quotient 0.098, condition holds in 10 of 10 regular steps
+par_cyl rough 1e-03        tolerance 0.0003: products 18/30/40, inner iterations   95, largest quotient 0.001, condition holds in 10 of 10 regular steps
+par_cyl rough 1e-04        tolerance 0.03: products 20/38/54, inner iterations  101, largest quotient 0.305, condition holds in 9 of 13 regular steps
+par_cyl rough 1e-04        tolerance 0.0003: products 20/38/54, inner iterations  143, largest quotient 0.001, condition holds in 13 of 13 regular steps
+par_cyl rough 1e-05        tolerance 0.03: products 20/46/72, inner iterations  165, largest quotient 2.389, condition holds in 12 of 18 regular steps
+par_cyl rough 1e-05        tolerance 0.0003: products 20/44/70, inner iterations  231, largest quotient 0.005, condition holds in 17 of 17 regular steps
+par_term smooth 1e-02      tolerance 0.03: products 4/16/28, inner iterations   26, largest quotient 0.059, condition holds in 7 of 7 regular steps
+par_term smooth 1e-02      tolerance 0.0003: products 4/16/28, inner iterations   42, largest quotient 0.000, condition holds in 7 of 7 regular steps
+par_term smooth 1e-03      tolerance 0.03: products 22/48/70, inner iterations   71, largest quotient 0.108, condition holds in 17 of 17 regular steps
+par_term smooth 1e-03      tolerance 0.0003: products 22/48/70, inner iterations  109, largest quotient 0.018, condition holds in 17 of 17 regular steps
+par_term smooth 1e-04      tolerance 0.03: products 64/118/158, inner iterations  185, largest quotient 1.263, condition holds in 38 of 39 regular steps
+par_term smooth 1e-04      tolerance 0.0003: products 64/118/158, inner iterations  272, largest quotient 0.003, condition holds in 39 of 39 regular steps
+par_term smooth 1e-05      tolerance 0.03: products 162/258/332, inner iterations  418, largest quotient 0.388, condition holds in 65 of 83 regular steps
+par_term smooth 1e-05      tolerance 0.0003: products 162/258/332, inner iterations  607, largest quotient 0.002, condition holds in 83 of 83 regular steps
+par_term rough 1e-02       tolerance 0.03: products 8/12/16, inner iterations   21, largest quotient 0.060, condition holds in 4 of 4 regular steps
+par_term rough 1e-02       tolerance 0.0003: products 8/12/16, inner iterations   33, largest quotient 0.000, condition holds in 4 of 4 regular steps
+par_term rough 1e-03       tolerance 0.03: products 10/12/18, inner iterations   26, largest quotient 0.920, condition holds in 3 of 4 regular steps
+par_term rough 1e-03       tolerance 0.0003: products 10/12/18, inner iterations   43, largest quotient 0.000, condition holds in 4 of 4 regular steps
+par_term rough 1e-04       tolerance 0.03: products 10/12/18, inner iterations   42, largest quotient 1.608, condition holds in 1 of 4 regular steps
+par_term rough 1e-04       tolerance 0.0003: products 10/12/18, inner iterations   60, largest quotient 0.006, condition holds in 4 of 4 regular steps
+par_term rough 1e-05       tolerance 0.03: products 10/12/18, inner iterations   66, largest quotient 6.568, condition holds in 1 of 4 regular steps
+par_term rough 1e-05       tolerance 0.0003: products 10/12/18, inner iterations  114, largest quotient 0.043, condition holds in 4 of 4 regular steps
+par_partial smooth 1e-02   tolerance 0.03: products 8/12/16, inner iterations   20, largest quotient 0.011, condition holds in 4 of 4 regular steps
+par_partial smooth 1e-02   tolerance 0.0003: products 8/12/16, inner iterations   28, largest quotient 0.000, condition holds in 4 of 4 regular steps
+par_partial smooth 1e-03   tolerance 0.03: products 10/16/24, inner iterations   33, largest quotient 0.038, condition holds in 6 of 6 regular steps
+par_partial smooth 1e-03   tolerance 0.0003: products 10/16/24, inner iterations   49, largest quotient 0.000, condition holds in 6 of 6 regular steps
+par_partial smooth 1e-04   tolerance 0.03: products 10/20/32, inner iterations   69, largest quotient 0.551, condition holds in 5 of 8 regular steps
+par_partial smooth 1e-04   tolerance 0.0003: products 10/20/32, inner iterations   83, largest quotient 0.001, condition holds in 8 of 8 regular steps
+par_partial smooth 1e-05   tolerance 0.03: products 10/24/48, inner iterations  157, largest quotient 2.478, condition holds in 5 of 12 regular steps
+par_partial smooth 1e-05   tolerance 0.0003: products 10/24/48, inner iterations  199, largest quotient 0.012, condition holds in 12 of 12 regular steps
+par_partial rough 1e-02    tolerance 0.03: products 12/16/20, inner iterations   23, largest quotient 0.033, condition holds in 5 of 5 regular steps
+par_partial rough 1e-02    tolerance 0.0003: products 12/16/20, inner iterations   32, largest quotient 0.001, condition holds in 5 of 5 regular steps
+par_partial rough 1e-03    tolerance 0.03: products 16/26/34, inner iterations   57, largest quotient 0.106, condition holds in 8 of 8 regular steps
+par_partial rough 1e-03    tolerance 0.0003: products 16/26/34, inner iterations   77, largest quotient 0.001, condition holds in 8 of 8 regular steps
+par_partial rough 1e-04    tolerance 0.03: products 20/36/52, inner iterations   95, largest quotient 0.378, condition holds in 10 of 13 regular steps
+par_partial rough 1e-04    tolerance 0.0003: products 20/36/52, inner iterations  132, largest quotient 0.004, condition holds in 13 of 13 regular steps
+par_partial rough 1e-05    tolerance 0.03: products 20/48/84, inner iterations  192, largest quotient 1.333, condition holds in 17 of 21 regular steps
+par_partial rough 1e-05    tolerance 0.0003: products 20/48/84, inner iterations  260, largest quotient 0.018, condition holds in 21 of 21 regular steps
+par_bdry smooth 1e-02      tolerance 0.03: products 14/24/34, inner iterations   39, largest quotient 0.007, condition holds in 8 of 8 regular steps
+par_bdry smooth 1e-02      tolerance 0.0003: products 14/24/34, inner iterations   52, largest quotient 0.000, condition holds in 8 of 8 regular steps
+par_bdry smooth 1e-03      tolerance 0.03: products 22/42/62, inner iterations   85, largest quotient 0.106, condition holds in 15 of 15 regular steps
+par_bdry smooth 1e-03      tolerance 0.0003: products 22/42/62, inner iterations  115, largest quotient 0.001, condition holds in 15 of 15 regular steps
+par_bdry smooth 1e-04      tolerance 0.03: products 28/56/96, inner iterations  170, largest quotient 0.622, condition holds in 23 of 24 regular steps
+par_bdry smooth 1e-04      tolerance 0.0003: products 28/56/96, inner iterations  215, largest quotient 0.003, condition holds in 24 of 24 regular steps
+par_bdry smooth 1e-05      tolerance 0.03: products 34/82/134, inner iterations  347, largest quotient 1.247, condition holds in 28 of 33 regular steps
+par_bdry smooth 1e-05      tolerance 0.0003: products 34/82/134, inner iterations  449, largest quotient 0.005, condition holds in 33 of 33 regular steps
+par_bdry rough 1e-02       tolerance 0.03: products 14/24/34, inner iterations   34, largest quotient 0.005, condition holds in 8 of 8 regular steps
+par_bdry rough 1e-02       tolerance 0.0003: products 14/24/34, inner iterations   37, largest quotient 0.000, condition holds in 8 of 8 regular steps
+par_bdry rough 1e-03       tolerance 0.03: products 24/46/68, inner iterations   87, largest quotient 0.065, condition holds in 17 of 17 regular steps
+par_bdry rough 1e-03       tolerance 0.0003: products 24/46/68, inner iterations  112, largest quotient 0.000, condition holds in 17 of 17 regular steps
+par_bdry rough 1e-04       tolerance 0.03: products 34/92/138, inner iterations  206, largest quotient 0.165, condition holds in 33 of 34 regular steps
+par_bdry rough 1e-04       tolerance 0.0003: products 36/92/138, inner iterations  259, largest quotient 0.002, condition holds in 34 of 34 regular steps
+par_bdry rough 1e-05       tolerance 0.03: products 42/114/184, inner iterations  407, largest quotient 0.688, condition holds in 41 of 46 regular steps
+par_bdry rough 1e-05       tolerance 0.0003: products 40/114/184, inner iterations  499, largest quotient 0.011, condition holds in 46 of 46 regular steps

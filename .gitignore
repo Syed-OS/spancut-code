@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+# tables and figures made by the scripts in experiments
+/paper/
+# Coq
+*.vo
+*.vok
+*.vos
+*.glob
+.*.aux
+.lia.cache
+.nra.cache

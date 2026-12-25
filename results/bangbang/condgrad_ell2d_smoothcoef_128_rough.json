@@ -1,0 +1,13 @@
+{
+ "problem": "ell2d_smoothcoef",
+ "N": 128,
+ "target": "rough",
+ "iterations": {
+  "0.01": 24,
+  "0.0001": 67,
+  "1e-06": 148,
+  "1e-08": 851
+ },
+ "total": 851,
+ "final": 9.998370398497772e-09
+}

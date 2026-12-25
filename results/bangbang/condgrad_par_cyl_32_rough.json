@@ -1,0 +1,11 @@
+{
+ "problem": "par_cyl",
+ "N": 32,
+ "target": "rough",
+ "iterations": {
+  "0.01": 69,
+  "0.0001": 835
+ },
+ "total": 20000,
+ "final": 3.4776951296857284e-06
+}

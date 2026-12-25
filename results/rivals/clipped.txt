@@ -1,0 +1,5 @@
+par_bdry smooth 1e-04 share of x(y_t) at the bounds, t=1,2,3,5,10,20,40,last [0.01, 0.98, 0.98, 0.97, 0.9, 0.45, 0.11, 0.05]
+par_bdry smooth 1e-05 share of x(y_t) at the bounds, t=1,2,3,5,10,20,40,last [0.01, 1.0, 1.0, 1.0, 0.99, 0.92, 0.61, 0.05]
+par_term smooth 1e-04 share of x(y_t) at the bounds, t=1,2,3,5,10,20,40,last [0.03, 0.06, 0.07, 0.07, 0.09, 0.12, 0.12, 0.12]
+par_term smooth 1e-05 share of x(y_t) at the bounds, t=1,2,3,5,10,20,40,last [0.03, 0.06, 0.07, 0.08, 0.09, 0.23, 0.28, 0.25]
+par_cyl smooth 1e-05 share of x(y_t) at the bounds, t=1,2,3,5,10,20,40,last [0.0, 0.99, 1.0, 1.0, 1.0, 0.98, 0.94, 0.94]

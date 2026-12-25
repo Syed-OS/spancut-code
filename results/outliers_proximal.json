@@ -1,0 +1,302 @@
+[
+ {
+  "k": 10,
+  "s": 1.0,
+  "method": "full",
+  "steps": [
+   36,
+   36,
+   36
+  ]
+ },
+ {
+  "k": 10,
+  "s": 1.0,
+  "method": "full, proximal",
+  "steps": [
+   26,
+   22,
+   26
+  ]
+ },
+ {
+  "k": 10,
+  "s": 1.0,
+  "method": "10 Ritz, reset 1",
+  "steps": [
+   45,
+   45,
+   45
+  ]
+ },
+ {
+  "k": 10,
+  "s": 1.0,
+  "method": "10 Ritz, reset 1 pair, proximal",
+  "steps": [
+   25,
+   22,
+   26
+  ]
+ },
+ {
+  "k": 10,
+  "s": 10.0,
+  "method": "full",
+  "steps": [
+   46,
+   46,
+   46
+  ]
+ },
+ {
+  "k": 10,
+  "s": 10.0,
+  "method": "full, proximal",
+  "steps": [
+   39,
+   36,
+   39
+  ]
+ },
+ {
+  "k": 10,
+  "s": 10.0,
+  "method": "10 Ritz, reset 1",
+  "steps": [
+   60,
+   59,
+   62
+  ]
+ },
+ {
+  "k": 10,
+  "s": 10.0,
+  "method": "10 Ritz, reset 1 pair, proximal",
+  "steps": [
+   40,
+   34,
+   40
+  ]
+ },
+ {
+  "k": 10,
+  "s": 100.0,
+  "method": "full",
+  "steps": [
+   47,
+   47,
+   46
+  ]
+ },
+ {
+  "k": 10,
+  "s": 100.0,
+  "method": "full, proximal",
+  "steps": [
+   37,
+   33,
+   38
+  ]
+ },
+ {
+  "k": 10,
+  "s": 100.0,
+  "method": "10 Ritz, reset 1",
+  "steps": [
+   60,
+   61,
+   62
+  ]
+ },
+ {
+  "k": 10,
+  "s": 100.0,
+  "method": "10 Ritz, reset 1 pair, proximal",
+  "steps": [
+   38,
+   35,
+   38
+  ]
+ },
+ {
+  "k": 10,
+  "s": 1000.0,
+  "method": "full",
+  "steps": [
+   47,
+   48,
+   47
+  ]
+ },
+ {
+  "k": 10,
+  "s": 1000.0,
+  "method": "full, proximal",
+  "steps": [
+   37,
+   32,
+   35
+  ]
+ },
+ {
+  "k": 10,
+  "s": 1000.0,
+  "method": "10 Ritz, reset 1",
+  "steps": [
+   59,
+   59,
+   62
+  ]
+ },
+ {
+  "k": 10,
+  "s": 1000.0,
+  "method": "10 Ritz, reset 1 pair, proximal",
+  "steps": [
+   37,
+   33,
+   35
+  ]
+ },
+ {
+  "k": 10,
+  "s": 10000.0,
+  "method": "full",
+  "steps": [
+   47,
+   48,
+   47
+  ]
+ },
+ {
+  "k": 10,
+  "s": 10000.0,
+  "method": "full, proximal",
+  "steps": [
+   37,
+   34,
+   36
+  ]
+ },
+ {
+  "k": 10,
+  "s": 10000.0,
+  "method": "10 Ritz, reset 1",
+  "steps": [
+   58,
+   59,
+   61
+  ]
+ },
+ {
+  "k": 10,
+  "s": 10000.0,
+  "method": "10 Ritz, reset 1 pair, proximal",
+  "steps": [
+   36,
+   37,
+   38
+  ]
+ },
+ {
+  "k": 5,
+  "s": 1000.0,
+  "method": "full",
+  "steps": [
+   42,
+   42,
+   43
+  ]
+ },
+ {
+  "k": 5,
+  "s": 1000.0,
+  "method": "full, proximal",
+  "steps": [
+   30,
+   26,
+   31
+  ]
+ },
+ {
+  "k": 5,
+  "s": 1000.0,
+  "method": "10 Ritz, reset 1",
+  "steps": [
+   51,
+   49,
+   54
+  ]
+ },
+ {
+  "k": 5,
+  "s": 1000.0,
+  "method": "10 Ritz, reset 1 pair, proximal",
+  "steps": [
+   31,
+   27,
+   31
+  ]
+ },
+ {
+  "k": 20,
+  "s": 1000.0,
+  "method": "full",
+  "steps": [
+   55,
+   55,
+   57
+  ]
+ },
+ {
+  "k": 20,
+  "s": 1000.0,
+  "method": "full, proximal",
+  "steps": [
+   52,
+   46,
+   48
+  ]
+ },
+ {
+  "k": 20,
+  "s": 1000.0,
+  "method": "10 Ritz, reset 1 pair, proximal",
+  "steps": [
+   null,
+   null,
+   null
+  ]
+ },
+ {
+  "k": 40,
+  "s": 1000.0,
+  "method": "full",
+  "steps": [
+   73,
+   72,
+   76
+  ]
+ },
+ {
+  "k": 40,
+  "s": 1000.0,
+  "method": "full, proximal",
+  "steps": [
+   72,
+   68,
+   71
+  ]
+ },
+ {
+  "k": 40,
+  "s": 1000.0,
+  "method": "10 Ritz, reset 1 pair, proximal",
+  "steps": [
+   null,
+   null,
+   null
+  ]
+ }
+]

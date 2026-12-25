@@ -1,0 +1,1254 @@
+## pass1 reference par3d_term 16 1e-3 smooth
+  0 s, relative gap 4.3e-01
+  0 s, relative gap 1.0e-01
+  0 s, relative gap 7.1e-03
+  0 s, relative gap 3.0e-05
+  1 s, relative gap 4.1e-09
+reference par3d_term 16 16 0.001 smooth lumped {'L': np.float64(6.977472684045145e-06), 'cert': np.float64(4.131086472902723e-09)} peak memory 0.2 GB
+## pass1 span par3d_term 16 1e-3 smooth
+span       par3d_term        16 1e-03 smooth | sec 0.04 0.14 0.24 | products [10, 36, 60] | last gap 9.1e-07 | 0.2 GB
+## pass1 span-alt par3d_term 16 1e-3 smooth
+span-alt   par3d_term        16 1e-03 smooth | sec 0.04 0.13 0.20 | products [10, 32, 48] | last gap 8.1e-07 | 0.2 GB
+## pass1 span-two par3d_term 16 1e-3 smooth
+span-two   par3d_term        16 1e-03 smooth | sec 0.04 0.11 0.17 | products [8, 24, 38] | last gap 6.7e-07 | 0.2 GB
+## pass1 newton par3d_term 16 1e-3 smooth
+newton     par3d_term        16 1e-03 smooth | sec 0.22 0.36 0.56 | products [56, 95, 152] | last gap 2.4e-10 | 0.2 GB
+## pass1 newton-two-a par3d_term 16 1e-3 smooth
+newton-two-a par3d_term        16 1e-03 smooth | sec 0.11 0.21 0.35 | products [21, 42, 71] | last gap 4.8e-10 | 0.2 GB
+## pass1 newton-two-b par3d_term 16 1e-3 smooth
+newton-two-b par3d_term        16 1e-03 smooth | sec 0.14 0.22 0.36 | products [27, 44, 73] | last gap 4.1e-09 | 0.2 GB
+## pass1 schur-prox par3d_term 16 1e-3 smooth
+schur-prox par3d_term        16 1e-03 smooth | sec 0.16 0.26 0.35 | products [98, 108, 118] | last gap 3.8e-07 | 0.2 GB
+## pass1 reference par3d_term 16 1e-4 smooth
+  0 s, relative gap 9.9e-01
+  0 s, relative gap 9.7e-01
+  1 s, relative gap 9.5e-01
+  1 s, relative gap 9.3e-01
+  1 s, relative gap 9.2e-01
+  1 s, relative gap 8.8e-01
+  1 s, relative gap 8.5e-01
+  1 s, relative gap 5.4e-01
+  2 s, relative gap 4.4e-01
+  2 s, relative gap 2.6e-01
+  2 s, relative gap 1.4e-01
+  2 s, relative gap 1.2e-01
+  2 s, relative gap 6.9e-04
+  2 s, relative gap 1.6e-07
+  3 s, relative gap -1.6e-12
+reference par3d_term 16 16 0.0001 smooth lumped {'L': np.float64(7.058877714006141e-07), 'cert': np.float64(-1.6189272145084033e-12)} peak memory 0.2 GB
+## pass1 span par3d_term 16 1e-4 smooth
+span       par3d_term        16 1e-04 smooth | sec 0.10 0.29 0.52 | products [24, 70, 126] | last gap 9.5e-07 | 0.2 GB
+## pass1 span-alt par3d_term 16 1e-4 smooth
+span-alt   par3d_term        16 1e-04 smooth | sec 0.07 0.22 0.42 | products [16, 52, 96] | last gap 7.5e-07 | 0.2 GB
+## pass1 span-two par3d_term 16 1e-4 smooth
+span-two   par3d_term        16 1e-04 smooth | sec 0.07 0.17 0.29 | products [14, 38, 64] | last gap 4.8e-07 | 0.2 GB
+## pass1 newton par3d_term 16 1e-4 smooth
+newton     par3d_term        16 1e-04 smooth | sec 2.70 3.01 3.46 | products [739, 824, 949] | last gap 3.6e-08 | 0.2 GB
+## pass1 newton-two-a par3d_term 16 1e-4 smooth
+newton-two-a par3d_term        16 1e-04 smooth | sec 1.85 2.01 2.21 | products [371, 406, 449] | last gap 1.4e-07 | 0.2 GB
+## pass1 newton-two-b par3d_term 16 1e-4 smooth
+newton-two-b par3d_term        16 1e-04 smooth | sec 1.88 2.16 2.16 | products [385, 446, 446] | last gap 1.5e-07 | 0.2 GB
+## pass1 schur-prox par3d_term 16 1e-4 smooth
+schur-prox par3d_term        16 1e-04 smooth | sec 0.50 0.57 0.82 | products [381, 389, 415] | last gap 6.6e-07 | 0.2 GB
+## pass1 reference par3d_term_time 16 1e-3 smooth
+  0 s, relative gap 6.4e-01
+  0 s, relative gap 2.1e-01
+  0 s, relative gap 9.2e-02
+  1 s, relative gap 5.3e-02
+  1 s, relative gap 2.3e-03
+  1 s, relative gap 2.1e-05
+  1 s, relative gap 8.9e-09
+reference par3d_term_time 16 16 0.001 smooth lumped {'L': np.float64(6.994332780709193e-06), 'cert': np.float64(8.883952462568345e-09)} peak memory 0.2 GB
+## pass1 span par3d_term_time 16 1e-3 smooth
+span       par3d_term_time   16 1e-03 smooth | sec 0.09 0.29 0.50 | products [14, 48, 82] | last gap 7.7e-07 | 0.2 GB
+## pass1 span-alt par3d_term_time 16 1e-3 smooth
+span-alt   par3d_term_time   16 1e-03 smooth | sec 0.08 0.25 0.44 | products [12, 40, 68] | last gap 7.4e-07 | 0.2 GB
+## pass1 span-two par3d_term_time 16 1e-3 smooth
+span-two   par3d_term_time   16 1e-03 smooth | sec 0.07 0.25 0.40 | products [10, 36, 58] | last gap 9.3e-07 | 0.2 GB
+## pass1 newton par3d_term_time 16 1e-3 smooth
+newton     par3d_term_time   16 1e-03 smooth | sec 0.89 1.33 1.59 | products [150, 228, 273] | last gap 6.3e-07 | 0.2 GB
+## pass1 newton-two-a par3d_term_time 16 1e-3 smooth
+newton-two-a par3d_term_time   16 1e-03 smooth | sec 0.73 1.05 1.36 | products [95, 139, 181] | last gap 7.8e-08 | 0.2 GB
+## pass1 newton-two-b par3d_term_time 16 1e-3 smooth
+newton-two-b par3d_term_time   16 1e-03 smooth | sec 0.65 0.81 1.12 | products [87, 110, 151] | last gap 8.9e-09 | 0.2 GB
+## pass1 schur-prox par3d_term_time 16 1e-3 smooth
+schur-prox par3d_term_time   16 1e-03 smooth | sec 0.18 0.26 0.39 | products [141, 149, 163] | last gap 1.9e-07 | 0.2 GB
+## pass1 reference par3d_term_time 16 1e-4 smooth
+  0 s, relative gap 9.9e-01
+  1 s, relative gap 9.8e-01
+  1 s, relative gap 9.7e-01
+  1 s, relative gap 9.6e-01
+  2 s, relative gap 9.5e-01
+  2 s, relative gap 9.2e-01
+  2 s, relative gap 9.1e-01
+  3 s, relative gap 8.3e-01
+  3 s, relative gap 8.0e-01
+  3 s, relative gap 7.0e-01
+  4 s, relative gap 6.4e-01
+  4 s, relative gap 3.3e-01
+  4 s, relative gap 2.5e-01
+  5 s, relative gap 2.3e-01
+  5 s, relative gap 9.3e-02
+  5 s, relative gap 8.7e-04
+  6 s, relative gap 1.3e-06
+  7 s, relative gap 6.2e-11
+reference par3d_term_time 16 16 0.0001 smooth lumped {'L': np.float64(7.077855101972896e-07), 'cert': np.float64(6.155442822119994e-11)} peak memory 0.2 GB
+## pass1 span par3d_term_time 16 1e-4 smooth
+span       par3d_term_time   16 1e-04 smooth | sec 0.21 0.72 1.18 | products [34, 114, 188] | last gap 8.4e-07 | 0.2 GB
+## pass1 span-alt par3d_term_time 16 1e-4 smooth
+span-alt   par3d_term_time   16 1e-04 smooth | sec 0.17 0.60 0.99 | products [26, 92, 152] | last gap 9.4e-07 | 0.2 GB
+## pass1 span-two par3d_term_time 16 1e-4 smooth
+span-two   par3d_term_time   16 1e-04 smooth | sec 0.15 0.55 0.90 | products [22, 82, 134] | last gap 9.8e-07 | 0.2 GB
+## pass1 newton par3d_term_time 16 1e-4 smooth
+newton     par3d_term_time   16 1e-04 smooth | sec 3.86 4.56 5.11 | products [646, 768, 863] | last gap 1.6e-07 | 0.2 GB
+## pass1 newton-two-a par3d_term_time 16 1e-4 smooth
+newton-two-a par3d_term_time   16 1e-04 smooth | sec 4.44 5.63 6.22 | products [587, 752, 833] | last gap 6.6e-09 | 0.2 GB
+## pass1 newton-two-b par3d_term_time 16 1e-4 smooth
+newton-two-b par3d_term_time   16 1e-04 smooth | sec 4.68 5.37 6.25 | products [628, 727, 854] | last gap 6.2e-11 | 0.2 GB
+## pass1 schur-prox par3d_term_time 16 1e-4 smooth
+schur-prox par3d_term_time   16 1e-04 smooth | sec 2.47 2.58 2.87 | products [871, 883, 913] | last gap 8.9e-07 | 0.2 GB
+## pass1 reference par3d_cyl 16 1e-3 smooth
+  0 s, relative gap 1.2e-01
+  0 s, relative gap 6.4e-04
+  0 s, relative gap 1.9e-06
+  0 s, relative gap 6.2e-09
+reference par3d_cyl 16 16 0.001 smooth lumped {'L': np.float64(0.0008336049859386835), 'cert': np.float64(6.2066505268632e-09)} peak memory 0.2 GB
+## pass1 span par3d_cyl 16 1e-3 smooth
+span       par3d_cyl         16 1e-03 smooth | sec 0.06 0.11 0.16 | products [12, 24, 34] | last gap 8.8e-07 | 0.2 GB
+## pass1 span-alt par3d_cyl 16 1e-3 smooth
+span-alt   par3d_cyl         16 1e-03 smooth | sec 0.06 0.12 0.18 | products [12, 22, 34] | last gap 5.6e-07 | 0.2 GB
+## pass1 span-two par3d_cyl 16 1e-3 smooth
+span-two   par3d_cyl         16 1e-03 smooth | sec 0.07 0.12 0.17 | products [12, 20, 30] | last gap 5.1e-07 | 0.2 GB
+## pass1 newton par3d_cyl 16 1e-3 smooth
+newton     par3d_cyl         16 1e-03 smooth | sec 0.13 0.27 0.35 | products [32, 68, 89] | last gap 6.4e-08 | 0.2 GB
+## pass1 newton-two-a par3d_cyl 16 1e-3 smooth
+newton-two-a par3d_cyl         16 1e-03 smooth | sec 0.15 0.21 0.29 | products [28, 40, 55] | last gap 5.4e-08 | 0.2 GB
+## pass1 newton-two-b par3d_cyl 16 1e-3 smooth
+newton-two-b par3d_cyl         16 1e-03 smooth | sec 0.19 0.26 0.26 | products [34, 47, 47] | last gap 5.7e-07 | 0.2 GB
+## pass1 schur-a par3d_cyl 16 1e-3 smooth
+schur-a    par3d_cyl         16 1e-03 smooth | sec 0.04 0.05 0.06 | products [40, 43, 47] | last gap 4.6e-09 | 0.2 GB
+## pass1 schur-b par3d_cyl 16 1e-3 smooth
+schur-b    par3d_cyl         16 1e-03 smooth | sec 0.04 0.06 0.06 | products [52, 56, 56] | last gap 7.4e-08 | 0.2 GB
+## pass1 schur-path par3d_cyl 16 1e-3 smooth
+schur-path par3d_cyl         16 1e-03 smooth | sec 0.13 0.14 0.15 | products [82, 85, 88] | last gap 2.3e-07 | 0.2 GB
+## pass1 reference par3d_cyl 16 1e-4 smooth
+  0 s, relative gap 2.7e-01
+  0 s, relative gap 1.1e-01
+  0 s, relative gap 2.6e-02
+  0 s, relative gap 1.5e-02
+  0 s, relative gap 6.0e-05
+  0 s, relative gap 2.3e-05
+  0 s, relative gap 7.7e-08
+  0 s, relative gap 2.5e-13
+reference par3d_cyl 16 16 0.0001 smooth lumped {'L': np.float64(0.0007690548679958849), 'cert': np.float64(2.5279778270714814e-13)} peak memory 0.2 GB
+## pass1 span par3d_cyl 16 1e-4 smooth
+span       par3d_cyl         16 1e-04 smooth | sec 0.13 0.37 0.61 | products [24, 68, 114] | last gap 8.3e-07 | 0.3 GB
+## pass1 span-alt par3d_cyl 16 1e-4 smooth
+span-alt   par3d_cyl         16 1e-04 smooth | sec 0.13 0.42 0.64 | products [22, 68, 104] | last gap 8.1e-07 | 0.3 GB
+## pass1 span-two par3d_cyl 16 1e-4 smooth
+span-two   par3d_cyl         16 1e-04 smooth | sec 0.11 0.40 0.61 | products [18, 58, 88] | last gap 8.8e-07 | 0.3 GB
+## pass1 newton par3d_cyl 16 1e-4 smooth
+newton     par3d_cyl         16 1e-04 smooth | sec 1.05 1.64 2.22 | products [262, 414, 563] | last gap 9.0e-08 | 0.2 GB
+## pass1 newton-two-a par3d_cyl 16 1e-4 smooth
+newton-two-a par3d_cyl         16 1e-04 smooth | sec 1.09 1.52 2.04 | products [176, 243, 325] | last gap 7.9e-09 | 0.2 GB
+## pass1 newton-two-b par3d_cyl 16 1e-4 smooth
+newton-two-b par3d_cyl         16 1e-04 smooth | sec 1.66 2.57 2.57 | products [268, 412, 412] | last gap 9.5e-07 | 0.2 GB
+## pass1 schur-a par3d_cyl 16 1e-4 smooth
+schur-a    par3d_cyl         16 1e-04 smooth | sec 0.08 0.14 0.15 | products [78, 92, 98] | last gap 2.5e-10 | 0.2 GB
+## pass1 schur-b par3d_cyl 16 1e-4 smooth
+schur-b    par3d_cyl         16 1e-04 smooth | sec 0.09 0.19 0.21 | products [94, 123, 130] | last gap 2.7e-08 | 0.2 GB
+## pass1 schur-path par3d_cyl 16 1e-4 smooth
+schur-path par3d_cyl         16 1e-04 smooth | sec 0.18 0.22 0.23 | products [121, 129, 133] | last gap 1.3e-08 | 0.2 GB
+## pass1 reference par3d_cyl_time 16 1e-3 smooth
+  0 s, relative gap 1.5e-01
+  0 s, relative gap 1.2e-03
+  0 s, relative gap 6.2e-06
+  0 s, relative gap 1.3e-08
+  0 s, relative gap 5.4e-13
+reference par3d_cyl_time 16 16 0.001 smooth lumped {'L': np.float64(0.0008411537987986178), 'cert': np.float64(5.405675906899887e-13)} peak memory 0.2 GB
+## pass1 span par3d_cyl_time 16 1e-3 smooth
+span       par3d_cyl_time    16 1e-03 smooth | sec 0.10 0.20 0.32 | products [14, 28, 44] | last gap 7.5e-07 | 0.3 GB
+## pass1 span-alt par3d_cyl_time 16 1e-3 smooth
+span-alt   par3d_cyl_time    16 1e-03 smooth | sec 0.09 0.21 0.29 | products [12, 28, 38] | last gap 7.6e-07 | 0.3 GB
+## pass1 span-two par3d_cyl_time 16 1e-3 smooth
+span-two   par3d_cyl_time    16 1e-03 smooth | sec 0.10 0.20 0.28 | products [12, 24, 34] | last gap 5.1e-07 | 0.3 GB
+## pass1 newton par3d_cyl_time 16 1e-3 smooth
+newton     par3d_cyl_time    16 1e-03 smooth | sec 0.34 0.67 0.85 | products [53, 108, 137] | last gap 7.8e-10 | 0.2 GB
+## pass1 newton-two-a par3d_cyl_time 16 1e-3 smooth
+newton-two-a par3d_cyl_time    16 1e-03 smooth | sec 0.28 0.43 0.53 | products [35, 55, 68] | last gap 1.2e-07 | 0.2 GB
+## pass1 newton-two-b par3d_cyl_time 16 1e-3 smooth
+newton-two-b par3d_cyl_time    16 1e-03 smooth | sec 0.41 0.51 0.62 | products [51, 64, 79] | last gap 5.5e-07 | 0.2 GB
+## pass1 schur-a par3d_cyl_time 16 1e-3 smooth
+schur-a    par3d_cyl_time    16 1e-03 smooth | sec 0.04 0.06 0.09 | products [46, 52, 60] | last gap 1.9e-09 | 0.2 GB
+## pass1 schur-b par3d_cyl_time 16 1e-3 smooth
+schur-b    par3d_cyl_time    16 1e-03 smooth | sec 0.05 0.07 0.08 | products [61, 66, 71] | last gap 3.5e-09 | 0.2 GB
+## pass1 schur-path par3d_cyl_time 16 1e-3 smooth
+schur-path par3d_cyl_time    16 1e-03 smooth | sec 0.16 0.18 0.18 | products [100, 107, 107] | last gap 7.3e-07 | 0.2 GB
+## pass1 reference par3d_cyl_time 16 1e-4 smooth
+  0 s, relative gap 2.9e-01
+  0 s, relative gap 2.2e-01
+  0 s, relative gap 1.4e-01
+  0 s, relative gap 9.7e-02
+  0 s, relative gap 3.2e-02
+  0 s, relative gap 1.8e-02
+  0 s, relative gap 3.8e-05
+  0 s, relative gap 1.6e-07
+  0 s, relative gap 1.2e-10
+reference par3d_cyl_time 16 16 0.0001 smooth lumped {'L': np.float64(0.0007766606685513754), 'cert': np.float64(1.1615830519673409e-10)} peak memory 0.2 GB
+## pass1 span par3d_cyl_time 16 1e-4 smooth
+span       par3d_cyl_time    16 1e-04 smooth | sec 0.18 0.50 0.85 | products [24, 66, 112] | last gap 9.6e-07 | 0.3 GB
+## pass1 span-alt par3d_cyl_time 16 1e-4 smooth
+span-alt   par3d_cyl_time    16 1e-04 smooth | sec 0.17 0.53 0.88 | products [20, 64, 106] | last gap 9.9e-07 | 0.3 GB
+## pass1 span-two par3d_cyl_time 16 1e-4 smooth
+span-two   par3d_cyl_time    16 1e-04 smooth | sec 0.16 0.53 0.84 | products [18, 58, 90] | last gap 1.0e-06 | 0.3 GB
+## pass1 newton par3d_cyl_time 16 1e-4 smooth
+newton     par3d_cyl_time    16 1e-04 smooth | sec 2.12 3.29 3.91 | products [334, 525, 627] | last gap 1.7e-07 | 0.2 GB
+## pass1 newton-two-a par3d_cyl_time 16 1e-4 smooth
+newton-two-a par3d_cyl_time    16 1e-04 smooth | sec 1.95 3.27 3.72 | products [222, 375, 427] | last gap 9.8e-07 | 0.2 GB
+## pass1 newton-two-b par3d_cyl_time 16 1e-4 smooth
+newton-two-b par3d_cyl_time    16 1e-04 smooth | sec 3.21 4.70 5.44 | products [361, 531, 617] | last gap 2.0e-07 | 0.2 GB
+## pass1 schur-a par3d_cyl_time 16 1e-4 smooth
+schur-a    par3d_cyl_time    16 1e-04 smooth | sec 0.11 0.18 0.21 | products [98, 117, 127] | last gap 2.7e-09 | 0.2 GB
+## pass1 schur-b par3d_cyl_time 16 1e-4 smooth
+schur-b    par3d_cyl_time    16 1e-04 smooth | sec 0.12 0.23 0.27 | products [132, 166, 179] | last gap 7.2e-08 | 0.2 GB
+## pass1 schur-path par3d_cyl_time 16 1e-4 smooth
+schur-path par3d_cyl_time    16 1e-04 smooth | sec 0.26 0.27 0.29 | products [159, 164, 168] | last gap 7.1e-07 | 0.2 GB
+## pass1 reference par3d_term 32 1e-3 smooth
+  1 s, relative gap 3.4e-02
+  1 s, relative gap 1.2e-03
+  3 s, relative gap 6.1e-06
+  5 s, relative gap 1.5e-09
+reference par3d_term 32 32 0.001 smooth lumped {'L': np.float64(6.873382718360445e-06), 'cert': np.float64(1.5213762472043868e-09)} peak memory 0.4 GB
+## pass1 span par3d_term 32 1e-3 smooth
+span       par3d_term        32 1e-03 smooth | sec 0.48 2.57 5.19 | products [6, 32, 62] | last gap 7.6e-07 | 0.6 GB
+## pass1 span-alt par3d_term 32 1e-3 smooth
+span-alt   par3d_term        32 1e-03 smooth | sec 0.49 1.65 3.36 | products [6, 20, 40] | last gap 5.2e-07 | 0.6 GB
+## pass1 span-two par3d_term 32 1e-3 smooth
+span-two   par3d_term        32 1e-03 smooth | sec 0.52 1.21 2.28 | products [6, 14, 26] | last gap 4.3e-07 | 0.5 GB
+## pass1 newton par3d_term 32 1e-3 smooth
+newton     par3d_term        32 1e-03 smooth | sec 0.82 6.64 10.50 | products [8, 82, 131] | last gap 1.3e-08 | 0.3 GB
+## pass1 newton-two-a par3d_term 32 1e-3 smooth
+newton-two-a par3d_term        32 1e-03 smooth | sec 0.74 1.95 3.59 | products [6, 19, 36] | last gap 3.4e-09 | 0.4 GB
+## pass1 newton-two-b par3d_term 32 1e-3 smooth
+newton-two-b par3d_term        32 1e-03 smooth | sec 1.19 2.16 3.95 | products [10, 21, 40] | last gap 1.5e-09 | 0.4 GB
+## pass1 schur-prox par3d_term 32 1e-3 smooth
+schur-prox par3d_term        32 1e-03 smooth | sec 1.66 2.44 5.08 | products [129, 133, 147] | last gap 4.6e-07 | 0.5 GB
+## pass1 reference par3d_term 32 1e-4 smooth
+  3 s, relative gap 6.6e-01
+  5 s, relative gap 4.2e-01
+  7 s, relative gap 3.3e-01
+  9 s, relative gap 8.3e-02
+  12 s, relative gap 7.0e-02
+  14 s, relative gap 2.2e-02
+  16 s, relative gap 1.5e-04
+  21 s, relative gap 5.1e-08
+  30 s, relative gap -3.2e-12
+reference par3d_term 32 32 0.0001 smooth lumped {'L': np.float64(6.932833889968609e-07), 'cert': np.float64(-3.1965541325007507e-12)} peak memory 0.4 GB
+## pass1 span par3d_term 32 1e-4 smooth
+span       par3d_term        32 1e-04 smooth | sec 1.16 7.46 14.58 | products [14, 88, 170] | last gap 9.3e-07 | 0.6 GB
+## pass1 span-alt par3d_term 32 1e-4 smooth
+span-alt   par3d_term        32 1e-04 smooth | sec 0.84 4.16 8.34 | products [10, 48, 94] | last gap 9.4e-07 | 0.6 GB
+## pass1 span-two par3d_term 32 1e-4 smooth
+span-two   par3d_term        32 1e-04 smooth | sec 1.06 2.76 5.32 | products [12, 32, 60] | last gap 9.7e-07 | 0.6 GB
+## pass1 newton par3d_term 32 1e-4 smooth
+newton     par3d_term        32 1e-04 smooth | sec 24.35 58.00 67.15 | products [281, 702, 817] | last gap 3.3e-08 | 0.3 GB
+## pass1 newton-two-a par3d_term 32 1e-4 smooth
+newton-two-a par3d_term        32 1e-04 smooth | sec 11.38 15.09 18.70 | products [90, 126, 159] | last gap 2.3e-07 | 0.4 GB
+## pass1 newton-two-b par3d_term 32 1e-4 smooth
+newton-two-b par3d_term        32 1e-04 smooth | sec 14.10 18.36 18.36 | products [115, 156, 156] | last gap 4.6e-08 | 0.4 GB
+## pass1 schur-prox par3d_term 32 1e-4 smooth
+schur-prox par3d_term        32 1e-04 smooth | sec 5.47 9.44 12.79 | products [429, 450, 468] | last gap 4.3e-07 | 0.5 GB
+## pass1 reference par3d_term_time 32 1e-3 smooth
+  1 s, relative gap 4.6e-02
+  3 s, relative gap 1.6e-03
+  8 s, relative gap 1.2e-05
+  14 s, relative gap 1.2e-08
+  23 s, relative gap 3.5e-13
+reference par3d_term_time 32 32 0.001 smooth lumped {'L': np.float64(6.888173162897764e-06), 'cert': np.float64(3.5349501104064984e-13)} peak memory 0.5 GB
+## pass1 span par3d_term_time 32 1e-3 smooth
+span       par3d_term_time   32 1e-03 smooth | sec 1.14 5.97 10.60 | products [8, 42, 74] | last gap 9.5e-07 | 0.7 GB
+## pass1 span-alt par3d_term_time 32 1e-3 smooth
+span-alt   par3d_term_time   32 1e-03 smooth | sec 1.21 4.38 9.33 | products [8, 30, 62] | last gap 7.4e-07 | 0.8 GB
+## pass1 span-two par3d_term_time 32 1e-3 smooth
+span-two   par3d_term_time   32 1e-03 smooth | sec 0.91 4.04 7.46 | products [6, 26, 46] | last gap 8.6e-07 | 0.7 GB
+## pass1 newton par3d_term_time 32 1e-3 smooth
+newton     par3d_term_time   32 1e-03 smooth | sec 2.94 22.66 29.70 | products [16, 153, 202] | last gap 6.4e-08 | 0.5 GB
+## pass1 newton-two-a par3d_term_time 32 1e-3 smooth
+newton-two-a par3d_term_time   32 1e-03 smooth | sec 2.73 12.29 15.50 | products [12, 65, 82] | last gap 4.7e-07 | 0.5 GB
+## pass1 newton-two-b par3d_term_time 32 1e-3 smooth
+newton-two-b par3d_term_time   32 1e-03 smooth | sec 3.08 7.06 13.19 | products [14, 37, 70] | last gap 9.8e-09 | 0.5 GB
+## pass1 schur-prox par3d_term_time 32 1e-3 smooth
+schur-prox par3d_term_time   32 1e-03 smooth | sec 1.96 3.87 6.57 | products [174, 183, 197] | last gap 2.5e-07 | 0.6 GB
+## pass1 reference par3d_term_time 32 1e-4 smooth
+  5 s, relative gap 4.2e-01
+  16 s, relative gap 2.3e-01
+  28 s, relative gap 1.6e-01
+  40 s, relative gap 7.4e-02
+  50 s, relative gap 4.3e-02
+  61 s, relative gap 2.8e-02
+  73 s, relative gap 1.0e-02
+  85 s, relative gap 4.3e-03
+  94 s, relative gap 4.9e-05
+  118 s, relative gap 5.4e-06
+  128 s, relative gap 4.7e-08
+  151 s, relative gap 2.1e-11
+reference par3d_term_time 32 32 0.0001 smooth lumped {'L': np.float64(6.952000054716847e-07), 'cert': np.float64(2.0966672842348544e-11)} peak memory 0.5 GB
+## pass1 span par3d_term_time 32 1e-4 smooth
+span       par3d_term_time   32 1e-04 smooth | sec 4.11 17.64 33.70 | products [28, 118, 224] | last gap 9.1e-07 | 0.7 GB
+## pass1 span-alt par3d_term_time 32 1e-4 smooth
+span-alt   par3d_term_time   32 1e-04 smooth | sec 3.34 13.59 27.51 | products [22, 88, 178] | last gap 9.7e-07 | 0.8 GB
+## pass1 span-two par3d_term_time 32 1e-4 smooth
+span-two   par3d_term_time   32 1e-04 smooth | sec 2.52 11.45 23.53 | products [16, 72, 148] | last gap 8.9e-07 | 0.8 GB
+## pass1 newton par3d_term_time 32 1e-4 smooth
+newton     par3d_term_time   32 1e-04 smooth | sec 83.25 97.73 117.99 | products [564, 663, 802] | last gap 7.2e-07 | 0.5 GB
+## pass1 newton-two-a par3d_term_time 32 1e-4 smooth
+newton-two-a par3d_term_time   32 1e-04 smooth | sec 48.14 92.38 113.58 | products [230, 445, 547] | last gap 4.6e-08 | 0.5 GB
+## pass1 newton-two-b par3d_term_time 32 1e-4 smooth
+newton-two-b par3d_term_time   32 1e-04 smooth | sec 77.25 85.21 116.24 | products [380, 419, 569] | last gap 4.6e-08 | 0.5 GB
+## pass1 schur-prox par3d_term_time 32 1e-4 smooth
+schur-prox par3d_term_time   32 1e-04 smooth | sec 8.88 12.01 21.27 | products [920, 935, 980] | last gap 9.1e-07 | 0.6 GB
+## pass1 reference par3d_cyl 32 1e-3 smooth
+  6 s, relative gap 1.2e-01
+  6 s, relative gap 5.1e-04
+  7 s, relative gap 6.2e-06
+  7 s, relative gap 8.7e-09
+reference par3d_cyl 32 32 0.001 smooth lumped {'L': np.float64(0.0008226066491453263), 'cert': np.float64(8.663853412471667e-09)} peak memory 0.5 GB
+## pass1 span par3d_cyl 32 1e-3 smooth
+span       par3d_cyl         32 1e-03 smooth | sec 0.93 1.92 3.32 | products [10, 20, 34] | last gap 6.0e-07 | 0.8 GB
+## pass1 span-alt par3d_cyl 32 1e-3 smooth
+span-alt   par3d_cyl         32 1e-03 smooth | sec 0.81 1.67 2.75 | products [8, 16, 26] | last gap 9.2e-07 | 0.7 GB
+## pass1 span-two par3d_cyl 32 1e-3 smooth
+span-two   par3d_cyl         32 1e-03 smooth | sec 1.08 1.80 2.29 | products [10, 16, 20] | last gap 7.5e-07 | 0.7 GB
+## pass1 newton par3d_cyl 32 1e-3 smooth
+newton     par3d_cyl         32 1e-03 smooth | sec 2.09 3.73 6.43 | products [23, 42, 73] | last gap 2.3e-08 | 0.4 GB
+## pass1 newton-two-a par3d_cyl 32 1e-3 smooth
+newton-two-a par3d_cyl         32 1e-03 smooth | sec 1.69 2.44 3.68 | products [15, 22, 33] | last gap 9.6e-09 | 0.4 GB
+## pass1 newton-two-b par3d_cyl 32 1e-3 smooth
+newton-two-b par3d_cyl         32 1e-03 smooth | sec 1.74 2.71 3.91 | products [15, 24, 35] | last gap 7.7e-09 | 0.4 GB
+## pass1 schur-a par3d_cyl 32 1e-3 smooth
+schur-a    par3d_cyl         32 1e-03 smooth | sec 0.82 0.82 1.51 | products [57, 57, 68] | last gap 2.6e-09 | 0.5 GB
+## pass1 schur-b par3d_cyl 32 1e-3 smooth
+schur-b    par3d_cyl         32 1e-03 smooth | sec 0.93 0.93 1.50 | products [75, 75, 85] | last gap 2.3e-09 | 0.5 GB
+## pass1 schur-path par3d_cyl 32 1e-3 smooth
+schur-path par3d_cyl         32 1e-03 smooth | sec 4.66 5.13 5.61 | products [159, 167, 175] | last gap 1.8e-08 | 0.5 GB
+## pass1 reference par3d_cyl 32 1e-4 smooth
+  5 s, relative gap 1.5e-01
+  5 s, relative gap 1.0e-03
+  6 s, relative gap 1.2e-05
+  7 s, relative gap 9.0e-09
+reference par3d_cyl 32 32 0.0001 smooth lumped {'L': np.float64(0.0007565883379024207), 'cert': np.float64(9.015535873402314e-09)} peak memory 0.5 GB
+## pass1 span par3d_cyl 32 1e-4 smooth
+span       par3d_cyl         32 1e-04 smooth | sec 1.85 6.11 11.47 | products [18, 54, 100] | last gap 8.9e-07 | 1.1 GB
+## pass1 span-alt par3d_cyl 32 1e-4 smooth
+span-alt   par3d_cyl         32 1e-04 smooth | sec 1.86 6.74 10.70 | products [16, 52, 80] | last gap 9.5e-07 | 1.1 GB
+## pass1 span-two par3d_cyl 32 1e-4 smooth
+span-two   par3d_cyl         32 1e-04 smooth | sec 1.76 5.92 8.74 | products [14, 42, 62] | last gap 9.0e-07 | 1.1 GB
+## pass1 newton par3d_cyl 32 1e-4 smooth
+newton     par3d_cyl         32 1e-04 smooth | sec 16.23 27.85 40.08 | products [177, 310, 451] | last gap 1.7e-07 | 0.4 GB
+## pass1 newton-two-a par3d_cyl 32 1e-4 smooth
+newton-two-a par3d_cyl         32 1e-04 smooth | sec 11.28 17.56 20.64 | products [79, 124, 145] | last gap 6.3e-07 | 0.4 GB
+## pass1 newton-two-b par3d_cyl 32 1e-4 smooth
+newton-two-b par3d_cyl         32 1e-04 smooth | sec 13.40 21.82 28.21 | products [94, 153, 199] | last gap 1.2e-08 | 0.4 GB
+## pass1 schur-a par3d_cyl 32 1e-4 smooth
+schur-a    par3d_cyl         32 1e-04 smooth | sec 0.97 1.56 2.20 | products [108, 117, 127] | last gap 5.3e-08 | 0.5 GB
+## pass1 schur-b par3d_cyl 32 1e-4 smooth
+schur-b    par3d_cyl         32 1e-04 smooth | sec 0.96 1.66 1.98 | products [140, 151, 156] | last gap 4.9e-07 | 0.5 GB
+## pass1 schur-path par3d_cyl 32 1e-4 smooth
+schur-path par3d_cyl         32 1e-04 smooth | sec 4.34 4.61 5.19 | products [193, 197, 207] | last gap 4.5e-09 | 0.5 GB
+## pass1 reference par3d_cyl_time 32 1e-3 smooth
+  6 s, relative gap 1.4e-01
+  7 s, relative gap 6.2e-04
+  8 s, relative gap 3.8e-06
+  9 s, relative gap 1.6e-09
+reference par3d_cyl_time 32 32 0.001 smooth lumped {'L': np.float64(0.0008307652973366523), 'cert': np.float64(1.5844429102074287e-09)} peak memory 0.6 GB
+## pass1 span par3d_cyl_time 32 1e-3 smooth
+span       par3d_cyl_time    32 1e-03 smooth | sec 1.99 4.03 6.88 | products [12, 24, 40] | last gap 5.9e-07 | 1.0 GB
+## pass1 span-alt par3d_cyl_time 32 1e-3 smooth
+span-alt   par3d_cyl_time    32 1e-03 smooth | sec 1.41 3.61 5.11 | products [8, 20, 28] | last gap 8.7e-07 | 0.9 GB
+## pass1 span-two par3d_cyl_time 32 1e-3 smooth
+span-two   par3d_cyl_time    32 1e-03 smooth | sec 1.84 3.00 4.59 | products [10, 16, 24] | last gap 3.2e-07 | 0.8 GB
+## pass1 newton par3d_cyl_time 32 1e-3 smooth
+newton     par3d_cyl_time    32 1e-03 smooth | sec 4.48 12.03 17.13 | products [27, 75, 108] | last gap 2.8e-09 | 0.6 GB
+## pass1 newton-two-a par3d_cyl_time 32 1e-3 smooth
+newton-two-a par3d_cyl_time    32 1e-03 smooth | sec 2.60 3.89 5.97 | products [13, 20, 31] | last gap 2.0e-08 | 0.6 GB
+## pass1 newton-two-b par3d_cyl_time 32 1e-3 smooth
+newton-two-b par3d_cyl_time    32 1e-03 smooth | sec 4.82 4.82 7.25 | products [24, 24, 37] | last gap 2.2e-07 | 0.6 GB
+## pass1 schur-a par3d_cyl_time 32 1e-3 smooth
+schur-a    par3d_cyl_time    32 1e-03 smooth | sec 1.17 1.17 1.67 | products [73, 73, 80] | last gap 2.0e-07 | 0.6 GB
+## pass1 schur-b par3d_cyl_time 32 1e-3 smooth
+schur-b    par3d_cyl_time    32 1e-03 smooth | sec 0.61 1.45 2.09 | products [76, 88, 97] | last gap 2.0e-08 | 0.6 GB
+## pass1 schur-path par3d_cyl_time 32 1e-3 smooth
+schur-path par3d_cyl_time    32 1e-03 smooth | sec 6.90 6.90 7.46 | products [203, 203, 211] | last gap 4.1e-07 | 0.6 GB
+## pass1 reference par3d_cyl_time 32 1e-4 smooth
+  7 s, relative gap 1.8e-01
+  7 s, relative gap 4.6e-02
+  8 s, relative gap 8.7e-03
+  9 s, relative gap 2.0e-03
+  10 s, relative gap 7.8e-04
+  10 s, relative gap 1.2e-04
+  11 s, relative gap 4.2e-05
+  12 s, relative gap 5.9e-08
+  14 s, relative gap 1.5e-12
+reference par3d_cyl_time 32 32 0.0001 smooth lumped {'L': np.float64(0.0007648347587530417), 'cert': np.float64(1.4799272918253337e-12)} peak memory 0.6 GB
+## pass1 span par3d_cyl_time 32 1e-4 smooth
+span       par3d_cyl_time    32 1e-04 smooth | sec 3.53 9.93 18.87 | products [20, 54, 102] | last gap 8.4e-07 | 1.2 GB
+## pass1 span-alt par3d_cyl_time 32 1e-4 smooth
+span-alt   par3d_cyl_time    32 1e-04 smooth | sec 3.07 10.49 17.33 | products [16, 52, 84] | last gap 9.1e-07 | 1.2 GB
+## pass1 span-two par3d_cyl_time 32 1e-4 smooth
+span-two   par3d_cyl_time    32 1e-04 smooth | sec 2.87 8.79 13.52 | products [14, 40, 60] | last gap 9.0e-07 | 1.2 GB
+## pass1 newton par3d_cyl_time 32 1e-4 smooth
+newton     par3d_cyl_time    32 1e-04 smooth | sec 41.33 68.99 91.04 | products [255, 431, 572] | last gap 7.8e-07 | 0.6 GB
+## pass1 newton-two-a par3d_cyl_time 32 1e-4 smooth
+newton-two-a par3d_cyl_time    32 1e-04 smooth | sec 22.28 31.31 48.31 | products [95, 134, 207] | last gap 2.1e-07 | 0.6 GB
+## pass1 newton-two-b par3d_cyl_time 32 1e-4 smooth
+newton-two-b par3d_cyl_time    32 1e-04 smooth | sec 40.66 60.54 81.51 | products [171, 257, 349] | last gap 1.8e-08 | 0.6 GB
+## pass1 schur-a par3d_cyl_time 32 1e-4 smooth
+schur-a    par3d_cyl_time    32 1e-04 smooth | sec 1.02 1.94 2.73 | products [136, 147, 157] | last gap 6.6e-07 | 0.6 GB
+## pass1 schur-b par3d_cyl_time 32 1e-4 smooth
+schur-b    par3d_cyl_time    32 1e-04 smooth | sec 1.30 2.82 3.86 | products [192, 214, 229] | last gap 4.7e-07 | 0.6 GB
+## pass1 schur-path par3d_cyl_time 32 1e-4 smooth
+schur-path par3d_cyl_time    32 1e-04 smooth | sec 5.90 6.96 7.52 | products [242, 254, 262] | last gap 7.5e-08 | 0.6 GB
+## pass1 reference par3d_term 64 1e-3 smooth
+  8 s, relative gap 1.1e-02
+  19 s, relative gap 1.3e-05
+  53 s, relative gap 1.0e-08
+  92 s, relative gap -6.0e-12
+reference par3d_term 64 64 0.001 smooth lumped {'L': np.float64(6.820561184234257e-06), 'cert': np.float64(-6.0176308380732735e-12)} peak memory 2.3 GB
+## pass1 span par3d_term 64 1e-3 smooth
+span       par3d_term        64 1e-03 smooth | sec 9.60 50.12 104.91 | products [6, 30, 60] | last gap 7.7e-07 | 6.0 GB
+## pass1 span-alt par3d_term 64 1e-3 smooth
+span-alt   par3d_term        64 1e-03 smooth | sec 6.63 27.72 42.34 | products [4, 16, 24] | last gap 9.1e-07 | 4.1 GB
+## pass1 span-two par3d_term 64 1e-3 smooth
+span-two   par3d_term        64 1e-03 smooth | sec 10.31 21.20 28.62 | products [6, 12, 16] | last gap 3.0e-07 | 3.2 GB
+## pass1 newton-two-a par3d_term 64 1e-3 smooth
+newton-two-a par3d_term        64 1e-03 smooth | sec 14.99 14.99 33.37 | products [6, 6, 15] | last gap 3.6e-08 | 2.2 GB
+## pass1 newton-two-b par3d_term 64 1e-3 smooth
+newton-two-b par3d_term        64 1e-03 smooth | sec 16.97 16.97 46.65 | products [6, 6, 21] | last gap 5.5e-09 | 2.2 GB
+## pass1 schur-prox par3d_term 64 1e-3 smooth
+schur-prox par3d_term        64 1e-03 smooth | sec 19.62 129.55 303.14 | products [156, 193, 254] | last gap 4.5e-07 | 4.8 GB
+## pass1 reference par3d_term 64 1e-4 smooth
+  21 s, relative gap 1.5e-01
+  52 s, relative gap 3.0e-02
+  84 s, relative gap 1.1e-02
+  121 s, relative gap 6.7e-04
+  168 s, relative gap 1.7e-04
+  212 s, relative gap 1.3e-06
+  284 s, relative gap 3.3e-10
+reference par3d_term 64 64 0.0001 smooth lumped {'L': np.float64(6.87253497112887e-07), 'cert': np.float64(3.294673422971073e-10)} peak memory 2.3 GB
+## pass1 span par3d_term 64 1e-4 smooth
+span       par3d_term        64 1e-04 smooth | sec 20.37 154.78 326.90 | products [12, 86, 180] | last gap 9.7e-07 | 6.0 GB
+## pass1 span-alt par3d_term 64 1e-4 smooth
+span-alt   par3d_term        64 1e-04 smooth | sec 13.98 65.88 142.75 | products [8, 36, 76] | last gap 8.3e-07 | 6.4 GB
+## pass1 span-two par3d_term 64 1e-4 smooth
+span-two   par3d_term        64 1e-04 smooth | sec 10.95 44.38 84.14 | products [6, 24, 44] | last gap 9.5e-07 | 6.1 GB
+## pass1 newton-two-a par3d_term 64 1e-4 smooth
+newton-two-a par3d_term        64 1e-04 smooth | sec 50.09 177.33 232.44 | products [10, 70, 93] | last gap 9.9e-09 | 2.2 GB
+## pass1 newton-two-b par3d_term 64 1e-4 smooth
+newton-two-b par3d_term        64 1e-04 smooth | sec 107.35 188.05 251.42 | products [42, 78, 105] | last gap 3.4e-10 | 2.2 GB
+## pass1 schur-prox par3d_term 64 1e-4 smooth
+schur-prox par3d_term        64 1e-04 smooth | sec 50.09 220.03 379.68 | products [483, 538, 592] | last gap 4.3e-07 | 4.8 GB
+## pass1 reference par3d_term_time 64 1e-3 smooth
+  18 s, relative gap 1.3e-02
+  54 s, relative gap 4.8e-05
+  155 s, relative gap 1.3e-08
+  309 s, relative gap 2.5e-13
+reference par3d_term_time 64 64 0.001 smooth lumped {'L': np.float64(6.833801499120424e-06), 'cert': np.float64(2.545741395465484e-13)} peak memory 4.4 GB
+## pass1 span par3d_term_time 64 1e-3 smooth
+span       par3d_term_time   64 1e-03 smooth | sec 18.19 114.70 222.10 | products [6, 38, 72] | last gap 9.8e-07 | 8.1 GB
+## pass1 span-alt par3d_term_time 64 1e-3 smooth
+span-alt   par3d_term_time   64 1e-03 smooth | sec 18.28 74.87 152.78 | products [6, 24, 48] | last gap 8.7e-07 | 8.3 GB
+## pass1 span-two par3d_term_time 64 1e-3 smooth
+span-two   par3d_term_time   64 1e-03 smooth | sec 18.87 64.71 112.89 | products [6, 20, 34] | last gap 6.1e-07 | 6.4 GB
+## pass1 newton-two-a par3d_term_time 64 1e-3 smooth
+newton-two-a par3d_term_time   64 1e-03 smooth | sec 37.01 83.79 173.41 | products [8, 21, 44] | last gap 8.2e-07 | 4.3 GB
+## pass1 newton-two-b par3d_term_time 64 1e-3 smooth
+newton-two-b par3d_term_time   64 1e-03 smooth | sec 49.71 49.71 139.84 | products [10, 10, 33] | last gap 1.2e-08 | 4.3 GB
+## pass1 schur-prox par3d_term_time 64 1e-3 smooth
+schur-prox par3d_term_time   64 1e-03 smooth | sec 64.77 195.20 595.52 | products [220, 259, 382] | last gap 8.1e-07 | 6.7 GB
+## pass1 reference par3d_term_time 64 1e-4 smooth
+  171 s, relative gap 1.3e-01
+  311 s, relative gap 2.7e-02
+  497 s, relative gap 1.4e-02
+  661 s, relative gap 4.2e-03
+  815 s, relative gap 2.5e-03
+  963 s, relative gap 7.4e-05
+  1247 s, relative gap 2.0e-05
+  1473 s, relative gap 1.3e-07
+  1917 s, relative gap 3.4e-11
+reference par3d_term_time 64 64 0.0001 smooth lumped {'L': np.float64(6.890668618465646e-07), 'cert': np.float64(3.375699719754266e-11)} peak memory 4.4 GB
+## pass1 span par3d_term_time 64 1e-4 smooth
+span       par3d_term_time   64 1e-04 smooth | sec 50.57 343.00 675.81 | products [16, 110, 216] | last gap 9.4e-07 | 8.2 GB
+## pass1 span-alt par3d_term_time 64 1e-4 smooth
+span-alt   par3d_term_time   64 1e-04 smooth | sec 45.39 246.65 537.02 | products [14, 76, 164] | last gap 9.5e-07 | 8.5 GB
+## pass1 span-two par3d_term_time 64 1e-4 smooth
+span-two   par3d_term_time   64 1e-04 smooth | sec 49.43 213.31 408.60 | products [14, 58, 110] | last gap 8.8e-07 | 8.3 GB
+## pass1 newton-two-a par3d_term_time 64 1e-4 smooth
+newton-two-a par3d_term_time   64 1e-04 smooth | sec 425.81 747.46 1228.74 | products [80, 148, 245] | last gap 4.9e-08 | 4.3 GB
+## pass1 newton-two-b par3d_term_time 64 1e-4 smooth
+newton-two-b par3d_term_time   64 1e-04 smooth | sec 613.26 881.98 1341.94 | products [106, 174, 274] | last gap 1.2e-07 | 4.3 GB
+## pass1 schur-prox par3d_term_time 64 1e-4 smooth
+schur-prox par3d_term_time   64 1e-04 smooth | sec 65.08 402.17 676.67 | products [969, 1066, 1148] | last gap 8.4e-07 | 6.7 GB
+## pass1 reference par3d_cyl 64 1e-3 smooth
+  394 s, relative gap 1.2e-01
+  414 s, relative gap 4.5e-04
+  450 s, relative gap 1.6e-06
+  493 s, relative gap 8.9e-09
+reference par3d_cyl 64 64 0.001 smooth lumped {'L': np.float64(0.0008210593061797026), 'cert': np.float64(8.932593109634013e-09)} peak memory 4.8 GB
+## pass1 span par3d_cyl 64 1e-3 smooth
+span       par3d_cyl         64 1e-03 smooth | sec 19.88 35.72 65.33 | products [10, 18, 32] | last gap 5.7e-07 | 8.9 GB
+## pass1 span-alt par3d_cyl 64 1e-3 smooth
+span-alt   par3d_cyl         64 1e-03 smooth | sec 11.99 26.41 35.66 | products [6, 12, 16] | last gap 7.4e-07 | 6.5 GB
+## pass1 span-two par3d_cyl 64 1e-3 smooth
+span-two   par3d_cyl         64 1e-03 smooth | sec 18.09 28.40 33.47 | products [8, 12, 14] | last gap 4.7e-07 | 5.9 GB
+## pass1 newton-two-a par3d_cyl 64 1e-3 smooth
+newton-two-a par3d_cyl         64 1e-03 smooth | sec 27.55 27.55 49.32 | products [11, 11, 20] | last gap 3.6e-09 | 3.8 GB
+## pass1 newton-two-b par3d_cyl 64 1e-3 smooth
+newton-two-b par3d_cyl         64 1e-03 smooth | sec 28.55 45.12 61.84 | products [11, 18, 25] | last gap 2.6e-09 | 3.8 GB
+## pass1 schur-a par3d_cyl 64 1e-3 smooth
+schur-a    par3d_cyl         64 1e-03 smooth | sec 32.57 32.57 72.03 | products [94, 94, 131] | last gap 5.5e-08 | 4.6 GB
+## pass1 schur-b par3d_cyl 64 1e-3 smooth
+schur-b    par3d_cyl         64 1e-03 smooth | sec 54.90 54.90 75.82 | products [133, 133, 152] | last gap 2.3e-08 | 4.6 GB
+## pass1 schur-path par3d_cyl 64 1e-3 smooth
+schur-path par3d_cyl         64 1e-03 smooth | sec 315.75 331.92 390.04 | products [448, 462, 515] | last gap 3.0e-09 | 4.7 GB
+## pass1 reference par3d_cyl 64 1e-4 smooth
+  259 s, relative gap 1.3e-01
+  270 s, relative gap 5.3e-03
+  292 s, relative gap 2.0e-06
+  328 s, relative gap 3.3e-08
+  381 s, relative gap 2.4e-12
+reference par3d_cyl 64 64 0.0001 smooth lumped {'L': np.float64(0.000754960659544046), 'cert': np.float64(2.362554596402333e-12)} peak memory 4.9 GB
+## pass1 span par3d_cyl 64 1e-4 smooth
+span       par3d_cyl         64 1e-04 smooth | sec 39.42 134.46 236.44 | products [18, 56, 98] | last gap 9.9e-07 | 13.5 GB
+## pass1 span-alt par3d_cyl 64 1e-4 smooth
+span-alt   par3d_cyl         64 1e-04 smooth | sec 34.29 97.91 150.53 | products [14, 36, 54] | last gap 6.3e-07 | 14.2 GB
+## pass1 span-two par3d_cyl 64 1e-4 smooth
+span-two   par3d_cyl         64 1e-04 smooth | sec 33.49 76.10 118.49 | products [12, 26, 40] | last gap 7.3e-07 | 11.1 GB
+## pass1 newton-two-a par3d_cyl 64 1e-4 smooth
+newton-two-a par3d_cyl         64 1e-04 smooth | sec 141.77 201.42 265.41 | products [47, 67, 89] | last gap 1.9e-08 | 3.8 GB
+## pass1 newton-two-b par3d_cyl 64 1e-4 smooth
+newton-two-b par3d_cyl         64 1e-04 smooth | sec 176.87 238.13 286.93 | products [59, 81, 98] | last gap 3.9e-09 | 3.8 GB
+## pass1 schur-a par3d_cyl 64 1e-4 smooth
+schur-a    par3d_cyl         64 1e-04 smooth | sec 32.82 58.43 98.05 | products [152, 175, 210] | last gap 2.7e-08 | 4.6 GB
+## pass1 schur-b par3d_cyl 64 1e-4 smooth
+schur-b    par3d_cyl         64 1e-04 smooth | sec 54.27 66.14 81.00 | products [211, 221, 234] | last gap 2.9e-07 | 4.6 GB
+## pass1 schur-path par3d_cyl 64 1e-4 smooth
+schur-path par3d_cyl         64 1e-04 smooth | sec 262.06 278.08 309.55 | products [438, 452, 481] | last gap 2.5e-08 | 4.7 GB
+## pass1 reference par3d_cyl_time 64 1e-3 smooth
+  596 s, relative gap 1.4e-01
+  622 s, relative gap 1.4e-03
+  682 s, relative gap 7.4e-06
+  753 s, relative gap 2.8e-08
+  854 s, relative gap 3.2e-12
+reference par3d_cyl_time 64 64 0.001 smooth lumped {'L': np.float64(0.0008295159066297165), 'cert': np.float64(3.2289726448198053e-12)} peak memory 6.9 GB
+## pass1 span par3d_cyl_time 64 1e-3 smooth
+span       par3d_cyl_time    64 1e-03 smooth | sec 28.68 71.22 130.27 | products [8, 20, 36] | last gap 8.8e-07 | 12.9 GB
+## pass1 span-alt par3d_cyl_time 64 1e-3 smooth
+span-alt   par3d_cyl_time    64 1e-03 smooth | sec 30.09 61.02 93.43 | products [8, 16, 24] | last gap 7.0e-07 | 10.0 GB
+## pass1 span-two par3d_cyl_time 64 1e-3 smooth
+span-two   par3d_cyl_time    64 1e-03 smooth | sec 31.30 48.22 64.80 | products [8, 12, 16] | last gap 1.1e-07 | 8.4 GB
+## pass1 newton-two-a par3d_cyl_time 64 1e-3 smooth
+newton-two-a par3d_cyl_time    64 1e-03 smooth | sec 47.22 75.39 75.39 | products [11, 18, 18] | last gap 2.9e-07 | 5.8 GB
+## pass1 newton-two-b par3d_cyl_time 64 1e-3 smooth
+newton-two-b par3d_cyl_time    64 1e-03 smooth | sec 48.46 76.09 103.42 | products [11, 18, 25] | last gap 1.3e-09 | 5.9 GB
+## pass1 schur-a par3d_cyl_time 64 1e-3 smooth
+schur-a    par3d_cyl_time    64 1e-03 smooth | sec 55.03 55.03 120.22 | products [125, 125, 169] | last gap 2.6e-08 | 6.6 GB
+## pass1 schur-b par3d_cyl_time 64 1e-3 smooth
+schur-b    par3d_cyl_time    64 1e-03 smooth | sec 96.49 96.49 135.08 | products [160, 160, 186] | last gap 1.6e-08 | 6.5 GB
+## pass1 schur-path par3d_cyl_time 64 1e-3 smooth
+schur-path par3d_cyl_time    64 1e-03 smooth | sec 602.16 645.84 702.72 | products [597, 625, 662] | last gap 2.7e-08 | 6.6 GB
+## pass1 reference par3d_cyl_time 64 1e-4 smooth
+  463 s, relative gap 1.7e-01
+  481 s, relative gap 4.4e-02
+  507 s, relative gap 5.1e-03
+  537 s, relative gap 5.3e-04
+  567 s, relative gap 2.3e-06
+  641 s, relative gap 7.6e-09
+reference par3d_cyl_time 64 64 0.0001 smooth lumped {'L': np.float64(0.0007635118208968661), 'cert': np.float64(7.589642581073974e-09)} peak memory 6.9 GB
+## pass1 span par3d_cyl_time 64 1e-4 smooth
+span       par3d_cyl_time    64 1e-04 smooth | sec 59.39 199.81 371.54 | products [16, 52, 96] | last gap 9.3e-07 | 15.6 GB
+## pass1 span-alt par3d_cyl_time 64 1e-4 smooth
+span-alt   par3d_cyl_time    64 1e-04 smooth | sec 56.47 152.25 257.25 | products [14, 36, 60] | last gap 7.0e-07 | 16.2 GB
+## pass1 span-two par3d_cyl_time 64 1e-4 smooth
+span-two   par3d_cyl_time    64 1e-04 smooth | sec 52.70 117.77 175.73 | products [12, 26, 38] | last gap 8.4e-07 | 13.1 GB
+## pass1 newton-two-a par3d_cyl_time 64 1e-4 smooth
+newton-two-a par3d_cyl_time    64 1e-04 smooth | sec 200.35 378.30 440.60 | products [38, 76, 89] | last gap 2.6e-07 | 5.9 GB
+## pass1 newton-two-b par3d_cyl_time 64 1e-4 smooth
+newton-two-b par3d_cyl_time    64 1e-04 smooth | sec 336.44 508.00 619.03 | products [65, 102, 126] | last gap 8.3e-07 | 5.9 GB
+## pass1 schur-a par3d_cyl_time 64 1e-4 smooth
+schur-a    par3d_cyl_time    64 1e-04 smooth | sec 54.36 84.21 139.19 | products [199, 218, 253] | last gap 2.2e-07 | 6.6 GB
+## pass2 span par3d_term 16 1e-3 smooth
+span       par3d_term        16 1e-03 smooth | sec 0.04 0.14 0.24 | products [10, 36, 60] | last gap 9.1e-07 | 0.2 GB
+## pass2 span-alt par3d_term 16 1e-3 smooth
+span-alt   par3d_term        16 1e-03 smooth | sec 0.04 0.13 0.20 | products [10, 32, 48] | last gap 8.1e-07 | 0.2 GB
+## pass2 span-two par3d_term 16 1e-3 smooth
+span-two   par3d_term        16 1e-03 smooth | sec 0.04 0.11 0.17 | products [8, 24, 38] | last gap 6.7e-07 | 0.2 GB
+## pass2 newton par3d_term 16 1e-3 smooth
+newton     par3d_term        16 1e-03 smooth | sec 0.22 0.36 0.57 | products [56, 95, 152] | last gap 2.4e-10 | 0.2 GB
+## pass2 newton-two-a par3d_term 16 1e-3 smooth
+newton-two-a par3d_term        16 1e-03 smooth | sec 0.11 0.21 0.35 | products [21, 42, 71] | last gap 4.8e-10 | 0.2 GB
+## pass2 newton-two-b par3d_term 16 1e-3 smooth
+newton-two-b par3d_term        16 1e-03 smooth | sec 0.14 0.22 0.36 | products [27, 44, 73] | last gap 4.1e-09 | 0.2 GB
+## pass2 schur-prox par3d_term 16 1e-3 smooth
+schur-prox par3d_term        16 1e-03 smooth | sec 0.16 0.26 0.35 | products [98, 108, 118] | last gap 3.8e-07 | 0.2 GB
+## pass2 span par3d_term 16 1e-4 smooth
+span       par3d_term        16 1e-04 smooth | sec 0.10 0.29 0.52 | products [24, 70, 126] | last gap 9.5e-07 | 0.2 GB
+## pass2 span-alt par3d_term 16 1e-4 smooth
+span-alt   par3d_term        16 1e-04 smooth | sec 0.07 0.22 0.41 | products [16, 52, 96] | last gap 7.5e-07 | 0.2 GB
+## pass2 span-two par3d_term 16 1e-4 smooth
+span-two   par3d_term        16 1e-04 smooth | sec 0.07 0.17 0.29 | products [14, 38, 64] | last gap 4.8e-07 | 0.2 GB
+## pass2 newton par3d_term 16 1e-4 smooth
+newton     par3d_term        16 1e-04 smooth | sec 2.68 2.98 3.43 | products [739, 824, 949] | last gap 3.6e-08 | 0.2 GB
+## pass2 newton-two-a par3d_term 16 1e-4 smooth
+newton-two-a par3d_term        16 1e-04 smooth | sec 1.83 2.00 2.20 | products [371, 406, 449] | last gap 1.4e-07 | 0.2 GB
+## pass2 newton-two-b par3d_term 16 1e-4 smooth
+newton-two-b par3d_term        16 1e-04 smooth | sec 1.88 2.16 2.16 | products [385, 446, 446] | last gap 1.5e-07 | 0.2 GB
+## pass2 schur-prox par3d_term 16 1e-4 smooth
+schur-prox par3d_term        16 1e-04 smooth | sec 0.49 0.57 0.82 | products [381, 389, 415] | last gap 6.6e-07 | 0.2 GB
+## pass2 span par3d_term_time 16 1e-3 smooth
+span       par3d_term_time   16 1e-03 smooth | sec 0.09 0.29 0.50 | products [14, 48, 82] | last gap 7.7e-07 | 0.2 GB
+## pass2 span-alt par3d_term_time 16 1e-3 smooth
+span-alt   par3d_term_time   16 1e-03 smooth | sec 0.08 0.25 0.43 | products [12, 40, 68] | last gap 7.4e-07 | 0.2 GB
+## pass2 span-two par3d_term_time 16 1e-3 smooth
+span-two   par3d_term_time   16 1e-03 smooth | sec 0.07 0.25 0.40 | products [10, 36, 58] | last gap 9.3e-07 | 0.2 GB
+## pass2 newton par3d_term_time 16 1e-3 smooth
+newton     par3d_term_time   16 1e-03 smooth | sec 0.89 1.33 1.59 | products [150, 228, 273] | last gap 6.3e-07 | 0.2 GB
+## pass2 newton-two-a par3d_term_time 16 1e-3 smooth
+newton-two-a par3d_term_time   16 1e-03 smooth | sec 0.73 1.05 1.35 | products [95, 139, 181] | last gap 7.8e-08 | 0.2 GB
+## pass2 newton-two-b par3d_term_time 16 1e-3 smooth
+newton-two-b par3d_term_time   16 1e-03 smooth | sec 0.65 0.81 1.11 | products [87, 110, 151] | last gap 8.9e-09 | 0.2 GB
+## pass2 schur-prox par3d_term_time 16 1e-3 smooth
+schur-prox par3d_term_time   16 1e-03 smooth | sec 0.18 0.26 0.39 | products [141, 149, 163] | last gap 1.9e-07 | 0.2 GB
+## pass2 span par3d_term_time 16 1e-4 smooth
+span       par3d_term_time   16 1e-04 smooth | sec 0.21 0.72 1.18 | products [34, 114, 188] | last gap 8.4e-07 | 0.2 GB
+## pass2 span-alt par3d_term_time 16 1e-4 smooth
+span-alt   par3d_term_time   16 1e-04 smooth | sec 0.17 0.60 0.99 | products [26, 92, 152] | last gap 9.4e-07 | 0.2 GB
+## pass2 span-two par3d_term_time 16 1e-4 smooth
+span-two   par3d_term_time   16 1e-04 smooth | sec 0.15 0.55 0.90 | products [22, 82, 134] | last gap 9.8e-07 | 0.2 GB
+## pass2 newton par3d_term_time 16 1e-4 smooth
+newton     par3d_term_time   16 1e-04 smooth | sec 3.86 4.56 5.11 | products [646, 768, 863] | last gap 1.6e-07 | 0.2 GB
+## pass2 newton-two-a par3d_term_time 16 1e-4 smooth
+newton-two-a par3d_term_time   16 1e-04 smooth | sec 4.42 5.62 6.20 | products [587, 752, 833] | last gap 6.6e-09 | 0.2 GB
+## pass2 newton-two-b par3d_term_time 16 1e-4 smooth
+newton-two-b par3d_term_time   16 1e-04 smooth | sec 4.67 5.36 6.24 | products [628, 727, 854] | last gap 6.2e-11 | 0.2 GB
+## pass2 schur-prox par3d_term_time 16 1e-4 smooth
+schur-prox par3d_term_time   16 1e-04 smooth | sec 2.47 2.59 2.88 | products [871, 883, 913] | last gap 8.9e-07 | 0.2 GB
+## pass2 span par3d_cyl 16 1e-3 smooth
+span       par3d_cyl         16 1e-03 smooth | sec 0.06 0.11 0.16 | products [12, 24, 34] | last gap 8.8e-07 | 0.2 GB
+## pass2 span-alt par3d_cyl 16 1e-3 smooth
+span-alt   par3d_cyl         16 1e-03 smooth | sec 0.06 0.12 0.18 | products [12, 22, 34] | last gap 5.6e-07 | 0.2 GB
+## pass2 span-two par3d_cyl 16 1e-3 smooth
+span-two   par3d_cyl         16 1e-03 smooth | sec 0.06 0.11 0.17 | products [12, 20, 30] | last gap 5.1e-07 | 0.2 GB
+## pass2 newton par3d_cyl 16 1e-3 smooth
+newton     par3d_cyl         16 1e-03 smooth | sec 0.14 0.27 0.36 | products [32, 68, 89] | last gap 6.4e-08 | 0.2 GB
+## pass2 newton-two-a par3d_cyl 16 1e-3 smooth
+newton-two-a par3d_cyl         16 1e-03 smooth | sec 0.15 0.21 0.29 | products [28, 40, 55] | last gap 5.4e-08 | 0.2 GB
+## pass2 newton-two-b par3d_cyl 16 1e-3 smooth
+newton-two-b par3d_cyl         16 1e-03 smooth | sec 0.19 0.26 0.26 | products [34, 47, 47] | last gap 5.7e-07 | 0.2 GB
+## pass2 schur-a par3d_cyl 16 1e-3 smooth
+schur-a    par3d_cyl         16 1e-03 smooth | sec 0.04 0.05 0.06 | products [40, 43, 47] | last gap 4.6e-09 | 0.2 GB
+## pass2 schur-b par3d_cyl 16 1e-3 smooth
+schur-b    par3d_cyl         16 1e-03 smooth | sec 0.04 0.06 0.06 | products [52, 56, 56] | last gap 7.4e-08 | 0.2 GB
+## pass2 schur-path par3d_cyl 16 1e-3 smooth
+schur-path par3d_cyl         16 1e-03 smooth | sec 0.13 0.14 0.15 | products [82, 85, 88] | last gap 2.3e-07 | 0.2 GB
+## pass2 span par3d_cyl 16 1e-4 smooth
+span       par3d_cyl         16 1e-04 smooth | sec 0.13 0.37 0.61 | products [24, 68, 114] | last gap 8.3e-07 | 0.3 GB
+## pass2 span-alt par3d_cyl 16 1e-4 smooth
+span-alt   par3d_cyl         16 1e-04 smooth | sec 0.13 0.41 0.63 | products [22, 68, 104] | last gap 8.1e-07 | 0.3 GB
+## pass2 span-two par3d_cyl 16 1e-4 smooth
+span-two   par3d_cyl         16 1e-04 smooth | sec 0.11 0.40 0.61 | products [18, 58, 88] | last gap 8.8e-07 | 0.3 GB
+## pass2 newton par3d_cyl 16 1e-4 smooth
+newton     par3d_cyl         16 1e-04 smooth | sec 1.05 1.65 2.23 | products [262, 414, 563] | last gap 9.0e-08 | 0.2 GB
+## pass2 newton-two-a par3d_cyl 16 1e-4 smooth
+newton-two-a par3d_cyl         16 1e-04 smooth | sec 1.06 1.48 1.98 | products [176, 243, 325] | last gap 7.9e-09 | 0.2 GB
+## pass2 newton-two-b par3d_cyl 16 1e-4 smooth
+newton-two-b par3d_cyl         16 1e-04 smooth | sec 1.63 2.53 2.53 | products [268, 412, 412] | last gap 9.5e-07 | 0.2 GB
+## pass2 schur-a par3d_cyl 16 1e-4 smooth
+schur-a    par3d_cyl         16 1e-04 smooth | sec 0.08 0.14 0.15 | products [78, 92, 98] | last gap 2.5e-10 | 0.2 GB
+## pass2 schur-b par3d_cyl 16 1e-4 smooth
+schur-b    par3d_cyl         16 1e-04 smooth | sec 0.09 0.19 0.21 | products [94, 123, 130] | last gap 2.7e-08 | 0.2 GB
+## pass2 schur-path par3d_cyl 16 1e-4 smooth
+schur-path par3d_cyl         16 1e-04 smooth | sec 0.18 0.22 0.23 | products [121, 129, 133] | last gap 1.3e-08 | 0.2 GB
+## pass2 span par3d_cyl_time 16 1e-3 smooth
+span       par3d_cyl_time    16 1e-03 smooth | sec 0.10 0.20 0.32 | products [14, 28, 44] | last gap 7.5e-07 | 0.3 GB
+## pass2 span-alt par3d_cyl_time 16 1e-3 smooth
+span-alt   par3d_cyl_time    16 1e-03 smooth | sec 0.09 0.21 0.29 | products [12, 28, 38] | last gap 7.6e-07 | 0.3 GB
+## pass2 span-two par3d_cyl_time 16 1e-3 smooth
+span-two   par3d_cyl_time    16 1e-03 smooth | sec 0.09 0.19 0.27 | products [12, 24, 34] | last gap 5.1e-07 | 0.3 GB
+## pass2 newton par3d_cyl_time 16 1e-3 smooth
+newton     par3d_cyl_time    16 1e-03 smooth | sec 0.34 0.67 0.85 | products [53, 108, 137] | last gap 7.8e-10 | 0.2 GB
+## pass2 newton-two-a par3d_cyl_time 16 1e-3 smooth
+newton-two-a par3d_cyl_time    16 1e-03 smooth | sec 0.28 0.43 0.53 | products [35, 55, 68] | last gap 1.2e-07 | 0.2 GB
+## pass2 newton-two-b par3d_cyl_time 16 1e-3 smooth
+newton-two-b par3d_cyl_time    16 1e-03 smooth | sec 0.41 0.51 0.62 | products [51, 64, 79] | last gap 5.5e-07 | 0.2 GB
+## pass2 schur-a par3d_cyl_time 16 1e-3 smooth
+schur-a    par3d_cyl_time    16 1e-03 smooth | sec 0.04 0.06 0.09 | products [46, 52, 60] | last gap 1.9e-09 | 0.2 GB
+## pass2 schur-b par3d_cyl_time 16 1e-3 smooth
+schur-b    par3d_cyl_time    16 1e-03 smooth | sec 0.05 0.07 0.08 | products [61, 66, 71] | last gap 3.5e-09 | 0.2 GB
+## pass2 schur-path par3d_cyl_time 16 1e-3 smooth
+schur-path par3d_cyl_time    16 1e-03 smooth | sec 0.16 0.19 0.19 | products [100, 107, 107] | last gap 7.3e-07 | 0.2 GB
+## pass2 span par3d_cyl_time 16 1e-4 smooth
+span       par3d_cyl_time    16 1e-04 smooth | sec 0.18 0.50 0.84 | products [24, 66, 112] | last gap 9.6e-07 | 0.3 GB
+## pass2 span-alt par3d_cyl_time 16 1e-4 smooth
+span-alt   par3d_cyl_time    16 1e-04 smooth | sec 0.17 0.53 0.87 | products [20, 64, 106] | last gap 9.9e-07 | 0.3 GB
+## pass2 span-two par3d_cyl_time 16 1e-4 smooth
+span-two   par3d_cyl_time    16 1e-04 smooth | sec 0.16 0.53 0.83 | products [18, 58, 90] | last gap 1.0e-06 | 0.3 GB
+## pass2 newton par3d_cyl_time 16 1e-4 smooth
+newton     par3d_cyl_time    16 1e-04 smooth | sec 2.11 3.28 3.89 | products [334, 525, 627] | last gap 1.7e-07 | 0.2 GB
+## pass2 newton-two-a par3d_cyl_time 16 1e-4 smooth
+newton-two-a par3d_cyl_time    16 1e-04 smooth | sec 1.95 3.27 3.72 | products [222, 375, 427] | last gap 9.8e-07 | 0.2 GB
+## pass2 newton-two-b par3d_cyl_time 16 1e-4 smooth
+newton-two-b par3d_cyl_time    16 1e-04 smooth | sec 3.19 4.68 5.42 | products [361, 531, 617] | last gap 2.0e-07 | 0.2 GB
+## pass2 schur-a par3d_cyl_time 16 1e-4 smooth
+schur-a    par3d_cyl_time    16 1e-04 smooth | sec 0.11 0.18 0.21 | products [98, 117, 127] | last gap 2.7e-09 | 0.2 GB
+## pass2 schur-b par3d_cyl_time 16 1e-4 smooth
+schur-b    par3d_cyl_time    16 1e-04 smooth | sec 0.12 0.23 0.27 | products [132, 166, 179] | last gap 7.2e-08 | 0.2 GB
+## pass2 schur-path par3d_cyl_time 16 1e-4 smooth
+schur-path par3d_cyl_time    16 1e-04 smooth | sec 0.26 0.27 0.29 | products [159, 164, 168] | last gap 7.1e-07 | 0.2 GB
+## pass2 span par3d_term 32 1e-3 smooth
+span       par3d_term        32 1e-03 smooth | sec 0.48 2.56 5.17 | products [6, 32, 62] | last gap 7.6e-07 | 0.6 GB
+## pass2 span-alt par3d_term 32 1e-3 smooth
+span-alt   par3d_term        32 1e-03 smooth | sec 0.49 1.65 3.35 | products [6, 20, 40] | last gap 5.2e-07 | 0.6 GB
+## pass2 span-two par3d_term 32 1e-3 smooth
+span-two   par3d_term        32 1e-03 smooth | sec 0.51 1.20 2.25 | products [6, 14, 26] | last gap 4.3e-07 | 0.5 GB
+## pass2 newton par3d_term 32 1e-3 smooth
+newton     par3d_term        32 1e-03 smooth | sec 0.83 6.66 10.52 | products [8, 82, 131] | last gap 1.3e-08 | 0.3 GB
+## pass2 newton-two-a par3d_term 32 1e-3 smooth
+newton-two-a par3d_term        32 1e-03 smooth | sec 0.74 1.93 3.54 | products [6, 19, 36] | last gap 3.4e-09 | 0.4 GB
+## pass2 newton-two-b par3d_term 32 1e-3 smooth
+newton-two-b par3d_term        32 1e-03 smooth | sec 1.19 2.16 3.95 | products [10, 21, 40] | last gap 1.5e-09 | 0.3 GB
+## pass2 schur-prox par3d_term 32 1e-3 smooth
+schur-prox par3d_term        32 1e-03 smooth | sec 1.64 2.42 5.03 | products [129, 133, 147] | last gap 4.6e-07 | 0.5 GB
+## pass2 span par3d_term 32 1e-4 smooth
+span       par3d_term        32 1e-04 smooth | sec 1.16 7.48 14.61 | products [14, 88, 170] | last gap 9.3e-07 | 0.6 GB
+## pass2 span-alt par3d_term 32 1e-4 smooth
+span-alt   par3d_term        32 1e-04 smooth | sec 0.84 4.14 8.29 | products [10, 48, 94] | last gap 9.4e-07 | 0.6 GB
+## pass2 span-two par3d_term 32 1e-4 smooth
+span-two   par3d_term        32 1e-04 smooth | sec 1.04 2.71 5.25 | products [12, 32, 60] | last gap 9.7e-07 | 0.6 GB
+## pass2 newton par3d_term 32 1e-4 smooth
+newton     par3d_term        32 1e-04 smooth | sec 24.27 57.71 66.85 | products [281, 702, 817] | last gap 3.3e-08 | 0.3 GB
+## pass2 newton-two-a par3d_term 32 1e-4 smooth
+newton-two-a par3d_term        32 1e-04 smooth | sec 11.53 15.30 18.97 | products [90, 126, 159] | last gap 2.3e-07 | 0.4 GB
+## pass2 newton-two-b par3d_term 32 1e-4 smooth
+newton-two-b par3d_term        32 1e-04 smooth | sec 14.13 18.41 18.41 | products [115, 156, 156] | last gap 4.6e-08 | 0.4 GB
+## pass2 schur-prox par3d_term 32 1e-4 smooth
+schur-prox par3d_term        32 1e-04 smooth | sec 5.50 9.51 12.89 | products [429, 450, 468] | last gap 4.3e-07 | 0.5 GB
+## pass2 span par3d_term_time 32 1e-3 smooth
+span       par3d_term_time   32 1e-03 smooth | sec 1.17 6.14 10.93 | products [8, 42, 74] | last gap 9.5e-07 | 0.7 GB
+## pass2 span-alt par3d_term_time 32 1e-3 smooth
+span-alt   par3d_term_time   32 1e-03 smooth | sec 1.23 4.45 9.35 | products [8, 30, 62] | last gap 7.4e-07 | 0.8 GB
+## pass2 span-two par3d_term_time 32 1e-3 smooth
+span-two   par3d_term_time   32 1e-03 smooth | sec 0.91 4.04 7.45 | products [6, 26, 46] | last gap 8.6e-07 | 0.7 GB
+## pass2 newton par3d_term_time 32 1e-3 smooth
+newton     par3d_term_time   32 1e-03 smooth | sec 2.93 22.67 29.75 | products [16, 153, 202] | last gap 6.4e-08 | 0.5 GB
+## pass2 newton-two-a par3d_term_time 32 1e-3 smooth
+newton-two-a par3d_term_time   32 1e-03 smooth | sec 2.75 12.33 15.53 | products [12, 65, 82] | last gap 4.7e-07 | 0.5 GB
+## pass2 newton-two-b par3d_term_time 32 1e-3 smooth
+newton-two-b par3d_term_time   32 1e-03 smooth | sec 3.08 7.08 13.24 | products [14, 37, 70] | last gap 9.8e-09 | 0.5 GB
+## pass2 schur-prox par3d_term_time 32 1e-3 smooth
+schur-prox par3d_term_time   32 1e-03 smooth | sec 1.96 3.82 6.48 | products [174, 183, 197] | last gap 2.5e-07 | 0.6 GB
+## pass2 span par3d_term_time 32 1e-4 smooth
+span       par3d_term_time   32 1e-04 smooth | sec 4.10 17.63 33.55 | products [28, 118, 224] | last gap 9.1e-07 | 0.7 GB
+## pass2 span-alt par3d_term_time 32 1e-4 smooth
+span-alt   par3d_term_time   32 1e-04 smooth | sec 3.28 13.32 27.21 | products [22, 88, 178] | last gap 9.7e-07 | 0.8 GB
+## pass2 span-two par3d_term_time 32 1e-4 smooth
+span-two   par3d_term_time   32 1e-04 smooth | sec 2.52 11.42 23.29 | products [16, 72, 148] | last gap 8.9e-07 | 0.7 GB
+## pass2 newton par3d_term_time 32 1e-4 smooth
+newton     par3d_term_time   32 1e-04 smooth | sec 82.59 96.68 116.87 | products [564, 663, 802] | last gap 7.2e-07 | 0.5 GB
+## pass2 newton-two-a par3d_term_time 32 1e-4 smooth
+newton-two-a par3d_term_time   32 1e-04 smooth | sec 47.31 90.75 111.39 | products [230, 445, 547] | last gap 4.6e-08 | 0.5 GB
+## pass2 newton-two-b par3d_term_time 32 1e-4 smooth
+newton-two-b par3d_term_time   32 1e-04 smooth | sec 75.48 83.32 114.60 | products [380, 419, 569] | last gap 4.6e-08 | 0.5 GB
+## pass2 schur-prox par3d_term_time 32 1e-4 smooth
+schur-prox par3d_term_time   32 1e-04 smooth | sec 8.82 11.85 20.63 | products [920, 935, 980] | last gap 9.1e-07 | 0.6 GB
+## pass2 span par3d_cyl 32 1e-3 smooth
+span       par3d_cyl         32 1e-03 smooth | sec 0.92 1.89 3.25 | products [10, 20, 34] | last gap 6.0e-07 | 0.8 GB
+## pass2 span-alt par3d_cyl 32 1e-3 smooth
+span-alt   par3d_cyl         32 1e-03 smooth | sec 0.82 1.68 2.78 | products [8, 16, 26] | last gap 9.2e-07 | 0.7 GB
+## pass2 span-two par3d_cyl 32 1e-3 smooth
+span-two   par3d_cyl         32 1e-03 smooth | sec 1.10 1.82 2.33 | products [10, 16, 20] | last gap 7.5e-07 | 0.7 GB
+## pass2 newton par3d_cyl 32 1e-3 smooth
+newton     par3d_cyl         32 1e-03 smooth | sec 2.11 3.76 6.39 | products [23, 42, 73] | last gap 2.3e-08 | 0.4 GB
+## pass2 newton-two-a par3d_cyl 32 1e-3 smooth
+newton-two-a par3d_cyl         32 1e-03 smooth | sec 1.68 2.43 3.66 | products [15, 22, 33] | last gap 9.6e-09 | 0.4 GB
+## pass2 newton-two-b par3d_cyl 32 1e-3 smooth
+newton-two-b par3d_cyl         32 1e-03 smooth | sec 1.73 2.70 3.89 | products [15, 24, 35] | last gap 7.7e-09 | 0.4 GB
+## pass2 schur-a par3d_cyl 32 1e-3 smooth
+schur-a    par3d_cyl         32 1e-03 smooth | sec 0.81 0.81 1.48 | products [57, 57, 68] | last gap 2.6e-09 | 0.5 GB
+## pass2 schur-b par3d_cyl 32 1e-3 smooth
+schur-b    par3d_cyl         32 1e-03 smooth | sec 0.92 0.92 1.49 | products [75, 75, 85] | last gap 2.3e-09 | 0.5 GB
+## pass2 schur-path par3d_cyl 32 1e-3 smooth
+schur-path par3d_cyl         32 1e-03 smooth | sec 4.60 5.06 5.53 | products [159, 167, 175] | last gap 1.8e-08 | 0.5 GB
+## pass2 span par3d_cyl 32 1e-4 smooth
+span       par3d_cyl         32 1e-04 smooth | sec 1.84 6.10 11.44 | products [18, 54, 100] | last gap 8.9e-07 | 1.1 GB
+## pass2 span-alt par3d_cyl 32 1e-4 smooth
+span-alt   par3d_cyl         32 1e-04 smooth | sec 1.86 6.72 10.69 | products [16, 52, 80] | last gap 9.5e-07 | 1.1 GB
+## pass2 span-two par3d_cyl 32 1e-4 smooth
+span-two   par3d_cyl         32 1e-04 smooth | sec 1.77 5.96 8.80 | products [14, 42, 62] | last gap 9.0e-07 | 1.1 GB
+## pass2 newton par3d_cyl 32 1e-4 smooth
+newton     par3d_cyl         32 1e-04 smooth | sec 15.76 26.97 38.76 | products [177, 310, 451] | last gap 1.7e-07 | 0.4 GB
+## pass2 newton-two-a par3d_cyl 32 1e-4 smooth
+newton-two-a par3d_cyl         32 1e-04 smooth | sec 11.10 17.27 20.30 | products [79, 124, 145] | last gap 6.3e-07 | 0.4 GB
+## pass2 newton-two-b par3d_cyl 32 1e-4 smooth
+newton-two-b par3d_cyl         32 1e-04 smooth | sec 13.12 21.34 27.57 | products [94, 153, 199] | last gap 1.2e-08 | 0.4 GB
+## pass2 schur-a par3d_cyl 32 1e-4 smooth
+schur-a    par3d_cyl         32 1e-04 smooth | sec 0.96 1.53 2.16 | products [108, 117, 127] | last gap 5.3e-08 | 0.5 GB
+## pass2 schur-b par3d_cyl 32 1e-4 smooth
+schur-b    par3d_cyl         32 1e-04 smooth | sec 0.95 1.63 1.95 | products [140, 151, 156] | last gap 4.9e-07 | 0.5 GB
+## pass2 schur-path par3d_cyl 32 1e-4 smooth
+schur-path par3d_cyl         32 1e-04 smooth | sec 4.29 4.55 5.11 | products [193, 197, 207] | last gap 4.5e-09 | 0.5 GB
+## pass2 span par3d_cyl_time 32 1e-3 smooth
+span       par3d_cyl_time    32 1e-03 smooth | sec 1.96 3.98 6.79 | products [12, 24, 40] | last gap 5.9e-07 | 1.0 GB
+## pass2 span-alt par3d_cyl_time 32 1e-3 smooth
+span-alt   par3d_cyl_time    32 1e-03 smooth | sec 1.39 3.55 5.02 | products [8, 20, 28] | last gap 8.7e-07 | 0.9 GB
+## pass2 span-two par3d_cyl_time 32 1e-3 smooth
+span-two   par3d_cyl_time    32 1e-03 smooth | sec 1.82 2.97 4.54 | products [10, 16, 24] | last gap 3.2e-07 | 0.8 GB
+## pass2 newton par3d_cyl_time 32 1e-3 smooth
+newton     par3d_cyl_time    32 1e-03 smooth | sec 4.35 11.64 16.69 | products [27, 75, 108] | last gap 2.8e-09 | 0.6 GB
+## pass2 newton-two-a par3d_cyl_time 32 1e-3 smooth
+newton-two-a par3d_cyl_time    32 1e-03 smooth | sec 2.58 3.87 5.93 | products [13, 20, 31] | last gap 2.0e-08 | 0.6 GB
+## pass2 newton-two-b par3d_cyl_time 32 1e-3 smooth
+newton-two-b par3d_cyl_time    32 1e-03 smooth | sec 4.83 4.83 7.25 | products [24, 24, 37] | last gap 2.2e-07 | 0.6 GB
+## pass2 schur-a par3d_cyl_time 32 1e-3 smooth
+schur-a    par3d_cyl_time    32 1e-03 smooth | sec 1.15 1.15 1.66 | products [73, 73, 80] | last gap 2.0e-07 | 0.6 GB
+## pass2 schur-b par3d_cyl_time 32 1e-3 smooth
+schur-b    par3d_cyl_time    32 1e-03 smooth | sec 0.58 1.37 1.97 | products [76, 88, 97] | last gap 2.0e-08 | 0.6 GB
+## pass2 schur-path par3d_cyl_time 32 1e-3 smooth
+schur-path par3d_cyl_time    32 1e-03 smooth | sec 6.59 6.59 7.09 | products [203, 203, 211] | last gap 4.1e-07 | 0.6 GB
+## pass2 span par3d_cyl_time 32 1e-4 smooth
+span       par3d_cyl_time    32 1e-04 smooth | sec 3.47 9.76 18.49 | products [20, 54, 102] | last gap 8.4e-07 | 1.2 GB
+## pass2 span-alt par3d_cyl_time 32 1e-4 smooth
+span-alt   par3d_cyl_time    32 1e-04 smooth | sec 3.02 10.37 17.09 | products [16, 52, 84] | last gap 9.1e-07 | 1.2 GB
+## pass2 span-two par3d_cyl_time 32 1e-4 smooth
+span-two   par3d_cyl_time    32 1e-04 smooth | sec 2.81 8.66 13.31 | products [14, 40, 60] | last gap 9.0e-07 | 1.2 GB
+## pass2 newton par3d_cyl_time 32 1e-4 smooth
+newton     par3d_cyl_time    32 1e-04 smooth | sec 39.57 65.98 87.05 | products [255, 431, 572] | last gap 7.8e-07 | 0.6 GB
+## pass2 newton-two-a par3d_cyl_time 32 1e-4 smooth
+newton-two-a par3d_cyl_time    32 1e-04 smooth | sec 21.77 30.55 47.13 | products [95, 134, 207] | last gap 2.1e-07 | 0.6 GB
+## pass2 newton-two-b par3d_cyl_time 32 1e-4 smooth
+newton-two-b par3d_cyl_time    32 1e-04 smooth | sec 39.48 58.69 79.01 | products [171, 257, 349] | last gap 1.8e-08 | 0.6 GB
+## pass2 schur-a par3d_cyl_time 32 1e-4 smooth
+schur-a    par3d_cyl_time    32 1e-04 smooth | sec 0.96 1.78 2.47 | products [136, 147, 157] | last gap 6.6e-07 | 0.6 GB
+## pass2 schur-b par3d_cyl_time 32 1e-4 smooth
+schur-b    par3d_cyl_time    32 1e-04 smooth | sec 1.23 2.63 3.58 | products [192, 214, 229] | last gap 4.7e-07 | 0.6 GB
+## pass2 schur-path par3d_cyl_time 32 1e-4 smooth
+schur-path par3d_cyl_time    32 1e-04 smooth | sec 5.42 6.38 6.88 | products [242, 254, 262] | last gap 7.5e-08 | 0.6 GB
+## pass3 span par3d_term 16 1e-3 smooth
+span       par3d_term        16 1e-03 smooth | sec 0.04 0.14 0.24 | products [10, 36, 60] | last gap 9.1e-07 | 0.2 GB
+## pass3 span-alt par3d_term 16 1e-3 smooth
+span-alt   par3d_term        16 1e-03 smooth | sec 0.04 0.13 0.20 | products [10, 32, 48] | last gap 8.1e-07 | 0.2 GB
+## pass3 span-two par3d_term 16 1e-3 smooth
+span-two   par3d_term        16 1e-03 smooth | sec 0.04 0.11 0.17 | products [8, 24, 38] | last gap 6.7e-07 | 0.2 GB
+## pass3 newton par3d_term 16 1e-3 smooth
+newton     par3d_term        16 1e-03 smooth | sec 0.22 0.36 0.56 | products [56, 95, 152] | last gap 2.4e-10 | 0.2 GB
+## pass3 newton-two-a par3d_term 16 1e-3 smooth
+newton-two-a par3d_term        16 1e-03 smooth | sec 0.11 0.21 0.35 | products [21, 42, 71] | last gap 4.8e-10 | 0.2 GB
+## pass3 newton-two-b par3d_term 16 1e-3 smooth
+newton-two-b par3d_term        16 1e-03 smooth | sec 0.14 0.22 0.36 | products [27, 44, 73] | last gap 4.1e-09 | 0.2 GB
+## pass3 schur-prox par3d_term 16 1e-3 smooth
+schur-prox par3d_term        16 1e-03 smooth | sec 0.16 0.26 0.34 | products [98, 108, 118] | last gap 3.8e-07 | 0.2 GB
+## pass3 span par3d_term 16 1e-4 smooth
+span       par3d_term        16 1e-04 smooth | sec 0.10 0.29 0.52 | products [24, 70, 126] | last gap 9.5e-07 | 0.2 GB
+## pass3 span-alt par3d_term 16 1e-4 smooth
+span-alt   par3d_term        16 1e-04 smooth | sec 0.07 0.22 0.41 | products [16, 52, 96] | last gap 7.5e-07 | 0.2 GB
+## pass3 span-two par3d_term 16 1e-4 smooth
+span-two   par3d_term        16 1e-04 smooth | sec 0.07 0.17 0.29 | products [14, 38, 64] | last gap 4.8e-07 | 0.2 GB
+## pass3 newton par3d_term 16 1e-4 smooth
+newton     par3d_term        16 1e-04 smooth | sec 2.71 3.02 3.47 | products [739, 824, 949] | last gap 3.6e-08 | 0.2 GB
+## pass3 newton-two-a par3d_term 16 1e-4 smooth
+newton-two-a par3d_term        16 1e-04 smooth | sec 1.86 2.03 2.23 | products [371, 406, 449] | last gap 1.4e-07 | 0.2 GB
+## pass3 newton-two-b par3d_term 16 1e-4 smooth
+newton-two-b par3d_term        16 1e-04 smooth | sec 1.88 2.16 2.16 | products [385, 446, 446] | last gap 1.5e-07 | 0.2 GB
+## pass3 schur-prox par3d_term 16 1e-4 smooth
+schur-prox par3d_term        16 1e-04 smooth | sec 0.49 0.57 0.82 | products [381, 389, 415] | last gap 6.6e-07 | 0.2 GB
+## pass3 span par3d_term_time 16 1e-3 smooth
+span       par3d_term_time   16 1e-03 smooth | sec 0.09 0.29 0.50 | products [14, 48, 82] | last gap 7.7e-07 | 0.2 GB
+## pass3 span-alt par3d_term_time 16 1e-3 smooth
+span-alt   par3d_term_time   16 1e-03 smooth | sec 0.08 0.25 0.43 | products [12, 40, 68] | last gap 7.4e-07 | 0.2 GB
+## pass3 span-two par3d_term_time 16 1e-3 smooth
+span-two   par3d_term_time   16 1e-03 smooth | sec 0.07 0.24 0.40 | products [10, 36, 58] | last gap 9.3e-07 | 0.2 GB
+## pass3 newton par3d_term_time 16 1e-3 smooth
+newton     par3d_term_time   16 1e-03 smooth | sec 0.89 1.33 1.59 | products [150, 228, 273] | last gap 6.3e-07 | 0.2 GB
+## pass3 newton-two-a par3d_term_time 16 1e-3 smooth
+newton-two-a par3d_term_time   16 1e-03 smooth | sec 0.73 1.05 1.35 | products [95, 139, 181] | last gap 7.8e-08 | 0.2 GB
+## pass3 newton-two-b par3d_term_time 16 1e-3 smooth
+newton-two-b par3d_term_time   16 1e-03 smooth | sec 0.65 0.81 1.11 | products [87, 110, 151] | last gap 8.9e-09 | 0.2 GB
+## pass3 schur-prox par3d_term_time 16 1e-3 smooth
+schur-prox par3d_term_time   16 1e-03 smooth | sec 0.18 0.26 0.39 | products [141, 149, 163] | last gap 1.9e-07 | 0.2 GB
+## pass3 span par3d_term_time 16 1e-4 smooth
+span       par3d_term_time   16 1e-04 smooth | sec 0.21 0.71 1.17 | products [34, 114, 188] | last gap 8.4e-07 | 0.2 GB
+## pass3 span-alt par3d_term_time 16 1e-4 smooth
+span-alt   par3d_term_time   16 1e-04 smooth | sec 0.17 0.60 0.98 | products [26, 92, 152] | last gap 9.4e-07 | 0.2 GB
+## pass3 span-two par3d_term_time 16 1e-4 smooth
+span-two   par3d_term_time   16 1e-04 smooth | sec 0.15 0.55 0.89 | products [22, 82, 134] | last gap 9.8e-07 | 0.2 GB
+## pass3 newton par3d_term_time 16 1e-4 smooth
+newton     par3d_term_time   16 1e-04 smooth | sec 3.85 4.55 5.10 | products [646, 768, 863] | last gap 1.6e-07 | 0.2 GB
+## pass3 newton-two-a par3d_term_time 16 1e-4 smooth
+newton-two-a par3d_term_time   16 1e-04 smooth | sec 4.42 5.61 6.19 | products [587, 752, 833] | last gap 6.6e-09 | 0.2 GB
+## pass3 newton-two-b par3d_term_time 16 1e-4 smooth
+newton-two-b par3d_term_time   16 1e-04 smooth | sec 4.67 5.36 6.23 | products [628, 727, 854] | last gap 6.2e-11 | 0.2 GB
+## pass3 schur-prox par3d_term_time 16 1e-4 smooth
+schur-prox par3d_term_time   16 1e-04 smooth | sec 2.46 2.58 2.87 | products [871, 883, 913] | last gap 8.9e-07 | 0.2 GB
+## pass3 span par3d_cyl 16 1e-3 smooth
+span       par3d_cyl         16 1e-03 smooth | sec 0.06 0.11 0.16 | products [12, 24, 34] | last gap 8.8e-07 | 0.2 GB
+## pass3 span-alt par3d_cyl 16 1e-3 smooth
+span-alt   par3d_cyl         16 1e-03 smooth | sec 0.06 0.11 0.18 | products [12, 22, 34] | last gap 5.6e-07 | 0.2 GB
+## pass3 span-two par3d_cyl 16 1e-3 smooth
+span-two   par3d_cyl         16 1e-03 smooth | sec 0.06 0.11 0.17 | products [12, 20, 30] | last gap 5.1e-07 | 0.2 GB
+## pass3 newton par3d_cyl 16 1e-3 smooth
+newton     par3d_cyl         16 1e-03 smooth | sec 0.14 0.28 0.36 | products [32, 68, 89] | last gap 6.4e-08 | 0.2 GB
+## pass3 newton-two-a par3d_cyl 16 1e-3 smooth
+newton-two-a par3d_cyl         16 1e-03 smooth | sec 0.15 0.21 0.29 | products [28, 40, 55] | last gap 5.4e-08 | 0.2 GB
+## pass3 newton-two-b par3d_cyl 16 1e-3 smooth
+newton-two-b par3d_cyl         16 1e-03 smooth | sec 0.19 0.26 0.26 | products [34, 47, 47] | last gap 5.7e-07 | 0.2 GB
+## pass3 schur-a par3d_cyl 16 1e-3 smooth
+schur-a    par3d_cyl         16 1e-03 smooth | sec 0.04 0.05 0.06 | products [40, 43, 47] | last gap 4.6e-09 | 0.2 GB
+## pass3 schur-b par3d_cyl 16 1e-3 smooth
+schur-b    par3d_cyl         16 1e-03 smooth | sec 0.04 0.06 0.06 | products [52, 56, 56] | last gap 7.4e-08 | 0.2 GB
+## pass3 schur-path par3d_cyl 16 1e-3 smooth
+schur-path par3d_cyl         16 1e-03 smooth | sec 0.13 0.14 0.15 | products [82, 85, 88] | last gap 2.3e-07 | 0.2 GB
+## pass3 span par3d_cyl 16 1e-4 smooth
+span       par3d_cyl         16 1e-04 smooth | sec 0.13 0.36 0.60 | products [24, 68, 114] | last gap 8.3e-07 | 0.3 GB
+## pass3 span-alt par3d_cyl 16 1e-4 smooth
+span-alt   par3d_cyl         16 1e-04 smooth | sec 0.12 0.41 0.62 | products [22, 68, 104] | last gap 8.1e-07 | 0.3 GB
+## pass3 span-two par3d_cyl 16 1e-4 smooth
+span-two   par3d_cyl         16 1e-04 smooth | sec 0.11 0.40 0.61 | products [18, 58, 88] | last gap 8.8e-07 | 0.3 GB
+## pass3 newton par3d_cyl 16 1e-4 smooth
+newton     par3d_cyl         16 1e-04 smooth | sec 1.06 1.65 2.24 | products [262, 414, 563] | last gap 9.0e-08 | 0.2 GB
+## pass3 newton-two-a par3d_cyl 16 1e-4 smooth
+newton-two-a par3d_cyl         16 1e-04 smooth | sec 1.05 1.46 1.96 | products [176, 243, 325] | last gap 7.9e-09 | 0.2 GB
+## pass3 newton-two-b par3d_cyl 16 1e-4 smooth
+newton-two-b par3d_cyl         16 1e-04 smooth | sec 1.65 2.56 2.56 | products [268, 412, 412] | last gap 9.5e-07 | 0.2 GB
+## pass3 schur-a par3d_cyl 16 1e-4 smooth
+schur-a    par3d_cyl         16 1e-04 smooth | sec 0.08 0.14 0.15 | products [78, 92, 98] | last gap 2.5e-10 | 0.2 GB
+## pass3 schur-b par3d_cyl 16 1e-4 smooth
+schur-b    par3d_cyl         16 1e-04 smooth | sec 0.09 0.19 0.21 | products [94, 123, 130] | last gap 2.7e-08 | 0.2 GB
+## pass3 schur-path par3d_cyl 16 1e-4 smooth
+schur-path par3d_cyl         16 1e-04 smooth | sec 0.19 0.22 0.23 | products [121, 129, 133] | last gap 1.3e-08 | 0.2 GB
+## pass3 span par3d_cyl_time 16 1e-3 smooth
+span       par3d_cyl_time    16 1e-03 smooth | sec 0.10 0.19 0.31 | products [14, 28, 44] | last gap 7.5e-07 | 0.3 GB
+## pass3 span-alt par3d_cyl_time 16 1e-3 smooth
+span-alt   par3d_cyl_time    16 1e-03 smooth | sec 0.09 0.21 0.29 | products [12, 28, 38] | last gap 7.6e-07 | 0.3 GB
+## pass3 span-two par3d_cyl_time 16 1e-3 smooth
+span-two   par3d_cyl_time    16 1e-03 smooth | sec 0.09 0.19 0.27 | products [12, 24, 34] | last gap 5.1e-07 | 0.3 GB
+## pass3 newton par3d_cyl_time 16 1e-3 smooth
+newton     par3d_cyl_time    16 1e-03 smooth | sec 0.34 0.67 0.85 | products [53, 108, 137] | last gap 7.8e-10 | 0.2 GB
+## pass3 newton-two-a par3d_cyl_time 16 1e-3 smooth
+newton-two-a par3d_cyl_time    16 1e-03 smooth | sec 0.28 0.43 0.53 | products [35, 55, 68] | last gap 1.2e-07 | 0.2 GB
+## pass3 newton-two-b par3d_cyl_time 16 1e-3 smooth
+newton-two-b par3d_cyl_time    16 1e-03 smooth | sec 0.41 0.51 0.62 | products [51, 64, 79] | last gap 5.5e-07 | 0.2 GB
+## pass3 schur-a par3d_cyl_time 16 1e-3 smooth
+schur-a    par3d_cyl_time    16 1e-03 smooth | sec 0.04 0.06 0.09 | products [46, 52, 60] | last gap 1.9e-09 | 0.2 GB
+## pass3 schur-b par3d_cyl_time 16 1e-3 smooth
+schur-b    par3d_cyl_time    16 1e-03 smooth | sec 0.05 0.07 0.08 | products [61, 66, 71] | last gap 3.5e-09 | 0.2 GB
+## pass3 schur-path par3d_cyl_time 16 1e-3 smooth
+schur-path par3d_cyl_time    16 1e-03 smooth | sec 0.16 0.18 0.18 | products [100, 107, 107] | last gap 7.3e-07 | 0.2 GB
+## pass3 span par3d_cyl_time 16 1e-4 smooth
+span       par3d_cyl_time    16 1e-04 smooth | sec 0.18 0.49 0.84 | products [24, 66, 112] | last gap 9.6e-07 | 0.3 GB
+## pass3 span-alt par3d_cyl_time 16 1e-4 smooth
+span-alt   par3d_cyl_time    16 1e-04 smooth | sec 0.17 0.52 0.86 | products [20, 64, 106] | last gap 9.9e-07 | 0.3 GB
+## pass3 span-two par3d_cyl_time 16 1e-4 smooth
+span-two   par3d_cyl_time    16 1e-04 smooth | sec 0.15 0.52 0.82 | products [18, 58, 90] | last gap 1.0e-06 | 0.3 GB
+## pass3 newton par3d_cyl_time 16 1e-4 smooth
+newton     par3d_cyl_time    16 1e-04 smooth | sec 2.11 3.27 3.89 | products [334, 525, 627] | last gap 1.7e-07 | 0.2 GB
+## pass3 newton-two-a par3d_cyl_time 16 1e-4 smooth
+newton-two-a par3d_cyl_time    16 1e-04 smooth | sec 1.94 3.26 3.71 | products [222, 375, 427] | last gap 9.8e-07 | 0.2 GB
+## pass3 newton-two-b par3d_cyl_time 16 1e-4 smooth
+newton-two-b par3d_cyl_time    16 1e-04 smooth | sec 3.19 4.67 5.41 | products [361, 531, 617] | last gap 2.0e-07 | 0.2 GB
+## pass3 schur-a par3d_cyl_time 16 1e-4 smooth
+schur-a    par3d_cyl_time    16 1e-04 smooth | sec 0.11 0.18 0.21 | products [98, 117, 127] | last gap 2.7e-09 | 0.2 GB
+## pass3 schur-b par3d_cyl_time 16 1e-4 smooth
+schur-b    par3d_cyl_time    16 1e-04 smooth | sec 0.12 0.23 0.27 | products [132, 166, 179] | last gap 7.2e-08 | 0.2 GB
+## pass3 schur-path par3d_cyl_time 16 1e-4 smooth
+schur-path par3d_cyl_time    16 1e-04 smooth | sec 0.26 0.27 0.29 | products [159, 164, 168] | last gap 7.1e-07 | 0.2 GB
+## pass3 span par3d_term 32 1e-3 smooth
+span       par3d_term        32 1e-03 smooth | sec 0.48 2.52 5.09 | products [6, 32, 62] | last gap 7.6e-07 | 0.6 GB
+## pass3 span-alt par3d_term 32 1e-3 smooth
+span-alt   par3d_term        32 1e-03 smooth | sec 0.49 1.64 3.32 | products [6, 20, 40] | last gap 5.2e-07 | 0.6 GB
+## pass3 span-two par3d_term 32 1e-3 smooth
+span-two   par3d_term        32 1e-03 smooth | sec 0.51 1.18 2.21 | products [6, 14, 26] | last gap 4.3e-07 | 0.5 GB
+## pass3 newton par3d_term 32 1e-3 smooth
+newton     par3d_term        32 1e-03 smooth | sec 0.83 6.60 10.42 | products [8, 82, 131] | last gap 1.3e-08 | 0.3 GB
+## pass3 newton-two-a par3d_term 32 1e-3 smooth
+newton-two-a par3d_term        32 1e-03 smooth | sec 0.72 1.89 3.45 | products [6, 19, 36] | last gap 3.4e-09 | 0.4 GB
+## pass3 newton-two-b par3d_term 32 1e-3 smooth
+newton-two-b par3d_term        32 1e-03 smooth | sec 1.18 2.13 3.89 | products [10, 21, 40] | last gap 1.5e-09 | 0.3 GB
+## pass3 schur-prox par3d_term 32 1e-3 smooth
+schur-prox par3d_term        32 1e-03 smooth | sec 1.63 2.40 5.00 | products [129, 133, 147] | last gap 4.6e-07 | 0.5 GB
+## pass3 span par3d_term 32 1e-4 smooth
+span       par3d_term        32 1e-04 smooth | sec 1.13 7.27 14.17 | products [14, 88, 170] | last gap 9.3e-07 | 0.6 GB
+## pass3 span-alt par3d_term 32 1e-4 smooth
+span-alt   par3d_term        32 1e-04 smooth | sec 0.83 4.09 8.19 | products [10, 48, 94] | last gap 9.4e-07 | 0.6 GB
+## pass3 span-two par3d_term 32 1e-4 smooth
+span-two   par3d_term        32 1e-04 smooth | sec 1.05 2.74 5.30 | products [12, 32, 60] | last gap 9.7e-07 | 0.6 GB
+## pass3 newton par3d_term 32 1e-4 smooth
+newton     par3d_term        32 1e-04 smooth | sec 23.81 56.58 65.54 | products [281, 702, 817] | last gap 3.3e-08 | 0.3 GB
+## pass3 newton-two-a par3d_term 32 1e-4 smooth
+newton-two-a par3d_term        32 1e-04 smooth | sec 11.36 15.08 18.70 | products [90, 126, 159] | last gap 2.3e-07 | 0.4 GB
+## pass3 newton-two-b par3d_term 32 1e-4 smooth
+newton-two-b par3d_term        32 1e-04 smooth | sec 14.11 18.38 18.38 | products [115, 156, 156] | last gap 4.6e-08 | 0.4 GB
+## pass3 schur-prox par3d_term 32 1e-4 smooth
+schur-prox par3d_term        32 1e-04 smooth | sec 5.45 9.41 12.74 | products [429, 450, 468] | last gap 4.3e-07 | 0.5 GB
+## pass3 span par3d_term_time 32 1e-3 smooth
+span       par3d_term_time   32 1e-03 smooth | sec 1.14 5.90 10.49 | products [8, 42, 74] | last gap 9.5e-07 | 0.7 GB
+## pass3 span-alt par3d_term_time 32 1e-3 smooth
+span-alt   par3d_term_time   32 1e-03 smooth | sec 1.20 4.33 9.08 | products [8, 30, 62] | last gap 7.4e-07 | 0.8 GB
+## pass3 span-two par3d_term_time 32 1e-3 smooth
+span-two   par3d_term_time   32 1e-03 smooth | sec 0.89 3.92 7.22 | products [6, 26, 46] | last gap 8.6e-07 | 0.7 GB
+## pass3 newton par3d_term_time 32 1e-3 smooth
+newton     par3d_term_time   32 1e-03 smooth | sec 2.84 21.79 28.54 | products [16, 153, 202] | last gap 6.4e-08 | 0.5 GB
+## pass3 newton-two-a par3d_term_time 32 1e-3 smooth
+newton-two-a par3d_term_time   32 1e-03 smooth | sec 2.67 11.86 14.95 | products [12, 65, 82] | last gap 4.7e-07 | 0.5 GB
+## pass3 newton-two-b par3d_term_time 32 1e-3 smooth
+newton-two-b par3d_term_time   32 1e-03 smooth | sec 2.99 6.82 12.72 | products [14, 37, 70] | last gap 9.8e-09 | 0.5 GB
+## pass3 schur-prox par3d_term_time 32 1e-3 smooth
+schur-prox par3d_term_time   32 1e-03 smooth | sec 1.90 3.68 6.22 | products [174, 183, 197] | last gap 2.5e-07 | 0.6 GB
+## pass3 span par3d_term_time 32 1e-4 smooth
+span       par3d_term_time   32 1e-04 smooth | sec 3.96 16.93 32.28 | products [28, 118, 224] | last gap 9.1e-07 | 0.7 GB
+## pass3 span-alt par3d_term_time 32 1e-4 smooth
+span-alt   par3d_term_time   32 1e-04 smooth | sec 3.21 13.07 26.58 | products [22, 88, 178] | last gap 9.7e-07 | 0.8 GB
+## pass3 span-two par3d_term_time 32 1e-4 smooth
+span-two   par3d_term_time   32 1e-04 smooth | sec 2.42 11.08 22.73 | products [16, 72, 148] | last gap 8.9e-07 | 0.8 GB
+## pass3 newton par3d_term_time 32 1e-4 smooth
+newton     par3d_term_time   32 1e-04 smooth | sec 79.33 93.03 112.18 | products [564, 663, 802] | last gap 7.2e-07 | 0.5 GB
+## pass3 newton-two-a par3d_term_time 32 1e-4 smooth
+newton-two-a par3d_term_time   32 1e-04 smooth | sec 46.02 88.28 108.52 | products [230, 445, 547] | last gap 4.6e-08 | 0.5 GB
+## pass3 newton-two-b par3d_term_time 32 1e-4 smooth
+newton-two-b par3d_term_time   32 1e-04 smooth | sec 74.62 82.30 112.14 | products [380, 419, 569] | last gap 4.6e-08 | 0.5 GB
+## pass3 schur-prox par3d_term_time 32 1e-4 smooth
+schur-prox par3d_term_time   32 1e-04 smooth | sec 8.45 11.33 19.79 | products [920, 935, 980] | last gap 9.1e-07 | 0.6 GB
+## pass3 span par3d_cyl 32 1e-3 smooth
+span       par3d_cyl         32 1e-03 smooth | sec 0.93 1.92 3.30 | products [10, 20, 34] | last gap 6.0e-07 | 0.8 GB
+## pass3 span-alt par3d_cyl 32 1e-3 smooth
+span-alt   par3d_cyl         32 1e-03 smooth | sec 0.81 1.66 2.73 | products [8, 16, 26] | last gap 9.2e-07 | 0.7 GB
+## pass3 span-two par3d_cyl 32 1e-3 smooth
+span-two   par3d_cyl         32 1e-03 smooth | sec 1.07 1.77 2.27 | products [10, 16, 20] | last gap 7.5e-07 | 0.7 GB
+## pass3 newton par3d_cyl 32 1e-3 smooth
+newton     par3d_cyl         32 1e-03 smooth | sec 2.05 3.66 6.29 | products [23, 42, 73] | last gap 2.3e-08 | 0.4 GB
+## pass3 newton-two-a par3d_cyl 32 1e-3 smooth
+newton-two-a par3d_cyl         32 1e-03 smooth | sec 1.66 2.40 3.61 | products [15, 22, 33] | last gap 9.6e-09 | 0.4 GB
+## pass3 newton-two-b par3d_cyl 32 1e-3 smooth
+newton-two-b par3d_cyl         32 1e-03 smooth | sec 1.72 2.68 3.86 | products [15, 24, 35] | last gap 7.7e-09 | 0.4 GB
+## pass3 schur-a par3d_cyl 32 1e-3 smooth
+schur-a    par3d_cyl         32 1e-03 smooth | sec 0.80 0.80 1.48 | products [57, 57, 68] | last gap 2.6e-09 | 0.5 GB
+## pass3 schur-b par3d_cyl 32 1e-3 smooth
+schur-b    par3d_cyl         32 1e-03 smooth | sec 0.91 0.91 1.47 | products [75, 75, 85] | last gap 2.3e-09 | 0.5 GB
+## pass3 schur-path par3d_cyl 32 1e-3 smooth
+schur-path par3d_cyl         32 1e-03 smooth | sec 4.55 5.00 5.46 | products [159, 167, 175] | last gap 1.8e-08 | 0.5 GB
+## pass3 span par3d_cyl 32 1e-4 smooth
+span       par3d_cyl         32 1e-04 smooth | sec 1.85 6.11 11.44 | products [18, 54, 100] | last gap 8.9e-07 | 1.1 GB
+## pass3 span-alt par3d_cyl 32 1e-4 smooth
+span-alt   par3d_cyl         32 1e-04 smooth | sec 1.83 6.66 10.57 | products [16, 52, 80] | last gap 9.5e-07 | 1.1 GB
+## pass3 span-two par3d_cyl 32 1e-4 smooth
+span-two   par3d_cyl         32 1e-04 smooth | sec 1.76 5.91 8.72 | products [14, 42, 62] | last gap 9.0e-07 | 1.1 GB
+## pass3 newton par3d_cyl 32 1e-4 smooth
+newton     par3d_cyl         32 1e-04 smooth | sec 15.95 27.37 39.39 | products [177, 310, 451] | last gap 1.7e-07 | 0.4 GB
+## pass3 newton-two-a par3d_cyl 32 1e-4 smooth
+newton-two-a par3d_cyl         32 1e-04 smooth | sec 10.96 17.03 20.03 | products [79, 124, 145] | last gap 6.3e-07 | 0.4 GB
+## pass3 newton-two-b par3d_cyl 32 1e-4 smooth
+newton-two-b par3d_cyl         32 1e-04 smooth | sec 13.10 21.31 27.55 | products [94, 153, 199] | last gap 1.2e-08 | 0.4 GB
+## pass3 schur-a par3d_cyl 32 1e-4 smooth
+schur-a    par3d_cyl         32 1e-04 smooth | sec 0.96 1.53 2.15 | products [108, 117, 127] | last gap 5.3e-08 | 0.5 GB
+## pass3 schur-b par3d_cyl 32 1e-4 smooth
+schur-b    par3d_cyl         32 1e-04 smooth | sec 0.95 1.63 1.94 | products [140, 151, 156] | last gap 4.9e-07 | 0.5 GB
+## pass3 schur-path par3d_cyl 32 1e-4 smooth
+schur-path par3d_cyl         32 1e-04 smooth | sec 4.24 4.50 5.06 | products [193, 197, 207] | last gap 4.5e-09 | 0.5 GB
+## pass3 span par3d_cyl_time 32 1e-3 smooth
+span       par3d_cyl_time    32 1e-03 smooth | sec 1.95 3.95 6.74 | products [12, 24, 40] | last gap 5.9e-07 | 1.0 GB
+## pass3 span-alt par3d_cyl_time 32 1e-3 smooth
+span-alt   par3d_cyl_time    32 1e-03 smooth | sec 1.39 3.56 5.03 | products [8, 20, 28] | last gap 8.7e-07 | 0.9 GB
+## pass3 span-two par3d_cyl_time 32 1e-3 smooth
+span-two   par3d_cyl_time    32 1e-03 smooth | sec 1.82 2.97 4.54 | products [10, 16, 24] | last gap 3.2e-07 | 0.8 GB
+## pass3 newton par3d_cyl_time 32 1e-3 smooth
+newton     par3d_cyl_time    32 1e-03 smooth | sec 4.31 11.56 16.44 | products [27, 75, 108] | last gap 2.8e-09 | 0.6 GB
+## pass3 newton-two-a par3d_cyl_time 32 1e-3 smooth
+newton-two-a par3d_cyl_time    32 1e-03 smooth | sec 2.52 3.78 5.79 | products [13, 20, 31] | last gap 2.0e-08 | 0.6 GB
+## pass3 newton-two-b par3d_cyl_time 32 1e-3 smooth
+newton-two-b par3d_cyl_time    32 1e-03 smooth | sec 4.67 4.67 7.01 | products [24, 24, 37] | last gap 2.2e-07 | 0.6 GB
+## pass3 schur-a par3d_cyl_time 32 1e-3 smooth
+schur-a    par3d_cyl_time    32 1e-03 smooth | sec 1.08 1.08 1.54 | products [73, 73, 80] | last gap 2.0e-07 | 0.6 GB
+## pass3 schur-b par3d_cyl_time 32 1e-3 smooth
+schur-b    par3d_cyl_time    32 1e-03 smooth | sec 0.54 1.27 1.83 | products [76, 88, 97] | last gap 2.0e-08 | 0.6 GB
+## pass3 schur-path par3d_cyl_time 32 1e-3 smooth
+schur-path par3d_cyl_time    32 1e-03 smooth | sec 6.36 6.36 6.86 | products [203, 203, 211] | last gap 4.1e-07 | 0.6 GB
+## pass3 span par3d_cyl_time 32 1e-4 smooth
+span       par3d_cyl_time    32 1e-04 smooth | sec 3.48 9.79 18.54 | products [20, 54, 102] | last gap 8.4e-07 | 1.2 GB
+## pass3 span-alt par3d_cyl_time 32 1e-4 smooth
+span-alt   par3d_cyl_time    32 1e-04 smooth | sec 3.01 10.36 17.08 | products [16, 52, 84] | last gap 9.1e-07 | 1.2 GB
+## pass3 span-two par3d_cyl_time 32 1e-4 smooth
+span-two   par3d_cyl_time    32 1e-04 smooth | sec 2.81 8.64 13.27 | products [14, 40, 60] | last gap 9.0e-07 | 1.2 GB
+## pass3 newton par3d_cyl_time 32 1e-4 smooth
+newton     par3d_cyl_time    32 1e-04 smooth | sec 39.88 66.48 87.73 | products [255, 431, 572] | last gap 7.8e-07 | 0.6 GB
+## pass3 newton-two-a par3d_cyl_time 32 1e-4 smooth
+newton-two-a par3d_cyl_time    32 1e-04 smooth | sec 21.65 30.43 46.91 | products [95, 134, 207] | last gap 2.1e-07 | 0.6 GB
+## pass3 newton-two-b par3d_cyl_time 32 1e-4 smooth
+newton-two-b par3d_cyl_time    32 1e-04 smooth | sec 39.53 58.79 79.13 | products [171, 257, 349] | last gap 1.8e-08 | 0.6 GB
+## pass3 schur-a par3d_cyl_time 32 1e-4 smooth
+schur-a    par3d_cyl_time    32 1e-04 smooth | sec 0.97 1.81 2.50 | products [136, 147, 157] | last gap 6.6e-07 | 0.6 GB
+## pass3 schur-b par3d_cyl_time 32 1e-4 smooth
+schur-b    par3d_cyl_time    32 1e-04 smooth | sec 1.24 2.63 3.59 | products [192, 214, 229] | last gap 4.7e-07 | 0.6 GB
+## pass3 schur-path par3d_cyl_time 32 1e-4 smooth
+schur-path par3d_cyl_time    32 1e-04 smooth | sec 5.66 6.68 7.20 | products [242, 254, 262] | last gap 7.5e-08 | 0.6 GB
+## pass1 schur-b par3d_cyl_time 64 1e-4 smooth
+schur-b    par3d_cyl_time    64 1e-04 smooth | sec 104.51 116.67 143.39 | products [301, 308, 325] | last gap 1.2e-07 | 6.5 GB
+## pass1 schur-path par3d_cyl_time 64 1e-4 smooth
+schur-path par3d_cyl_time    64 1e-04 smooth | sec 428.71 454.47 522.51 | products [537, 552, 596] | last gap 1.3e-08 | 6.7 GB
+## pass2 span-alt par3d_term 64 1e-3 smooth
+span-alt   par3d_term        64 1e-03 smooth | sec 6.85 28.83 44.22 | products [4, 16, 24] | last gap 9.1e-07 | 4.1 GB
+## pass2 span-two par3d_term 64 1e-3 smooth
+span-two   par3d_term        64 1e-03 smooth | sec 10.49 21.69 29.31 | products [6, 12, 16] | last gap 3.0e-07 | 3.2 GB
+## pass2 newton-two-a par3d_term 64 1e-3 smooth
+newton-two-a par3d_term        64 1e-03 smooth | sec 15.24 15.24 34.15 | products [6, 6, 15] | last gap 3.6e-08 | 2.2 GB
+## pass2 newton-two-b par3d_term 64 1e-3 smooth
+newton-two-b par3d_term        64 1e-03 smooth | sec 17.46 17.46 48.02 | products [6, 6, 21] | last gap 5.5e-09 | 2.2 GB
+## pass2 schur-prox par3d_term 64 1e-3 smooth
+schur-prox par3d_term        64 1e-03 smooth | sec 20.08 132.86 310.51 | products [156, 193, 254] | last gap 4.5e-07 | 4.7 GB
+## pass2 span-alt par3d_term 64 1e-4 smooth
+span-alt   par3d_term        64 1e-04 smooth | sec 14.11 66.62 144.35 | products [8, 36, 76] | last gap 8.3e-07 | 6.4 GB
+## pass2 span-two par3d_term 64 1e-4 smooth
+span-two   par3d_term        64 1e-04 smooth | sec 11.18 45.44 86.21 | products [6, 24, 44] | last gap 9.5e-07 | 6.1 GB
+## pass2 newton-two-a par3d_term 64 1e-4 smooth
+newton-two-a par3d_term        64 1e-04 smooth | sec 50.90 180.85 236.64 | products [10, 70, 93] | last gap 9.9e-09 | 2.2 GB
+## pass2 newton-two-b par3d_term 64 1e-4 smooth
+newton-two-b par3d_term        64 1e-04 smooth | sec 108.14 188.95 252.50 | products [42, 78, 105] | last gap 3.4e-10 | 2.2 GB
+## pass2 schur-prox par3d_term 64 1e-4 smooth
+schur-prox par3d_term        64 1e-04 smooth | sec 50.66 223.58 385.86 | products [483, 538, 592] | last gap 4.3e-07 | 4.8 GB
+## pass2 span-alt par3d_term_time 64 1e-3 smooth
+span-alt   par3d_term_time   64 1e-03 smooth | sec 18.62 76.34 155.64 | products [6, 24, 48] | last gap 8.7e-07 | 8.4 GB
+## pass2 span-two par3d_term_time 64 1e-3 smooth
+span-two   par3d_term_time   64 1e-03 smooth | sec 19.14 65.71 114.55 | products [6, 20, 34] | last gap 6.1e-07 | 6.4 GB
+## pass2 newton-two-a par3d_term_time 64 1e-3 smooth
+newton-two-a par3d_term_time   64 1e-03 smooth | sec 37.32 85.09 176.58 | products [8, 21, 44] | last gap 8.2e-07 | 4.3 GB
+## pass2 newton-two-b par3d_term_time 64 1e-3 smooth
+newton-two-b par3d_term_time   64 1e-03 smooth | sec 49.46 49.46 140.68 | products [10, 10, 33] | last gap 1.2e-08 | 4.3 GB
+## pass2 schur-prox par3d_term_time 64 1e-3 smooth
+schur-prox par3d_term_time   64 1e-03 smooth | sec 65.95 198.93 604.08 | products [220, 259, 382] | last gap 8.1e-07 | 6.7 GB
+## pass2 span-alt par3d_term_time 64 1e-4 smooth
+span-alt   par3d_term_time   64 1e-04 smooth | sec 46.28 251.04 546.09 | products [14, 76, 164] | last gap 9.5e-07 | 8.5 GB
+## pass2 span-two par3d_term_time 64 1e-4 smooth
+span-two   par3d_term_time   64 1e-04 smooth | sec 50.02 215.55 411.77 | products [14, 58, 110] | last gap 8.8e-07 | 8.2 GB
+## pass2 newton-two-a par3d_term_time 64 1e-4 smooth
+newton-two-a par3d_term_time   64 1e-04 smooth | sec 419.80 738.53 1217.31 | products [80, 148, 245] | last gap 4.9e-08 | 4.3 GB
+## pass2 newton-two-b par3d_term_time 64 1e-4 smooth
+newton-two-b par3d_term_time   64 1e-04 smooth | sec 605.64 876.32 1339.14 | products [106, 174, 274] | last gap 1.2e-07 | 4.3 GB
+## pass2 schur-prox par3d_term_time 64 1e-4 smooth
+schur-prox par3d_term_time   64 1e-04 smooth | sec 64.63 406.06 686.35 | products [969, 1066, 1148] | last gap 8.4e-07 | 6.7 GB
+## pass2 span-alt par3d_cyl 64 1e-3 smooth
+span-alt   par3d_cyl         64 1e-03 smooth | sec 12.31 27.15 36.66 | products [6, 12, 16] | last gap 7.4e-07 | 6.5 GB
+## pass2 span-two par3d_cyl 64 1e-3 smooth
+span-two   par3d_cyl         64 1e-03 smooth | sec 18.51 29.09 34.30 | products [8, 12, 14] | last gap 4.7e-07 | 5.9 GB
+## pass2 newton-two-a par3d_cyl 64 1e-3 smooth
+newton-two-a par3d_cyl         64 1e-03 smooth | sec 28.12 28.12 50.37 | products [11, 11, 20] | last gap 3.6e-09 | 3.8 GB
+## pass2 newton-two-b par3d_cyl 64 1e-3 smooth
+newton-two-b par3d_cyl         64 1e-03 smooth | sec 29.18 46.10 63.12 | products [11, 18, 25] | last gap 2.6e-09 | 3.8 GB
+## pass2 schur-path par3d_cyl 64 1e-3 smooth
+schur-path par3d_cyl         64 1e-03 smooth | sec 316.41 332.57 390.85 | products [448, 462, 515] | last gap 3.0e-09 | 4.8 GB
+## pass2 span-alt par3d_cyl 64 1e-4 smooth
+span-alt   par3d_cyl         64 1e-04 smooth | sec 35.10 100.31 154.03 | products [14, 36, 54] | last gap 6.3e-07 | 14.2 GB
+## pass2 span-two par3d_cyl 64 1e-4 smooth
+span-two   par3d_cyl         64 1e-04 smooth | sec 34.14 77.73 120.92 | products [12, 26, 40] | last gap 7.3e-07 | 11.1 GB
+## pass2 newton-two-a par3d_cyl 64 1e-4 smooth
+newton-two-a par3d_cyl         64 1e-04 smooth | sec 141.46 200.74 264.45 | products [47, 67, 89] | last gap 1.9e-08 | 3.8 GB
+## pass2 newton-two-b par3d_cyl 64 1e-4 smooth
+newton-two-b par3d_cyl         64 1e-04 smooth | sec 179.40 242.16 292.12 | products [59, 81, 98] | last gap 3.9e-09 | 3.8 GB
+## pass2 schur-path par3d_cyl 64 1e-4 smooth
+schur-path par3d_cyl         64 1e-04 smooth | sec 265.68 281.90 313.76 | products [438, 452, 481] | last gap 2.5e-08 | 4.7 GB
+## pass2 span-alt par3d_cyl_time 64 1e-3 smooth
+span-alt   par3d_cyl_time    64 1e-03 smooth | sec 30.42 61.69 94.51 | products [8, 16, 24] | last gap 7.0e-07 | 10.0 GB
+## pass2 span-two par3d_cyl_time 64 1e-3 smooth
+span-two   par3d_cyl_time    64 1e-03 smooth | sec 31.75 48.90 65.80 | products [8, 12, 16] | last gap 1.1e-07 | 8.4 GB
+## pass2 newton-two-a par3d_cyl_time 64 1e-3 smooth
+newton-two-a par3d_cyl_time    64 1e-03 smooth | sec 48.12 76.88 76.88 | products [11, 18, 18] | last gap 2.9e-07 | 5.9 GB
+## pass2 newton-two-b par3d_cyl_time 64 1e-3 smooth
+newton-two-b par3d_cyl_time    64 1e-03 smooth | sec 49.39 77.63 105.56 | products [11, 18, 25] | last gap 1.3e-09 | 5.8 GB
+## pass2 schur-path par3d_cyl_time 64 1e-3 smooth
+schur-path par3d_cyl_time    64 1e-03 smooth | sec 585.05 627.67 683.43 | products [597, 625, 662] | last gap 2.7e-08 | 6.7 GB
+## pass2 span-alt par3d_cyl_time 64 1e-4 smooth
+span-alt   par3d_cyl_time    64 1e-04 smooth | sec 57.25 154.80 261.60 | products [14, 36, 60] | last gap 7.0e-07 | 16.2 GB
+## pass2 span-two par3d_cyl_time 64 1e-4 smooth
+span-two   par3d_cyl_time    64 1e-04 smooth | sec 53.30 119.37 178.02 | products [12, 26, 38] | last gap 8.4e-07 | 13.1 GB
+## pass2 newton-two-a par3d_cyl_time 64 1e-4 smooth
+newton-two-a par3d_cyl_time    64 1e-04 smooth | sec 200.30 379.55 442.39 | products [38, 76, 89] | last gap 2.6e-07 | 5.9 GB
+## pass2 newton-two-b par3d_cyl_time 64 1e-4 smooth
+newton-two-b par3d_cyl_time    64 1e-04 smooth | sec 340.53 514.40 626.92 | products [65, 102, 126] | last gap 8.3e-07 | 5.9 GB
+## pass2 schur-path par3d_cyl_time 64 1e-4 smooth
+schur-path par3d_cyl_time    64 1e-04 smooth | sec 419.49 444.80 511.53 | products [537, 552, 596] | last gap 1.3e-08 | 6.7 GB
+## pass3 span-alt par3d_term 64 1e-3 smooth
+span-alt   par3d_term        64 1e-03 smooth | sec 6.63 27.76 42.42 | products [4, 16, 24] | last gap 9.1e-07 | 4.1 GB
+## pass3 span-two par3d_term 64 1e-3 smooth
+span-two   par3d_term        64 1e-03 smooth | sec 10.32 21.30 28.77 | products [6, 12, 16] | last gap 3.0e-07 | 3.2 GB
+## pass3 newton-two-a par3d_term 64 1e-3 smooth
+newton-two-a par3d_term        64 1e-03 smooth | sec 14.94 14.94 33.38 | products [6, 6, 15] | last gap 3.6e-08 | 2.2 GB
+## pass3 newton-two-b par3d_term 64 1e-3 smooth
+newton-two-b par3d_term        64 1e-03 smooth | sec 17.21 17.21 47.27 | products [6, 6, 21] | last gap 5.5e-09 | 2.2 GB
+## pass3 schur-prox par3d_term 64 1e-3 smooth
+schur-prox par3d_term        64 1e-03 smooth | sec 19.93 132.20 309.17 | products [156, 193, 254] | last gap 4.5e-07 | 4.8 GB
+## pass3 span-alt par3d_term 64 1e-4 smooth
+span-alt   par3d_term        64 1e-04 smooth | sec 14.19 67.05 145.20 | products [8, 36, 76] | last gap 8.3e-07 | 6.4 GB
+## pass3 span-two par3d_term 64 1e-4 smooth
+span-two   par3d_term        64 1e-04 smooth | sec 11.14 45.23 85.72 | products [6, 24, 44] | last gap 9.5e-07 | 6.1 GB
+## pass3 newton-two-a par3d_term 64 1e-4 smooth
+newton-two-a par3d_term        64 1e-04 smooth | sec 51.29 180.79 236.22 | products [10, 70, 93] | last gap 9.9e-09 | 2.2 GB
+## pass3 newton-two-b par3d_term 64 1e-4 smooth
+newton-two-b par3d_term        64 1e-04 smooth | sec 107.68 188.19 251.06 | products [42, 78, 105] | last gap 3.4e-10 | 2.2 GB
+## pass3 schur-prox par3d_term 64 1e-4 smooth
+schur-prox par3d_term        64 1e-04 smooth | sec 50.34 221.90 382.90 | products [483, 538, 592] | last gap 4.3e-07 | 4.7 GB
+## pass3 span-alt par3d_term_time 64 1e-3 smooth
+span-alt   par3d_term_time   64 1e-03 smooth | sec 18.63 76.49 156.25 | products [6, 24, 48] | last gap 8.7e-07 | 8.3 GB
+## pass3 span-two par3d_term_time 64 1e-3 smooth
+span-two   par3d_term_time   64 1e-03 smooth | sec 19.07 65.47 114.19 | products [6, 20, 34] | last gap 6.1e-07 | 6.4 GB
+## pass3 newton-two-a par3d_term_time 64 1e-3 smooth
+newton-two-a par3d_term_time   64 1e-03 smooth | sec 37.27 85.10 176.42 | products [8, 21, 44] | last gap 8.2e-07 | 4.3 GB
+## pass3 newton-two-b par3d_term_time 64 1e-3 smooth
+newton-two-b par3d_term_time   64 1e-03 smooth | sec 49.65 49.65 141.15 | products [10, 10, 33] | last gap 1.2e-08 | 4.2 GB
+## pass3 schur-prox par3d_term_time 64 1e-3 smooth
+schur-prox par3d_term_time   64 1e-03 smooth | sec 67.20 202.81 614.96 | products [220, 259, 382] | last gap 8.1e-07 | 6.7 GB
+## pass3 span-alt par3d_term_time 64 1e-4 smooth
+span-alt   par3d_term_time   64 1e-04 smooth | sec 46.36 251.63 546.16 | products [14, 76, 164] | last gap 9.5e-07 | 8.5 GB
+## pass3 span-two par3d_term_time 64 1e-4 smooth
+span-two   par3d_term_time   64 1e-04 smooth | sec 49.96 215.33 411.09 | products [14, 58, 110] | last gap 8.8e-07 | 8.3 GB
+## pass3 newton-two-a par3d_term_time 64 1e-4 smooth
+newton-two-a par3d_term_time   64 1e-04 smooth | sec 420.16 739.01 1217.44 | products [80, 148, 245] | last gap 4.9e-08 | 4.2 GB
+## pass3 newton-two-b par3d_term_time 64 1e-4 smooth
+newton-two-b par3d_term_time   64 1e-04 smooth | sec 603.09 873.18 1334.68 | products [106, 174, 274] | last gap 1.2e-07 | 4.3 GB
+## pass3 schur-prox par3d_term_time 64 1e-4 smooth
+schur-prox par3d_term_time   64 1e-04 smooth | sec 64.37 402.43 679.47 | products [969, 1066, 1148] | last gap 8.4e-07 | 6.7 GB
+## pass3 span-alt par3d_cyl 64 1e-3 smooth
+span-alt   par3d_cyl         64 1e-03 smooth | sec 12.28 27.07 36.53 | products [6, 12, 16] | last gap 7.4e-07 | 6.5 GB
+## pass3 span-two par3d_cyl 64 1e-3 smooth
+span-two   par3d_cyl         64 1e-03 smooth | sec 18.48 29.05 34.26 | products [8, 12, 14] | last gap 4.7e-07 | 5.9 GB
+## pass3 newton-two-a par3d_cyl 64 1e-3 smooth
+newton-two-a par3d_cyl         64 1e-03 smooth | sec 28.16 28.16 50.45 | products [11, 11, 20] | last gap 3.6e-09 | 3.8 GB
+## pass3 newton-two-b par3d_cyl 64 1e-3 smooth
+newton-two-b par3d_cyl         64 1e-03 smooth | sec 29.24 46.19 63.24 | products [11, 18, 25] | last gap 2.6e-09 | 3.8 GB
+## pass3 schur-path par3d_cyl 64 1e-3 smooth
+schur-path par3d_cyl         64 1e-03 smooth | sec 316.53 332.60 390.53 | products [448, 462, 515] | last gap 3.0e-09 | 4.7 GB
+## pass3 span-alt par3d_cyl 64 1e-4 smooth
+span-alt   par3d_cyl         64 1e-04 smooth | sec 34.89 99.65 153.04 | products [14, 36, 54] | last gap 6.3e-07 | 14.2 GB
+## pass3 span-two par3d_cyl 64 1e-4 smooth
+span-two   par3d_cyl         64 1e-04 smooth | sec 34.08 77.68 120.87 | products [12, 26, 40] | last gap 7.3e-07 | 11.1 GB
+## pass3 newton-two-a par3d_cyl 64 1e-4 smooth
+newton-two-a par3d_cyl         64 1e-04 smooth | sec 141.76 201.09 264.79 | products [47, 67, 89] | last gap 1.9e-08 | 3.8 GB
+## pass3 newton-two-b par3d_cyl 64 1e-4 smooth
+newton-two-b par3d_cyl         64 1e-04 smooth | sec 177.20 239.12 288.36 | products [59, 81, 98] | last gap 3.9e-09 | 3.8 GB
+## pass3 schur-path par3d_cyl 64 1e-4 smooth
+schur-path par3d_cyl         64 1e-04 smooth | sec 269.57 286.03 318.39 | products [438, 452, 481] | last gap 2.5e-08 | 4.8 GB
+## pass3 span-alt par3d_cyl_time 64 1e-3 smooth
+span-alt   par3d_cyl_time    64 1e-03 smooth | sec 31.21 63.43 97.25 | products [8, 16, 24] | last gap 7.0e-07 | 9.9 GB
+## pass3 span-two par3d_cyl_time 64 1e-3 smooth
+span-two   par3d_cyl_time    64 1e-03 smooth | sec 32.61 50.22 67.57 | products [8, 12, 16] | last gap 1.1e-07 | 8.4 GB
+## pass3 newton-two-a par3d_cyl_time 64 1e-3 smooth
+newton-two-a par3d_cyl_time    64 1e-03 smooth | sec 49.19 78.61 78.61 | products [11, 18, 18] | last gap 2.9e-07 | 5.9 GB
+## pass3 newton-two-b par3d_cyl_time 64 1e-3 smooth
+newton-two-b par3d_cyl_time    64 1e-03 smooth | sec 50.69 79.75 108.48 | products [11, 18, 25] | last gap 1.3e-09 | 5.8 GB
+## pass3 schur-path par3d_cyl_time 64 1e-3 smooth
+schur-path par3d_cyl_time    64 1e-03 smooth | sec 580.96 623.24 678.46 | products [597, 625, 662] | last gap 2.7e-08 | 6.7 GB
+## pass3 span-alt par3d_cyl_time 64 1e-4 smooth
+span-alt   par3d_cyl_time    64 1e-04 smooth | sec 59.18 160.06 270.44 | products [14, 36, 60] | last gap 7.0e-07 | 16.2 GB
+## pass3 span-two par3d_cyl_time 64 1e-4 smooth
+span-two   par3d_cyl_time    64 1e-04 smooth | sec 54.80 122.73 182.94 | products [12, 26, 38] | last gap 8.4e-07 | 13.1 GB
+## pass3 newton-two-a par3d_cyl_time 64 1e-4 smooth
+newton-two-a par3d_cyl_time    64 1e-04 smooth | sec 205.19 388.77 453.13 | products [38, 76, 89] | last gap 2.6e-07 | 5.8 GB
+## pass3 newton-two-b par3d_cyl_time 64 1e-4 smooth
+newton-two-b par3d_cyl_time    64 1e-04 smooth | sec 347.54 523.65 637.40 | products [65, 102, 126] | last gap 8.3e-07 | 5.9 GB
+## pass3 schur-path par3d_cyl_time 64 1e-4 smooth
+schur-path par3d_cyl_time    64 1e-04 smooth | sec 423.37 448.89 516.17 | products [537, 552, 596] | last gap 1.3e-08 | 6.7 GB

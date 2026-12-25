@@ -1,0 +1,58 @@
+medians: seconds until the own certified gap is 1e-6 (products; share of the time spent in products); w = 1e4, N = 64; a dash: not reached
+par_cyl mu 1e-03 (3 runs)
+   SpanCut prox                   2.68 s (48; 18 %)
+   SpanCut prox w5 t10            2.57 s (48; 19 %)
+   L-BFGS dual full one           4.64 s (102; 24 %)
+   Nystroem-APG q20 bt1          22.14 s (412; 19 %)
+   Nystroem-APG q20 bt0.97       15.43 s (214; 15 %)
+   Nystroem-APG q40 bt0.97       26.67 s (206; 9 %)
+   FC-GCG                        35.77 s (206; 7 %)
+   L-BFGS dual m30 bb            11.27 s (255; 26 %)
+   L-BFGS dual m10 bb scaled         - s (1000; 37 %)
+par_cyl mu 1e-05 (3 runs)
+   SpanCut prox                   4.08 s (60; 15 %)
+   SpanCut prox w5 t10            3.78 s (60; 16 %)
+   L-BFGS dual full one          21.59 s (284; 14 %)
+   Nystroem-APG q20 bt1          29.04 s (784; 27 %)
+   Nystroem-APG q20 bt0.97       15.66 s (304; 19 %)
+   Nystroem-APG q40 bt0.97       23.58 s (284; 12 %)
+   FC-GCG                       211.65 s (489; 3 %)
+   L-BFGS dual m30 bb            23.67 s (570; 24 %)
+   L-BFGS dual m10 bb scaled         - s (1000; 35 %)
+par_bdry mu 1e-03 (3 runs)
+   SpanCut prox                   2.01 s (78; 46 %)
+   SpanCut prox w5 t10            2.29 s (98; 51 %)
+   L-BFGS dual full one           7.46 s (160; 27 %)
+   Nystroem-APG q20 bt1           2.39 s (136; 71 %)
+   Nystroem-APG q20 bt0.97        2.39 s (134; 71 %)
+   Nystroem-APG q40 bt0.97        3.41 s (164; 59 %)
+   FC-GCG                        15.79 s (185; 14 %)
+   L-BFGS dual m30 bb                - s (1000; 32 %)
+   L-BFGS dual m10 bb scaled         - s (1000; 50 %)
+par_bdry mu 1e-05 (3 runs)
+   SpanCut prox                   7.37 s (162; 29 %)
+   SpanCut prox w5 t10            9.71 s (348; 45 %)
+   L-BFGS dual full one         133.52 s (764; 9 %)
+   Nystroem-APG q20 bt1           8.56 s (460; 76 %)
+   Nystroem-APG q20 bt0.97        7.48 s (446; 75 %)
+   Nystroem-APG q40 bt0.97       19.65 s (598; 49 %)
+   FC-GCG                        88.43 s (425; 7 %)
+   L-BFGS dual m30 bb                - s (1000; 33 %)
+   L-BFGS dual m10 bb scaled         - s (1000; 51 %)
+SpanCut prox: time of the fastest competitor / own time: 1.73 3.84 1.19 1.02, geometric mean 1.68
+      L-BFGS dual full one       1.73 5.29 3.72 18.12, geometric mean 4.99
+      Nystroem-APG q20 bt1       8.28 7.12 1.19 1.16, geometric mean 3.01
+      Nystroem-APG q20 bt0.97    5.77 3.84 1.19 1.02, geometric mean 2.27
+      Nystroem-APG q40 bt0.97    9.97 5.78 1.70 2.67, geometric mean 4.02
+      FC-GCG                     13.37 51.89 7.87 12.00, geometric mean 16.00
+      L-BFGS dual m30 bb         4.21 5.80 inf inf, geometric mean inf
+      L-BFGS dual m10 bb scaled  inf inf inf inf, geometric mean inf
+SpanCut prox w5 t10: time of the fastest competitor / own time: 1.80 4.15 1.04 0.77, geometric mean 1.57
+      L-BFGS dual full one       1.80 5.72 3.25 13.76, geometric mean 4.64
+      Nystroem-APG q20 bt1       8.61 7.69 1.04 0.88, geometric mean 2.79
+      Nystroem-APG q20 bt0.97    6.00 4.15 1.04 0.77, geometric mean 2.11
+      Nystroem-APG q40 bt0.97    10.37 6.25 1.49 2.03, geometric mean 3.74
+      FC-GCG                     13.91 56.06 6.89 9.11, geometric mean 14.87
+      L-BFGS dual m30 bb         4.38 6.27 inf inf, geometric mean inf
+      L-BFGS dual m10 bb scaled  inf inf inf inf, geometric mean inf
+largest / smallest time of the repeated runs: median 1.07, largest 1.43

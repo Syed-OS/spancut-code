@@ -1,0 +1,15 @@
+par_cyl 32^3 mu=1e-05 smooth: iterations for relative gap 1e-6; full memory 53
+  K=10  retained fraction .3/.5/.7/.85: 95 / 90 / 84 / 81   fixed window: 96 (q=2), 94 (q=3), 82 (q=4)
+  K=16  retained fraction .3/.5/.7/.85: 83 / 78 / 70 / 69   fixed window: 79 (q=4), 76 (q=6), 71 (q=8)
+  K=24  retained fraction .3/.5/.7/.85: 72 / 69 / 62 / 60   fixed window: 72 (q=6), 68 (q=10), 64 (q=13)
+  K=32  retained fraction .3/.5/.7/.85: 65 / 60 / 55 / 54   fixed window: 64 (q=9), 60 (q=14), 55 (q=18)
+par_partial 32^3 mu=1e-06 smooth: iterations for relative gap 1e-6; full memory 45
+  K=10  retained fraction .3/.5/.7/.85: 75 / 70 / 67 / 69   fixed window: 75 (q=2), 63 (q=3), 69 (q=4)
+  K=16  retained fraction .3/.5/.7/.85: 66 / 63 / 60 / 59   fixed window: 61 (q=4), 59 (q=6), 55 (q=8)
+  K=24  retained fraction .3/.5/.7/.85: 58 / 55 / 54 / 50   fixed window: 56 (q=6), 52 (q=10), 48 (q=13)
+  K=32  retained fraction .3/.5/.7/.85: 52 / 49 / 45 / 45   fixed window: 49 (q=9), 48 (q=14), 45 (q=18)
+par_term_var 32^3 mu=1e-05 smooth: iterations for relative gap 1e-6; full memory 163
+  K=10  retained fraction .3/.5/.7/.85: >300 / >300 / >300 / >300   fixed window: >300 (q=2), >300 (q=3), >300 (q=4)
+  K=16  retained fraction .3/.5/.7/.85: >300 / >300 / >300 / >300   fixed window: >300 (q=4), >300 (q=6), >300 (q=8)
+  K=24  retained fraction .3/.5/.7/.85: >300 / >300 / 292 / 286   fixed window: >300 (q=6), >300 (q=10), 291 (q=13)
+  K=32  retained fraction .3/.5/.7/.85: 290 / 266 / 244 / 248   fixed window: 288 (q=9), 265 (q=14), 249 (q=18)

@@ -1,0 +1,16 @@
+par_cyl 64 64 1e-3 rough
+par_cyl 64 64 1e-5 rough
+par_cyl 64 64 1e-3 smooth
+par_cyl 64 64 1e-4 smooth
+par_cyl 64 64 1e-5 smooth
+par_cyl 64 64 1e-6 smooth
+par3d_cyl 16 16 1e-3 smooth
+par3d_cyl 16 16 1e-5 smooth
+par_partial 64 64 1e-3 smooth
+par_partial 64 64 1e-5 smooth
+par_term_var 64 64 1e-3 rough
+par_term_var 64 64 1e-3 smooth
+par_term_var 64 64 1e-4 smooth
+par_bdry 64 64 1e-3 smooth
+par_bdry 64 64 1e-4 smooth
+par_bdry 64 64 1e-5 smooth

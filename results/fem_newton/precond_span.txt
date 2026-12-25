@@ -1,0 +1,10 @@
+span dilu 1 cap 5 keep 2 (sec, steps, cycles/nt): {0.01: (0.178, 33, 66), 0.0001: (0.287, 53, 106), 1e-06: (0.362, 67, 134)}
+span dilu 1 cap 8 keep 3 (sec, steps, cycles/nt): {0.01: (0.076, 13, 26), 0.0001: (0.273, 46, 92), 1e-06: (0.386, 66, 132)}
+span dilu 1 cap 12 keep 5 (sec, steps, cycles/nt): {0.01: (0.07, 13, 26), 0.0001: (0.245, 42, 84), 1e-06: (0.326, 57, 114)}
+span dilu 1 cap 20 keep 8 (sec, steps, cycles/nt): {0.01: (0.07, 13, 26), 0.0001: (0.288, 42, 84), 1e-06: (0.4, 59, 118)}
+span dilu 1 cap 100 keep 8 (sec, steps, cycles/nt): {0.01: (0.074, 13, 26), 0.0001: (0.453, 45, 90), 1e-06: (0.787, 63, 126)}
+span chol 1 cap 5 keep 2 (sec, steps, cycles/nt): {0.01: (0.106, 11, 0), 0.0001: (0.41, 45, 0), 1e-06: (0.505, 61, 0)}
+span chol 1 cap 8 keep 3 (sec, steps, cycles/nt): {0.01: (0.097, 9, 0), 0.0001: (0.429, 43, 0), 1e-06: (0.478, 52, 0)}
+span chol 1 cap 12 keep 5 (sec, steps, cycles/nt): {0.01: (0.122, 9, 0), 0.0001: (0.458, 36, 0), 1e-06: (0.558, 48, 0)}
+span chol 1 cap 20 keep 8 (sec, steps, cycles/nt): {0.01: (0.118, 9, 0), 0.0001: (0.524, 36, 0), 1e-06: (0.74, 58, 0)}
+span chol 1 cap 100 keep 8 (sec, steps, cycles/nt): {0.01: (0.122, 9, 0), 0.0001: (0.526, 32, 0), 1e-06: (0.965, 54, 0)}

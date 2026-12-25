@@ -1,0 +1,37 @@
+[
+ {
+  "k": 10,
+  "factor": 1.0,
+  "Algorithm 1, full memory": 72.0,
+  "nonlinear CG": 88.0,
+  "nonlinear CG setting": "{'beta': 'hybrid', 'scaled': True}"
+ },
+ {
+  "k": 10,
+  "factor": 10.0,
+  "Algorithm 1, full memory": 92.0,
+  "nonlinear CG": 456.0,
+  "nonlinear CG setting": "{'beta': 'hybrid', 'scaled': False}"
+ },
+ {
+  "k": 10,
+  "factor": 100.0,
+  "Algorithm 1, full memory": 94.0,
+  "nonlinear CG": 786.0,
+  "nonlinear CG setting": "{'beta': 'pr', 'scaled': True}"
+ },
+ {
+  "k": 10,
+  "factor": 1000.0,
+  "Algorithm 1, full memory": 94.0,
+  "nonlinear CG": 970.0,
+  "nonlinear CG setting": "{'beta': 'hybrid', 'scaled': True}"
+ },
+ {
+  "k": 10,
+  "factor": 10000.0,
+  "Algorithm 1, full memory": 94.0,
+  "nonlinear CG": 1240.0,
+  "nonlinear CG setting": "{'beta': 'hybrid', 'scaled': True}"
+ }
+]

@@ -1,0 +1,102 @@
+{"gap": 6.31e-07, "problem": "par_cyl", "mu": 0.001, "N": 64, "w": 10000.0, "method": "SpanCut prox", "rep": 0, "sec": 2.796326465999755, "products": 48, "inside": 0.5080392200002279}
+{"gap": 9.86e-07, "problem": "par_cyl", "mu": 0.001, "N": 64, "w": 10000.0, "method": "SpanCut prox w5 t10", "rep": 0, "sec": 2.687791710000056, "products": 48, "inside": 0.498955103998469}
+{"gap": 8.07e-07, "problem": "par_cyl", "mu": 0.001, "N": 64, "w": 10000.0, "method": "L-BFGS dual full one", "rep": 0, "sec": 4.560414076000143, "products": 102, "inside": 1.083091983999111}
+{"gap": 9.96e-07, "problem": "par_cyl", "mu": 0.001, "N": 64, "w": 10000.0, "method": "Nystroem-APG q20 bt1", "rep": 0, "sec": 22.938222003999726, "products": 412, "inside": 4.194551960000354}
+{"gap": 8.94e-07, "problem": "par_cyl", "mu": 0.001, "N": 64, "w": 10000.0, "method": "Nystroem-APG q20 bt0.97", "rep": 0, "sec": 15.540774359000352, "products": 214, "inside": 2.3358405330004643}
+{"gap": 9.77e-07, "problem": "par_cyl", "mu": 0.001, "N": 64, "w": 10000.0, "method": "Nystroem-APG q40 bt0.97", "rep": 0, "sec": 24.396603911000057, "products": 206, "inside": 2.180116225006259}
+{"gap": 9.99e-07, "problem": "par_cyl", "mu": 0.001, "N": 64, "w": 10000.0, "method": "FC-GCG", "rep": 0, "sec": 34.97714171300004, "products": 206, "inside": 2.1427074730008826}
+{"gap": 9.86e-07, "problem": "par_cyl", "mu": 0.001, "N": 64, "w": 10000.0, "method": "SpanCut prox w5 t10", "rep": 1, "sec": 2.5711794730000292, "products": 48, "inside": 0.47660956900062956}
+{"gap": 8.07e-07, "problem": "par_cyl", "mu": 0.001, "N": 64, "w": 10000.0, "method": "L-BFGS dual full one", "rep": 1, "sec": 4.636400030999994, "products": 102, "inside": 1.128838638999241}
+{"gap": 9.96e-07, "problem": "par_cyl", "mu": 0.001, "N": 64, "w": 10000.0, "method": "Nystroem-APG q20 bt1", "rep": 1, "sec": 22.14467691300024, "products": 412, "inside": 4.30172353499438}
+{"gap": 8.94e-07, "problem": "par_cyl", "mu": 0.001, "N": 64, "w": 10000.0, "method": "Nystroem-APG q20 bt0.97", "rep": 1, "sec": 13.744203419000314, "products": 214, "inside": 2.0850665799989656}
+{"gap": 9.77e-07, "problem": "par_cyl", "mu": 0.001, "N": 64, "w": 10000.0, "method": "Nystroem-APG q40 bt0.97", "rep": 1, "sec": 26.670779673999732, "products": 206, "inside": 2.411464886999511}
+{"gap": 9.99e-07, "problem": "par_cyl", "mu": 0.001, "N": 64, "w": 10000.0, "method": "FC-GCG", "rep": 1, "sec": 37.004283116999886, "products": 206, "inside": 2.424172035999618}
+{"gap": 6.31e-07, "problem": "par_cyl", "mu": 0.001, "N": 64, "w": 10000.0, "method": "SpanCut prox", "rep": 1, "sec": 2.6254142899997532, "products": 48, "inside": 0.48187463799922625}
+{"gap": 8.07e-07, "problem": "par_cyl", "mu": 0.001, "N": 64, "w": 10000.0, "method": "L-BFGS dual full one", "rep": 2, "sec": 4.830586763000156, "products": 102, "inside": 1.1457880869984365}
+{"gap": 9.96e-07, "problem": "par_cyl", "mu": 0.001, "N": 64, "w": 10000.0, "method": "Nystroem-APG q20 bt1", "rep": 2, "sec": 22.13403037399985, "products": 412, "inside": 4.374797465996835}
+{"gap": 8.94e-07, "problem": "par_cyl", "mu": 0.001, "N": 64, "w": 10000.0, "method": "Nystroem-APG q20 bt0.97", "rep": 2, "sec": 15.427816388999872, "products": 214, "inside": 2.8068466909981}
+{"gap": 9.77e-07, "problem": "par_cyl", "mu": 0.001, "N": 64, "w": 10000.0, "method": "Nystroem-APG q40 bt0.97", "rep": 2, "sec": 28.418126176999976, "products": 206, "inside": 2.9702537790030874}
+{"gap": 9.99e-07, "problem": "par_cyl", "mu": 0.001, "N": 64, "w": 10000.0, "method": "FC-GCG", "rep": 2, "sec": 35.77450680400034, "products": 206, "inside": 2.3311126760049774}
+{"gap": 6.31e-07, "problem": "par_cyl", "mu": 0.001, "N": 64, "w": 10000.0, "method": "SpanCut prox", "rep": 2, "sec": 2.6758619359998193, "products": 48, "inside": 0.483166498999708}
+{"gap": 9.86e-07, "problem": "par_cyl", "mu": 0.001, "N": 64, "w": 10000.0, "method": "SpanCut prox w5 t10", "rep": 2, "sec": 2.4761277000002337, "products": 48, "inside": 0.46355959499987875}
+{"gap": 7.88e-07, "problem": "par_cyl", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "SpanCut prox", "rep": 0, "sec": 4.16600547500002, "products": 60, "inside": 0.6082195539993336}
+{"gap": 9.29e-07, "problem": "par_cyl", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "SpanCut prox w5 t10", "rep": 0, "sec": 3.7753868820000207, "products": 60, "inside": 0.590902241999629}
+{"gap": 3.06e-07, "problem": "par_cyl", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "L-BFGS dual full one", "rep": 0, "sec": 22.0192181970001, "products": 284, "inside": 3.1980126790035683}
+{"gap": 9.77e-07, "problem": "par_cyl", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "Nystroem-APG q20 bt1", "rep": 0, "sec": 30.873466834999817, "products": 784, "inside": 8.379892333006865}
+{"gap": 9.58e-07, "problem": "par_cyl", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "Nystroem-APG q20 bt0.97", "rep": 0, "sec": 18.003977287999987, "products": 304, "inside": 3.623225537003691}
+{"gap": 9.54e-07, "problem": "par_cyl", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "Nystroem-APG q40 bt0.97", "rep": 0, "sec": 32.941873987000236, "products": 284, "inside": 3.55686590300229}
+{"gap": 8.16e-07, "problem": "par_cyl", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "FC-GCG", "rep": 0, "sec": 211.6474181980002, "products": 489, "inside": 6.709572578994084}
+{"gap": 9.29e-07, "problem": "par_cyl", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "SpanCut prox w5 t10", "rep": 1, "sec": 4.348145164999551, "products": 60, "inside": 0.7566982460002691}
+{"gap": 9.72e-07, "problem": "par_cyl", "mu": 0.001, "N": 64, "w": 10000.0, "method": "L-BFGS dual m30 bb", "rep": 0, "sec": 11.804258698000012, "products": 255, "inside": 3.1279601380015265}
+{"gap": 0.000107, "problem": "par_cyl", "mu": 0.001, "N": 64, "w": 10000.0, "method": "L-BFGS dual m10 bb scaled", "rep": 0, "sec": 30.100446677000036, "products": 1000, "inside": 11.210698899998533}
+{"gap": 9.72e-07, "problem": "par_cyl", "mu": 0.001, "N": 64, "w": 10000.0, "method": "L-BFGS dual m30 bb", "rep": 1, "sec": 11.175149453999893, "products": 255, "inside": 2.8764543650013366}
+{"gap": 0.000107, "problem": "par_cyl", "mu": 0.001, "N": 64, "w": 10000.0, "method": "L-BFGS dual m10 bb scaled", "rep": 1, "sec": 29.861685336999926, "products": 1000, "inside": 10.946778010003072}
+{"gap": 9.72e-07, "problem": "par_cyl", "mu": 0.001, "N": 64, "w": 10000.0, "method": "L-BFGS dual m30 bb", "rep": 2, "sec": 11.269649255999866, "products": 255, "inside": 2.9352409919983984}
+{"gap": 0.000107, "problem": "par_cyl", "mu": 0.001, "N": 64, "w": 10000.0, "method": "L-BFGS dual m10 bb scaled", "rep": 2, "sec": 29.264694525999857, "products": 1000, "inside": 10.790024566997545}
+{"gap": 9.62e-07, "problem": "par_cyl", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "L-BFGS dual m30 bb", "rep": 0, "sec": 25.24420208599986, "products": 570, "inside": 6.293301574001816}
+{"gap": 0.000179, "problem": "par_cyl", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "L-BFGS dual m10 bb scaled", "rep": 0, "sec": 29.23291478400006, "products": 1000, "inside": 10.657167949011637}
+{"gap": 3.06e-07, "problem": "par_cyl", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "L-BFGS dual full one", "rep": 1, "sec": 21.589100019999933, "products": 284, "inside": 3.1153992999957154}
+{"gap": 9.77e-07, "problem": "par_cyl", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "Nystroem-APG q20 bt1", "rep": 1, "sec": 28.977117076000013, "products": 784, "inside": 7.733319269997992}
+{"gap": 9.58e-07, "problem": "par_cyl", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "Nystroem-APG q20 bt0.97", "rep": 1, "sec": 15.663366552999832, "products": 304, "inside": 3.00350006799772}
+{"gap": 9.54e-07, "problem": "par_cyl", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "Nystroem-APG q40 bt0.97", "rep": 1, "sec": 22.99971411200022, "products": 284, "inside": 2.7967061469998953}
+{"gap": 9.62e-07, "problem": "par_cyl", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "L-BFGS dual m30 bb", "rep": 1, "sec": 23.347426501999962, "products": 570, "inside": 5.564460495004823}
+{"gap": 0.000179, "problem": "par_cyl", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "L-BFGS dual m10 bb scaled", "rep": 1, "sec": 28.168322902, "products": 1000, "inside": 9.950151167992772}
+{"gap": 7.88e-07, "problem": "par_cyl", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "SpanCut prox", "rep": 1, "sec": 4.078646911000305, "products": 60, "inside": 0.5929824429999826}
+{"gap": 3.06e-07, "problem": "par_cyl", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "L-BFGS dual full one", "rep": 2, "sec": 20.750283656000192, "products": 284, "inside": 2.913613150997662}
+{"gap": 9.77e-07, "problem": "par_cyl", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "Nystroem-APG q20 bt1", "rep": 2, "sec": 29.03855886700012, "products": 784, "inside": 7.937489568004821}
+{"gap": 9.58e-07, "problem": "par_cyl", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "Nystroem-APG q20 bt0.97", "rep": 2, "sec": 15.512526901000001, "products": 304, "inside": 2.907728535003116}
+{"gap": 9.54e-07, "problem": "par_cyl", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "Nystroem-APG q40 bt0.97", "rep": 2, "sec": 23.580486062999626, "products": 284, "inside": 2.8009008960016217}
+{"gap": 9.62e-07, "problem": "par_cyl", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "L-BFGS dual m30 bb", "rep": 2, "sec": 23.667041448999953, "products": 570, "inside": 5.5989799219955785}
+{"gap": 0.000179, "problem": "par_cyl", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "L-BFGS dual m10 bb scaled", "rep": 2, "sec": 27.237931279999884, "products": 1000, "inside": 9.641459368994674}
+{"gap": 7.88e-07, "problem": "par_cyl", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "SpanCut prox", "rep": 2, "sec": 4.055106461999912, "products": 60, "inside": 0.602341461999913}
+{"gap": 9.29e-07, "problem": "par_cyl", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "SpanCut prox w5 t10", "rep": 2, "sec": 3.772531054999945, "products": 60, "inside": 0.5887947589999385}
+{"gap": 5.98e-07, "problem": "par_bdry", "mu": 0.001, "N": 64, "w": 10000.0, "method": "SpanCut prox", "rep": 0, "sec": 2.173809800000072, "products": 78, "inside": 1.014620914999341}
+{"gap": 8.02e-07, "problem": "par_bdry", "mu": 0.001, "N": 64, "w": 10000.0, "method": "SpanCut prox w5 t10", "rep": 0, "sec": 2.344801472999734, "products": 98, "inside": 1.1988065810005537}
+{"gap": 5.65e-07, "problem": "par_bdry", "mu": 0.001, "N": 64, "w": 10000.0, "method": "L-BFGS dual full one", "rep": 0, "sec": 8.14373718800016, "products": 160, "inside": 2.370295732994691}
+{"gap": 9.95e-07, "problem": "par_bdry", "mu": 0.001, "N": 64, "w": 10000.0, "method": "Nystroem-APG q20 bt1", "rep": 0, "sec": 2.3922766050000064, "products": 136, "inside": 1.7014637509996646}
+{"gap": 9.48e-07, "problem": "par_bdry", "mu": 0.001, "N": 64, "w": 10000.0, "method": "Nystroem-APG q20 bt0.97", "rep": 0, "sec": 2.3896569600001385, "products": 134, "inside": 1.6729594549960893}
+{"gap": 9.29e-07, "problem": "par_bdry", "mu": 0.001, "N": 64, "w": 10000.0, "method": "Nystroem-APG q40 bt0.97", "rep": 0, "sec": 3.4837309570002617, "products": 164, "inside": 2.061638762997518}
+{"gap": 6.11e-07, "problem": "par_bdry", "mu": 0.001, "N": 64, "w": 10000.0, "method": "FC-GCG", "rep": 0, "sec": 15.793040350999945, "products": 185, "inside": 2.2607931419929628}
+{"gap": 1.57e-05, "problem": "par_bdry", "mu": 0.001, "N": 64, "w": 10000.0, "method": "L-BFGS dual m30 bb", "rep": 0, "sec": 41.532189468999604, "products": 1000, "inside": 13.258833306011184}
+{"gap": 0.026, "problem": "par_bdry", "mu": 0.001, "N": 64, "w": 10000.0, "method": "L-BFGS dual m10 bb scaled", "rep": 0, "sec": 24.449627150000197, "products": 1000, "inside": 12.263234351002211}
+{"gap": 8.02e-07, "problem": "par_bdry", "mu": 0.001, "N": 64, "w": 10000.0, "method": "SpanCut prox w5 t10", "rep": 1, "sec": 2.293157745999906, "products": 98, "inside": 1.1803031500021461}
+{"gap": 5.65e-07, "problem": "par_bdry", "mu": 0.001, "N": 64, "w": 10000.0, "method": "L-BFGS dual full one", "rep": 1, "sec": 7.278959535000013, "products": 160, "inside": 1.9872609899953204}
+{"gap": 9.95e-07, "problem": "par_bdry", "mu": 0.001, "N": 64, "w": 10000.0, "method": "Nystroem-APG q20 bt1", "rep": 1, "sec": 2.401149200999953, "products": 136, "inside": 1.6988419480007906}
+{"gap": 9.48e-07, "problem": "par_bdry", "mu": 0.001, "N": 64, "w": 10000.0, "method": "Nystroem-APG q20 bt0.97", "rep": 1, "sec": 2.513973380999687, "products": 134, "inside": 1.7909158099992055}
+{"gap": 9.29e-07, "problem": "par_bdry", "mu": 0.001, "N": 64, "w": 10000.0, "method": "Nystroem-APG q40 bt0.97", "rep": 1, "sec": 3.4147347650000484, "products": 164, "inside": 2.0135920679990704}
+{"gap": 1.57e-05, "problem": "par_bdry", "mu": 0.001, "N": 64, "w": 10000.0, "method": "L-BFGS dual m30 bb", "rep": 1, "sec": 38.93078788999992, "products": 1000, "inside": 12.315371916992262}
+{"gap": 0.026, "problem": "par_bdry", "mu": 0.001, "N": 64, "w": 10000.0, "method": "L-BFGS dual m10 bb scaled", "rep": 1, "sec": 23.621502671000144, "products": 1000, "inside": 11.850051503000941}
+{"gap": 5.98e-07, "problem": "par_bdry", "mu": 0.001, "N": 64, "w": 10000.0, "method": "SpanCut prox", "rep": 1, "sec": 1.9783053640003345, "products": 78, "inside": 0.910309829999278}
+{"gap": 5.65e-07, "problem": "par_bdry", "mu": 0.001, "N": 64, "w": 10000.0, "method": "L-BFGS dual full one", "rep": 2, "sec": 7.4632057499998155, "products": 160, "inside": 2.0355153830014387}
+{"gap": 9.95e-07, "problem": "par_bdry", "mu": 0.001, "N": 64, "w": 10000.0, "method": "Nystroem-APG q20 bt1", "rep": 2, "sec": 2.2487709810002343, "products": 136, "inside": 1.605745465995824}
+{"gap": 9.48e-07, "problem": "par_bdry", "mu": 0.001, "N": 64, "w": 10000.0, "method": "Nystroem-APG q20 bt0.97", "rep": 2, "sec": 2.1841809620000276, "products": 134, "inside": 1.5663873919966136}
+{"gap": 9.29e-07, "problem": "par_bdry", "mu": 0.001, "N": 64, "w": 10000.0, "method": "Nystroem-APG q40 bt0.97", "rep": 2, "sec": 3.2362384080001902, "products": 164, "inside": 1.9205026580007143}
+{"gap": 1.57e-05, "problem": "par_bdry", "mu": 0.001, "N": 64, "w": 10000.0, "method": "L-BFGS dual m30 bb", "rep": 2, "sec": 38.93303872700017, "products": 1000, "inside": 12.145375567993142}
+{"gap": 0.026, "problem": "par_bdry", "mu": 0.001, "N": 64, "w": 10000.0, "method": "L-BFGS dual m10 bb scaled", "rep": 2, "sec": 24.379659747999995, "products": 1000, "inside": 12.255408840989276}
+{"gap": 5.98e-07, "problem": "par_bdry", "mu": 0.001, "N": 64, "w": 10000.0, "method": "SpanCut prox", "rep": 2, "sec": 2.0067260400001032, "products": 78, "inside": 0.9216831119983908}
+{"gap": 8.02e-07, "problem": "par_bdry", "mu": 0.001, "N": 64, "w": 10000.0, "method": "SpanCut prox w5 t10", "rep": 2, "sec": 2.260816304999935, "products": 98, "inside": 1.1646539729963479}
+{"gap": 9.96e-07, "problem": "par_bdry", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "SpanCut prox", "rep": 0, "sec": 6.915902171000198, "products": 162, "inside": 2.0106644749971565}
+{"gap": 9.69e-07, "problem": "par_bdry", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "SpanCut prox w5 t10", "rep": 0, "sec": 9.53752735099988, "products": 348, "inside": 4.280335412000568}
+{"gap": 9.76e-07, "problem": "par_bdry", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "L-BFGS dual full one", "rep": 0, "sec": 132.1429961419999, "products": 764, "inside": 11.29007860800084}
+{"gap": 9.8e-07, "problem": "par_bdry", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "Nystroem-APG q20 bt1", "rep": 0, "sec": 8.63533410800028, "products": 460, "inside": 6.478140083998369}
+{"gap": 9.05e-07, "problem": "par_bdry", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "Nystroem-APG q20 bt0.97", "rep": 0, "sec": 8.902405154000007, "products": 446, "inside": 6.665845005999927}
+{"gap": 7.25e-07, "problem": "par_bdry", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "Nystroem-APG q40 bt0.97", "rep": 0, "sec": 19.76237247800009, "products": 598, "inside": 9.673551728001257}
+{"gap": 9.76e-07, "problem": "par_bdry", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "FC-GCG", "rep": 0, "sec": 88.43068885799994, "products": 425, "inside": 6.5563060970048355}
+{"gap": 0.00217, "problem": "par_bdry", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "L-BFGS dual m30 bb", "rep": 0, "sec": 40.92767799600006, "products": 1000, "inside": 12.957244433011056}
+{"gap": 0.0545, "problem": "par_bdry", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "L-BFGS dual m10 bb scaled", "rep": 0, "sec": 24.846939361999375, "products": 1000, "inside": 12.639357262001795}
+{"gap": 9.69e-07, "problem": "par_bdry", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "SpanCut prox w5 t10", "rep": 1, "sec": 9.70568489499965, "products": 348, "inside": 4.343742032987393}
+{"gap": 9.76e-07, "problem": "par_bdry", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "L-BFGS dual full one", "rep": 1, "sec": 149.90515980700002, "products": 764, "inside": 13.604116771000918}
+{"gap": 9.8e-07, "problem": "par_bdry", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "Nystroem-APG q20 bt1", "rep": 1, "sec": 8.561414118999892, "products": 460, "inside": 6.522337163996781}
+{"gap": 9.05e-07, "problem": "par_bdry", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "Nystroem-APG q20 bt0.97", "rep": 1, "sec": 7.478361620000214, "products": 446, "inside": 5.625596325002334}
+{"gap": 7.25e-07, "problem": "par_bdry", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "Nystroem-APG q40 bt0.97", "rep": 1, "sec": 19.654069866999635, "products": 598, "inside": 10.236144192986103}
+{"gap": 0.00217, "problem": "par_bdry", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "L-BFGS dual m30 bb", "rep": 1, "sec": 41.72578137900018, "products": 1000, "inside": 13.600287584004946}
+{"gap": 0.0545, "problem": "par_bdry", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "L-BFGS dual m10 bb scaled", "rep": 1, "sec": 25.376272462000088, "products": 1000, "inside": 12.865908924020005}
+{"gap": 9.96e-07, "problem": "par_bdry", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "SpanCut prox", "rep": 1, "sec": 7.367040092999559, "products": 162, "inside": 2.1159432550057318}
+{"gap": 9.76e-07, "problem": "par_bdry", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "L-BFGS dual full one", "rep": 2, "sec": 133.52096492500004, "products": 764, "inside": 11.440287363990137}
+{"gap": 9.8e-07, "problem": "par_bdry", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "Nystroem-APG q20 bt1", "rep": 2, "sec": 7.9850275119997605, "products": 460, "inside": 6.08662520699545}
+{"gap": 9.05e-07, "problem": "par_bdry", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "Nystroem-APG q20 bt0.97", "rep": 2, "sec": 7.332848676999674, "products": 446, "inside": 5.486090330005936}
+{"gap": 7.25e-07, "problem": "par_bdry", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "Nystroem-APG q40 bt0.97", "rep": 2, "sec": 16.482306142000198, "products": 598, "inside": 7.844364319007582}
+{"gap": 0.00217, "problem": "par_bdry", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "L-BFGS dual m30 bb", "rep": 2, "sec": 43.02708919199995, "products": 1000, "inside": 14.235286589011594}
+{"gap": 0.0545, "problem": "par_bdry", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "L-BFGS dual m10 bb scaled", "rep": 2, "sec": 27.972233184000288, "products": 1000, "inside": 14.579923130995667}
+{"gap": 9.96e-07, "problem": "par_bdry", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "SpanCut prox", "rep": 2, "sec": 7.718409898000573, "products": 162, "inside": 2.388816799995766}
+{"gap": 9.69e-07, "problem": "par_bdry", "mu": 1e-05, "N": 64, "w": 10000.0, "method": "SpanCut prox w5 t10", "rep": 2, "sec": 10.281536947999484, "products": 348, "inside": 4.747779633995378}

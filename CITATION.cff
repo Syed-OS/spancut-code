@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper."
+title: "SpanCut: code, results and formal proofs"
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/Syed-OS/spancut-code"
+authors:
+  - family-names: Ahamed
+    given-names: Syed Mahir
+    affiliation: Union College
+preferred-citation:
+  type: unpublished
+  title: "Certified subspace minimization for control-constrained problems: outlying singular values cost at most two iterations each"
+  year: 2026
+  authors:
+    - family-names: Ahamed
+      given-names: Syed Mahir
+      affiliation: Union College

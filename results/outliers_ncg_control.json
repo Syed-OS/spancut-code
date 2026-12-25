@@ -1,0 +1,62 @@
+[
+ {
+  "bounds": true,
+  "factor": 1.0,
+  "ncg": 88.0,
+  "alg": 72.0
+ },
+ {
+  "bounds": true,
+  "factor": 10.0,
+  "ncg": 456.0,
+  "alg": 92.0
+ },
+ {
+  "bounds": true,
+  "factor": 100.0,
+  "ncg": 786.0,
+  "alg": 94.0
+ },
+ {
+  "bounds": true,
+  "factor": 1000.0,
+  "ncg": 970.0,
+  "alg": 94.0
+ },
+ {
+  "bounds": true,
+  "factor": 10000.0,
+  "ncg": 1240.0,
+  "alg": 94.0
+ },
+ {
+  "bounds": false,
+  "factor": 1.0,
+  "ncg": 21.0,
+  "alg": 22.0
+ },
+ {
+  "bounds": false,
+  "factor": 10.0,
+  "ncg": 29.0,
+  "alg": 28.0
+ },
+ {
+  "bounds": false,
+  "factor": 100.0,
+  "ncg": 31.0,
+  "alg": 30.0
+ },
+ {
+  "bounds": false,
+  "factor": 1000.0,
+  "ncg": 35.0,
+  "alg": 36.0
+ },
+ {
+  "bounds": false,
+  "factor": 10000.0,
+  "ncg": 41.0,
+  "alg": 40.0
+ }
+]

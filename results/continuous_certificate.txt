@@ -1,0 +1,23 @@
+Output of experiments/certificate/continuous.py (23 December 2026); the ratios are quoted in the paper after Theorem cert
+mu=1e-03 n= 16  enclosure of the continuous optimum [3.8586386792e-04, 4.1018256924e-04]  guaranteed relative gap of the control 2.40e-03  (discrete part 3.8e-04)  rate -  solves 12  0.0s
+mu=1e-03 n= 32  enclosure of the continuous optimum [3.9279354274e-04, 3.9866812507e-04]  guaranteed relative gap of the control 1.55e-04  (discrete part 2.5e-05)  rate 3.99  solves 12  0.0s
+mu=1e-03 n= 64  enclosure of the continuous optimum [3.9436961083e-04, 3.9582530988e-04]  guaranteed relative gap of the control 9.79e-06  (discrete part 1.6e-06)  rate 4.00  solves 12  0.0s
+mu=1e-03 n=128  enclosure of the continuous optimum [3.9475375751e-04, 3.9511687107e-04]  guaranteed relative gap of the control 6.13e-07  (discrete part 9.9e-08)  rate 4.00  solves 12  0.1s
+mu=1e-03 n=256  enclosure of the continuous optimum [3.9484917570e-04, 3.9493990335e-04]  guaranteed relative gap of the control 3.84e-08  (discrete part 6.2e-09)  rate 4.00  solves 10  0.3s
+mu=1e-03 n=512  enclosure of the continuous optimum [3.9487299156e-04, 3.9489567030e-04]  guaranteed relative gap of the control 2.40e-09  (discrete part 3.9e-10)  rate 4.00  solves 10  1.6s
+   intersection of all enclosures nonempty: True [np.float64(0.0003948729915612102), np.float64(0.0003948956703044506)]
+   n= 16 true gap (fine mesh) 3.815e-08  guaranteed bound 9.835e-07  ratio 25.8
+   n= 32 true gap (fine mesh) 2.508e-09  guaranteed bound 6.190e-08  ratio 24.7
+   n= 64 true gap (fine mesh) 1.579e-10  guaranteed bound 3.876e-09  ratio 24.5
+   n=128 true gap (fine mesh) 9.647e-12  guaranteed bound 2.424e-10  ratio 25.1
+mu=1e-05 n= 16  enclosure of the continuous optimum [-1.6970181071e-06, 9.5857357545e-05]  guaranteed relative gap of the control 5.82e-01  (discrete part 2.5e-01)  rate -  solves 40  0.0s
+mu=1e-05 n= 32  enclosure of the continuous optimum [6.0604561892e-05, 7.4239444573e-05]  guaranteed relative gap of the control 4.63e-02  (discrete part 2.0e-02)  rate 4.02  solves 40  0.0s
+mu=1e-05 n= 64  enclosure of the continuous optimum [6.6624212822e-05, 6.9368669188e-05]  guaranteed relative gap of the control 3.09e-03  (discrete part 1.4e-03)  rate 4.00  solves 40  0.0s
+mu=1e-05 n=128  enclosure of the continuous optimum [6.7546498894e-05, 6.8191198961e-05]  guaranteed relative gap of the control 1.96e-04  (discrete part 8.7e-05)  rate 4.00  solves 40  0.2s
+mu=1e-05 n=256  enclosure of the continuous optimum [6.7740890060e-05, 6.7899476027e-05]  guaranteed relative gap of the control 1.24e-05  (discrete part 5.5e-06)  rate 4.00  solves 38  1.0s
+mu=1e-05 n=512  enclosure of the continuous optimum [6.7787230249e-05, 6.7826714478e-05]  guaranteed relative gap of the control 7.77e-07  (discrete part 3.5e-07)  rate 3.99  solves 38  4.3s
+   intersection of all enclosures nonempty: True [np.float64(6.778723024912808e-05), np.float64(6.782671447756915e-05)]
+   n= 16 true gap (fine mesh) 4.804e-07  guaranteed bound 5.579e-05  ratio 116.1
+   n= 32 true gap (fine mesh) 3.450e-08  guaranteed bound 3.436e-06  ratio 99.6
+   n= 64 true gap (fine mesh) 2.344e-09  guaranteed bound 2.141e-07  ratio 91.3
+   n=128 true gap (fine mesh) 1.616e-10  guaranteed bound 1.339e-08  ratio 82.9
