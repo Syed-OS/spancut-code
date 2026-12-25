@@ -15,7 +15,7 @@ class Mat:
 
 CASES = [(rv.fista, {}), (rv.fista, dict(strong=False)), (rv.fista, dict(sketch=5)), (rv.fista, dict(sketch=5, krylov=True)), (rv.lbfgs_dual, {}), (rv.lbfgs_dual, dict(h0="bb", scaled=True)),
          (rv.lbfgsb, {}), (rv.ssn, {}), (rv.ssn, dict(recycle=10, eta=.5)), (rv.ssn, dict(mus=(1., .1))), (rv.ssn, dict(warm=6)), (rv.pdas, {}), (rv.mprgp, {}), (rv.mprgp, dict(expansion="cg", power=0)),
-         (rv.fcgcg, {}), (rv.fcgcg, dict(keep=8)),
+         (rv.fcgcg, {}), (rv.fcgcg, dict(keep=8)), (rv.spg, {}), (rv.spg, dict(step="bb2", past=0)), (rv.spg, dict(step="abbmin")),
          (rv.ncg_dual, {}), (rv.ncg_dual, dict(beta="fr")), (rv.ncg_dual, dict(beta="hybrid", scaled=True))]
 
 

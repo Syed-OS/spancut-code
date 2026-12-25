@@ -36,8 +36,8 @@ SHORT = {'newton': 'CG', 'newton-two-a': '2L-a', 'newton-two-b': '2L-b', 'schur-
 KEEP = 'spancut,nest1,reuse,keep10'
 APP = (('Nested', 'S', ('spancut,nested',), r'\cref{alg}, nested iteration, nothing passed on'),              # rows of tab_app.tex: macro, class, variants
        ('Reuse', 'S', (KEEP,), r'\cref{alg}, $S$ passed on, 10 Ritz vectors'),
-       ('Alt', 'Q', (KEEP + ',ml.5,alt',), 'the same, two-level direction in every other step'),
-       ('Every', 'R', (KEEP + ',ml.5',), 'the same, two-level direction in every step (no bound)'),
+       ('Alt', 'Q', (KEEP + ',ml.5,alt',), 'the same, two-level direction in every second iteration'),
+       ('Every', 'R', (KEEP + ',ml.5',), 'the same, two-level direction in every iteration (no bound)'),
        ('Reduced', 'N', ('newton,delta,eta.3', 'newton,delta,eta.1'), 'Newton, reduced problem'),
        ('ReducedTwo', 'P', ('newton,delta,eta.3,ml.2,finest,ctol1e-1',), 'Newton, reduced problem, two-level preconditioner'),
        ('Schur', 'N', ('schur,dilu1', 'schur,dilu4', 'schur,chol1', 'schur,chol1,eta.3'), 'Newton, Schur complement'))
@@ -328,10 +328,10 @@ def only(q):
 def tab_newton(J, cfgs, Z):
     count = lambda cs: max((sum(kind(v)[0] in cs for v in J['data'].get(c, {})) for c in cfgs), default=0)
     N2, N3 = (next(c[1] for c in cfgs if ('3d' in c[0]) == b) for b in (False, True))
-    h = note(J, cfgs) + (r'\begin{table}[t]\centering\caption{Seconds to a relative certified gap (our method) or true error (Newton) of $10^{-2}$, $10^{-4}$, $10^{-6}$: \cref{algprox} with full memory, best of up to %s variants of our method (with limited memory, a nested start, proximal steps or two-level '
-        r'directions in every other step), and semismooth Newton methods that use the matrices or a hierarchy of grids (best of up to %s variants without and of %s variants with the two-level '
+    h = note(J, cfgs) + (r'\begin{table}[t]\centering\caption{Seconds to a relative certified gap (our method) or true error (Newton) of $10^{-2}$, $10^{-4}$, $10^{-6}$: \cref{algprox} with full memory, best of up to %s variants of our method (with a reset every ten iterations to 10 Ritz vectors or to none, a nested start, proximal steps or two-level '
+        r'directions in every second iteration, or algebraic multigrid in place of the factorizations), and semismooth Newton methods that use the matrices or a hierarchy of grids (best of up to %s variants without and of %s variants with the two-level '
         r'preconditioner). Quotient: best Newton time divided by the best time of our method for $10^{-6}$. Grids $%d^2$ with %d time steps, in three dimensions $%d^3$ with %d steps. Medians of %s passes, %s. The best '
-        r'variant is chosen for each row and tolerance. A dash means that the gap was not reached within about %.0f seconds or 25 Newton steps.%s}\label{tab:newton}\footnotesize\setlength{\tabcolsep}{2.4pt}' + '\n') % (
+        r'variant is chosen for each row and tolerance. Disc.: discontinuous target. A dash means that the gap was not reached within about %.0f seconds or 25 Newton steps.%s}\label{tab:newton}\footnotesize\setlength{\tabcolsep}{2.4pt}' + '\n') % (
         word(count('SQ')), word(count('N')), word(count('P')), N2, N2, N3, N3, span_of(passes(J, cfgs), word, ' to '), machine(J), J['limit'][N2], only([Z[c]['q']['Best'][2] for c in cfgs]))
     h += (r'\begin{tabular}{lllrrrrrrrrrrrrr}\toprule &&&\multicolumn{3}{c}{Alg.~\labelcref{algprox}, full}&\multicolumn{3}{c}{our method, best}&\multicolumn{3}{c}{Newton}&\multicolumn{3}{c}{Newton, two-level}&\\'
           r'\cmidrule(lr){4-6}\cmidrule(lr){7-9}\cmidrule(lr){10-12}\cmidrule(lr){13-15} problem&$\mu$&target&' + '&'.join(TX * 4) + r'&quot.\\\midrule' + '\n')
@@ -344,8 +344,8 @@ def tab_newton(J, cfgs, Z):
 def tab_prox(J, cfgs, Z):
     """full memory with and without proximal steps"""
     f = {c: Z[c]['best']['Full'][0] for c in cfgs}
-    h = note(J, cfgs) + (r'\begin{table}[t]\centering\caption{Effect of the proximal steps on the time: seconds of \cref{alg} with full memory to a certified relative gap of $10^{-2}$, $10^{-4}$, $10^{-6}$ without and '
-        r"with proximal steps (as in \cref{tab:newton}), quotient of these times, and quotient of the best Newton time of \cref{tab:newton} and the time with proximal steps.%s%s}"
+    h = note(J, cfgs) + (r'\begin{table}[t]\centering\caption{Effect of the proximal steps on the time: seconds of \cref{alg} (without) and \cref{algprox} (with proximal steps), both with full memory, to a certified relative gap of $10^{-2}$, $10^{-4}$, $10^{-6}$ '
+        r"(as in \cref{tab:newton}), quotient of these times, and quotient of the best Newton time of \cref{tab:newton} and the time with proximal steps; disc.: discontinuous target.%s%s}"
         r'\label{tab:proxtime}\footnotesize\setlength{\tabcolsep}{2.4pt}' + '\n') % (' A question mark: not measured, or the control runs differ by more than 10\\,\\%.' if any(np.isnan(x) for c in cfgs for x in Z[c]['q']['Prox']) else '', only([x for c in cfgs for x in Z[c]['q']['Prox']]))
     h += (r'\begin{tabular}{lllrrrrrrrrrrrr}\toprule &&&\multicolumn{3}{c}{without}&\multicolumn{3}{c}{proximal steps}&\multicolumn{3}{c}{without / with}&\multicolumn{3}{c}{Newton / with}\\'
           r'\cmidrule(lr){4-6}\cmidrule(lr){7-9}\cmidrule(lr){10-12}\cmidrule(lr){13-15} problem&$\mu$&target&' + '&'.join(TX * 4) + r'\\\midrule' + '\n')
@@ -361,9 +361,9 @@ def tab_grids(J, rows, Z):
     Ns = [c[1] for c in rows[0]]
     n = [span_of(passes(J, [r[j] for r in rows]), word, ' to ') for j in range(3)]
     h = note(J, allc) + (r'\begin{table}[t]\centering\caption{Time of the best Newton variant divided by the time of the best variant of our method that is covered by the theorems for exact model steps, for the two-dimensional problems of \cref{tab:newton} on '
-        r'three grids with $N^2$ cells and $N$ time steps. Medians of %s, %s and %s passes; the variants are chosen for each entry. Numbers between $1/1.2$ and $1.2$ are ties.%s%s}\label{tab:grids}\footnotesize' + '\n') % (
-        *n, only(ends), ' The runs with the two-level preconditioner were stopped after %.0f seconds, for $N=%d$ after %.0f.' % (J['limit'][Ns[1]], Ns[2], J['limit'][Ns[2]]) if np.isinf(ends).any() else '')
-    h += (r'\begin{tabular}{lllrrrrrr}\toprule &&&\multicolumn{3}{c}{gap $10^{-4}$}&\multicolumn{3}{c}{gap $10^{-6}$}\\\cmidrule(lr){4-6}\cmidrule(lr){7-9} problem&$\mu$&target&' + '&'.join('$N=%d$' % N for N in Ns * 2) + r'\\\midrule' + '\n')
+        r'three grids with $N_h^2$ cells and $N_h$ time steps. Medians of %s, %s and %s passes; the variants are chosen for each entry. Numbers between $1/1.2$ and $1.2$ count as equal. Disc.: discontinuous target.%s%s}\label{tab:grids}\footnotesize' + '\n') % (
+        *n, only(ends), ' The runs with the two-level preconditioner were stopped after %.0f seconds, for $N_h=%d$ after %.0f.' % (J['limit'][Ns[1]], Ns[2], J['limit'][Ns[2]]) if np.isinf(ends).any() else '')
+    h += (r'\begin{tabular}{lllrrrrrr}\toprule &&&\multicolumn{3}{c}{gap $10^{-4}$}&\multicolumn{3}{c}{gap $10^{-6}$}\\\cmidrule(lr){4-6}\cmidrule(lr){7-9} problem&$\mu$&target&' + '&'.join('$N_h=%d$' % N for N in Ns * 2) + r'\\\midrule' + '\n')
     for r in rows:
         h += '&'.join([NAME[r[0][0]], power(r[0][2]), r[0][3]] + [qtex(Z[c]['q']['Best'][i]) for i in (1, 2) for c in r]) + '\\\\\n'
     return h + r'\bottomrule\end{tabular}\end{table}' + '\n'
@@ -383,14 +383,14 @@ def tab_large3d(J, cfgs, Z):
     lim = [('%.0f' % J['limit'][N]) for N in sorted(J['limit'])]
     Ns = sorted({c[1] for c in cfgs})
     ends = [Z[c]['q']['Alt'][i] for c in cfgs for i in (1, 2)]
-    h = note(J, cfgs) + (r'\begin{table}[t]\centering\caption{Heat equation on the unit cube, $N^3$ cells and $N$ time steps, constant or time-dependent ($t$-dep.) diffusion: seconds to a relative gap of $10^{-4}$ and $10^{-6}$ and number of '
-        r"products with $G$ and $G^*$ on the finest grid for $10^{-6}$. \Cref{alg} with 10 Ritz vectors, with two-level directions in every other step (\cref{extra}) and with residuals only; best variant of Newton's method for each gap "
-        r'(the name and the products belong to $10^{-6}$; CG: reduced Newton method, 2L: with the two-level preconditioner, S: Schur complement; $^*$: Krylov iterations on all grids, these methods do not use $G$). '
-        r"Quotient: time of Newton's method divided by the time of \cref{alg} with two-level directions. Memory: peak of the process in GB for these two methods. Medians of %s passes%s, %s; for $N=%d$ ``residuals only'', S-a and S-b "
+    h = note(J, cfgs) + (r'\begin{table}[t]\centering\caption{Heat equation on the unit cube, $N_h^3$ cells and $N_h$ time steps, constant or time-dependent ($t$-dep.) diffusion: seconds to a relative gap of $10^{-4}$ and $10^{-6}$, and number of '
+        r"products with $G$ and $G^*$ on the grid of the row for $10^{-6}$. \Cref{alg} with a nested start and 10 Ritz vectors (as in \cref{tab:large}), with two-level directions in every second iteration (\cref{extra}) and with residuals only; best variant of Newton's method for each gap "
+        r'(the name and the products belong to $10^{-6}$; CG: reduced Newton method, 2L: with the two-level preconditioner, S: Schur complement, S-prox: its proximal variant, a and b: forcing terms 0.3 and 0.1; $^*$: Krylov iterations on all grids, since these methods do not use $G$). '
+        r"Quotient: time of Newton's method divided by the time of \cref{alg} with two-level directions. Memory: peak of the process in GB for these two methods. Medians of %s passes%s, %s; for $N_h=%d$ ``residuals only'', S-a and S-b "
         r'ran once and CG not at all.%s%s}\label{tab:largethree}\footnotesize\setlength{\tabcolsep}{1.8pt}' + '\n') % (
         word(passes(J, cfgs)[1]), fewer(J, cfgs), machine(J), Ns[-1], ' A dash means that the gap was not reached within %s and %s seconds on the three grids.' % (', '.join(lim[:-1]), lim[-1]) if any(np.isinf(Z[c]['M'].get(v, np.zeros(3))[1:]).any() for c in cfgs for v in ('span-alt', 'span')) else '', only(ends))
     h += (r'\begin{tabular}{llrrrrrrrrrrlrrrr}\toprule &&&\multicolumn{3}{c}{two-level directions}&\multicolumn{3}{c}{residuals only}&\multicolumn{4}{c}{Newton}&\multicolumn{2}{c}{quotient}&\multicolumn{2}{c}{memory}\\'
-          r'\cmidrule(lr){4-6}\cmidrule(lr){7-9}\cmidrule(lr){10-13}\cmidrule(lr){14-15}\cmidrule(lr){16-17} problem&$\mu$&$N$&' + (r'$10^{-4}$&$10^{-6}$&prod.&' * 3) + r'variant&$10^{-4}$&$10^{-6}$&Alg.&Newton\\\midrule' + '\n')
+          r'\cmidrule(lr){4-6}\cmidrule(lr){7-9}\cmidrule(lr){10-13}\cmidrule(lr){14-15}\cmidrule(lr){16-17} problem&$\mu$&$N_h$&' + (r'$10^{-4}$&$10^{-6}$&prod.&' * 3) + r'variant&$10^{-4}$&$10^{-6}$&Alg.&Newton\\\midrule' + '\n')
     for i, c in enumerate(cfgs):
         z, D = Z[c], J['data'].get(c, {})
         o = [dict(enumerate(NAME3[c[0]])).get(i - [q[0] for q in cfgs].index(c[0]), ''), power(c[2]) if i == 0 or cfgs[i - 1][:1] + cfgs[i - 1][2:] != c[:1] + c[2:] else '', str(c[1])]
@@ -408,10 +408,10 @@ def tab_large(J, cfgs, Z):
     cfgs = [c for c in cfgs if c[1] == max(q[1] for q in cfgs)]
     N = cfgs[0][1]
     h = note(J, cfgs) + (r'\begin{table}[t]\centering\caption{Heat equation on the unit cube, $%d^3$ cells and %d time steps, up to 16 million variables, constant or time-dependent ($t$-dep.) diffusion: seconds to a relative gap of $10^{-4}$ and '
-        r"$10^{-6}$, and products with $G$ and $G^*$ on this grid for $10^{-6}$. \Cref{alg} with 10 Ritz vectors and a nested start: two-level directions \cref{two} in every other step or in every step, or residuals only. Newton: best of three (terminal) or five variants (distributed) "
-        r"for each gap; the products and the name belong to $10^{-6}$ (2L: reduced problem with the two-level preconditioner, a and b: two forcing terms; S: Schur complement; $^*$: inner iterations on all grids). Quotient: "
+        r"$10^{-6}$, and products with $G$ and $G^*$ on this grid for $10^{-6}$. \Cref{alg} with a nested start and 10 Ritz vectors, to which the space is reduced when its dimension reaches 20: two-level directions \cref{two} in every second or in every iteration, or residuals only. Newton: best of three (terminal) or five variants (distributed) "
+        r"for each gap; the products and the name belong to $10^{-6}$ (2L: reduced problem with the two-level preconditioner, S: Schur complement, S-prox: its proximal variant, a and b: forcing terms 0.3 and 0.1; $^*$: inner iterations on all grids). Quotient: "
         r'time of the best Newton variant for this gap divided by the time in the first group. Medians of %s passes%s, %s; residuals only, S-a and S-b: one run}\label{tab:large}\footnotesize\setlength{\tabcolsep}{2.4pt}' + '\n') % (N, N, word(passes(J, cfgs)[1]), fewer(J, cfgs), machine(J))
-    h += (r'\begin{tabular}{llrrrrrrrrrrlrr}\toprule &&\multicolumn{3}{c}{every other step}&\multicolumn{2}{c}{every step}&\multicolumn{2}{c}{residuals only}&\multicolumn{4}{c}{Newton}&\multicolumn{2}{c}{quotient}\\'
+    h += (r'\begin{tabular}{llrrrrrrrrrrlrr}\toprule &&\multicolumn{3}{c}{every second}&\multicolumn{2}{c}{every}&\multicolumn{2}{c}{residuals only}&\multicolumn{4}{c}{Newton}&\multicolumn{2}{c}{quotient}\\'
           r'\cmidrule(lr){3-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-13}\cmidrule(lr){14-15} problem&$\mu$&$10^{-4}$&$10^{-6}$&prod.&$10^{-6}$&prod.&$10^{-6}$&prod.&$10^{-4}$&$10^{-6}$&prod.&&$10^{-4}$&$10^{-6}$\\\midrule' + '\n')
     for c in cfgs:
         z, D = Z[c], J['data'].get(c, {})
@@ -583,7 +583,7 @@ def application(J, path, X, R):
     n = next((r['row']['n'] for r in J['runs']), 0)
     ns = [len([m for m in q[2] if any(m in J['exp'][c] for c in cfgs)]) for q in APP]
     h = note(J, cfgs) + (r'\begin{table}[t]\centering\caption{Choice of $\mu$ by the discrepancy principle for four data sets, $%d^2$ cells and %d time steps, %s variables: seconds, and products with $G$ and $G^*$ on this grid, for all problems '
-                         r'together. Medians of %s passes, %s. For the reduced problem without preconditioner the best of %s forcing terms, for the Schur complement, which is available only for observation in the whole domain, the best of '
+                         r'together. If $S$ is passed on, it is reduced to 10 Ritz vectors when its dimension reaches 20. Medians of %s passes, %s. For the reduced problem without preconditioner the best of %s forcing terms is shown, and for the Schur complement, which is available only for observation in the whole domain, the best of '
                          r'%s variants; $^*$: inner iterations on this grid in place of products. No bound: the bounds on the number of iterations do not cover this variant.}\label{tab:app}\small' + '\n') % (
         cfgs[0][1], cfgs[0][1], '{:,}'.format(n).replace(',', r'\,') if n else '?', span_of(passes(J, cfgs), word, ' to '), machine(J), word(ns[4]), word(ns[6]))
     h += r'\begin{tabular}{lrrrr}\toprule ' + ''.join(r'&\multicolumn{2}{c}{%s}' % APPNAME[c[0]][1] for c in cfgs) + r'\\\cmidrule(lr){2-3}\cmidrule(lr){4-5} method&seconds&products&seconds&products\\\midrule' + '\n'
@@ -707,6 +707,7 @@ def main(src, out):
         sys.exit('no table/, large3d/ or application/ in ' + src)
 
     def write(f, s):
+        s = re.sub(r'\.\}(\\label\{tab:)', r'}\1', s).replace('&rough&', '&disc.&')          # no full stop at the end of a caption
         open(os.path.join(out, f), 'w').write(s)
         done.append(f)
 

@@ -36,11 +36,12 @@ Every script starts with a description and its usage. The results are stored in 
 | random directions, l1 term (SM14) | `outliers/random_directions.py`, `rivals_outliers.py c` | `random_directions.txt`, `outliers_rivals_c.json` |
 | split of the storage (SM17) | `window_cap.py` | `window_cap.txt` |
 | running time for a sequence with fast solves (SM19) | `fem_newton/sequence.py`, `run_sequences.sh` | `fem_newton/sequence.jsonl` |
-| step lengths, share of active bounds, choice of the rule for the weight (SM21) | `rivals/steps.py`, `clipped.py`, `prox_rules.py` | `rivals/steps.txt`, `clipped.txt`, `prox_rules.jsonl` |
-| spread of the quotients, certificate for L-BFGS-B (Section 4.3, SM21) | `rivals/spread.py`, `span_certificate.py` | `rivals/spread.txt`, `span_certificate_*.json` |
-| mean values as equality constraints, running times (SM23) | `outliers/multipliers.py`, `averages_time.py` | `multipliers.txt`, `averages_time.txt`, `averages/timing.jsonl` |
-| preconditioned directions with approximate sweeps (SM25) | `fem_newton/precond_span.py` | `fem_newton/precond_span.txt` |
-| fixed tolerance for the choice of mu (Section 5, SM26) | `application/loose.py` | `application/loose_32.json` |
+| spectral projected gradient method (Section 4.3) | `rivals/spectral.py` | `rivals/spectral.txt`, `spectral_*.json` |
+| step lengths, share of active bounds, choice of the rule for the weight (SM22) | `rivals/steps.py`, `clipped.py`, `prox_rules.py` | `rivals/steps.txt`, `clipped.txt`, `prox_rules.jsonl` |
+| spread of the quotients, certificate for L-BFGS-B (Section 4.3, SM22) | `rivals/spread.py`, `span_certificate.py` | `rivals/spread.txt`, `span_certificate_*.json` |
+| mean values as equality constraints, running times (SM24) | `outliers/multipliers.py`, `averages_time.py` | `multipliers.txt`, `averages_time.txt`, `averages/timing.jsonl` |
+| preconditioned directions with approximate sweeps (SM26) | `fem_newton/precond_span.py` | `fem_newton/precond_span.txt` |
+| fixed tolerance for the choice of mu (Section 5, SM27) | `application/loose.py` | `application/loose_32.json` |
 | undiscretized problem (SM13) | `certificate/continuous.py` | `continuous_certificate.*` |
 | tuning and certificate of Newton's methods (Section 4.4) | `fem_newton/precond_tuning.py`, `newton_certificate.py` | `fem_newton/*.txt` |
 | proximal term for general functions (SM5) | `smooth/proximal.py` | `smooth` |

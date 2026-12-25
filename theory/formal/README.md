@@ -5,13 +5,13 @@ independently by `coqchk`.
 
 | file | content | paper |
 |---|---|---|
-| `Outliers.v` | inner product spaces, Bessel, Lemmas `coc`, `gain`, `step`(b), `tau`, `rec`, Corollary `gen` with the first bound, the abstract form of `ratefree` (`process_free`) and `relgap` (`relative_scalar`) | Section 3 |
-| `Gap.v` | composite problem, Lemma `step`(a), Theorem `main` with the first bound of E_k, `ratefree`, `relgap`, number of iterations | Sections 2.1, 3 |
-| `Additive.v` | Proposition `additive`: all scalar inequalities, the polynomial p, the chain argument, final statements | Section 3 |
-| `Spectrum.v` | second bound of E_k (constant C_k); Theorem `main` and Corollary `gen` with the full E_k | Section 3 |
+| `Outliers.v` | inner product spaces, Bessel, Lemmas `coc`, `gain`, `step`(b), `tau`, `rec`, Corollary `gen` with the first bound, the abstract form of `ratefree` (`process_free`) and `relgap` (`relative_scalar`) | Sections 3, SM5 |
+| `Gap.v` | composite problem, Lemma `step`(a), Theorem `main` with the first bound of R_k, `ratefree`, `relgap`, number of iterations | Sections 2.1, 3 |
+| `Additive.v` | Proposition `additive`: all scalar inequalities, the polynomial p, the chain argument, final statements | Section SM4 |
+| `Spectrum.v` | second bound of R_k (constant C_k); Theorem `main` and Corollary `gen` with the full R_k | Sections 3, SM5 |
 | `Memory.v` | Theorem `mem` (q Ritz vectors, arbitrary resets) with Cauchy interlacing | Section 3, Limited memory |
-| `Recycling.v` | Proposition `warm`, Corollary `seq` | Section 3, Recycling |
-| `Extra.v` | Corollary `extra` (only N' of the N iterations are those of Algorithm 1, the others arbitrary; covers proximal steps and directions from a preconditioner) with the full E_k, Proposition `proxstep` | Section 3 |
+| `Recycling.v` | Proposition `warm`, Corollary `seq` | Sections 3, SM9 |
+| `Extra.v` | Corollary `extra` (only N' of the N iterations are those of Algorithm 1, the others arbitrary; covers proximal steps and directions from a preconditioner) with the full R_k, Proposition `proxstep` | Sections 3, SM8 |
 | `InstancesMemory.v` | an example in R^2 with a reset that discards a direction satisfies all hypotheses of Theorem `mem`; a sequence of problems for Corollary `seq` | - |
 | `Instances.v` | R^n satisfies the axioms used; two small examples satisfy all hypotheses, so the theorems are not vacuous | - |
 
@@ -55,7 +55,7 @@ to y_t in S_t, grad f(y_t) orthogonal to S_t. `corollary_gen_maxmin` allows P + 
 eps > 0 in place of P (footnote to assumption (A)); `eigenbasis_outliers` shows that
 P = lambda_{k+1}(A) is admissible if A has an orthonormal eigenbasis.
 
-**`gen_full`.** The same with E_k(N), the minimum of exp(-(N-2k-1/2)/Theta(P)) and
+**`gen_full`.** The same with R_k(N), the minimum of exp(-(N-2k-1/2)/Theta(P)) and
 exp(-(N-C_k)/sqrt(P)), C_k = 1/2 sum_{i<=k} log(lambda_i/P). Here the e_i are eigenvectors
 with eigenvalues lambda_i >= P, since C_k contains the eigenvalues.
 
@@ -69,9 +69,9 @@ S_{t+1} = S_t + span{grad D(y_t)}, xh_{t+1} minimizes F over the segment [xh_t, 
 mu-strongly convex and (A) is proved with B = K K^T/mu. With g_t = F(xh_t) - D(y_t), for all N >= 0:
 
 * F(xh_{N+1}) - F(x) <= g_{N+1} for all x in C;
-* g_{N+1} <= g_1 E_k(N);
-* D(ystar) - D(y_{N+1}) <= (D(ystar) - D(y_1) + |ystar - z|^2/2) E_k(N) for every z in S_1, and
-  <= 2 (D(ystar) - D(y_1)) E_k(N), for every maximizer ystar of D;
+* g_{N+1} <= g_1 R_k(N);
+* D(ystar) - D(y_{N+1}) <= (D(ystar) - D(y_1) + |ystar - z|^2/2) R_k(N) for every z in S_1, and
+  <= 2 (D(ystar) - D(y_1)) R_k(N), for every maximizer ystar of D;
 * g_{N+1} <= 2 (k+1) P (D(ystar) - D(y_1)) exp(-(N - 2k - 5/2)/Theta(P)) for N > 2k, and D(ystar) - D(y_1) <= F(x) - min_C r for x in C;
 * g_{N+1} <= eps (F(x) - min_C r) for x in C if 0 < eps <= 1 and N >= 2k + 5/2 + (sqrt(P/2) + 1/2) log(2 (k+1) P/eps);
 * in `Gap.v`: g_{N+1} <= eps g_1 if N >= 2k + 1/2 + (sqrt(P/2) + 1/2) log(1/eps).
@@ -112,7 +112,7 @@ most q + 3 dimensions after a reset.
 
 **`warm_strongly_convex`, `warm_A`** (Proposition `warm`). Full memory, S_1 is any finite-dimensional space that
 contains K xh_1 - b, e_1, ..., e_k and P as in `main_A`, z_1, ..., z_k in S_1. Then the bounds for g_{N+1} and for
-D(ystar) - D(y_{N+1}) hold with 2 sum |e_i - z_i|^2 in place of 2k (first bound of E_k).
+D(ystar) - D(y_{N+1}) hold with 2 sum |e_i - z_i|^2 in place of 2k (first bound of R_k).
 
 **`sequences`** (Corollary `seq`). Problems i = 1, 2, ... with the same K, arbitrary b_i and mu_i-strongly convex
 r_i. Problem i takes N_i iterations: the test F(xh_{t+1}) - D(y_t) <= eps_i failed in iteration N_i - 1. Its last
@@ -122,10 +122,10 @@ space S_{N_i} plus span{K xh_1 - b_{i+1}} is the first space of problem i+1. The
 
 ## Differences from the paper
 
-No error was found in the proofs, and no hypothesis had to be added. The formal proof shows that
+No error was found in the proofs. The existence of a maximizer of D is a hypothesis here. The formal proof shows that
 some things are not needed or are simpler:
 
-1. Lemma `tau` needs neither eigenvectors nor EA = AE. The first bound of E_k and Proposition
+1. Lemma `tau` needs neither eigenvectors nor EA = AE. The first bound of R_k and Proposition
    `additive` hold for any k orthonormal vectors with A <= P on their orthogonal complement. In
    Lemma `coc` one takes zeta = (I-E)Delta instead of A^{-1}Delta; the inverse does not occur.
 2. The case delta_t = 0 needs no separate treatment in the first bound and in Proposition `additive`:
@@ -138,12 +138,11 @@ some things are not needed or are simpler:
    convexity argument.
 5. Theorem `mem`: only the facts (facts) are used, in particular only the orthogonality of consecutive
    gradients, as in the paper. The case
-   delta_t = 0, which the paper's proof does not mention (Algorithm 1 has then reached the solution), is
-   treated separately: g_{t+1} = 0 and g does not increase. It matters for "at least one dimension is left",
+   delta_t = 0 (Algorithm 1 has then reached the solution) is treated separately, as in the paper: g_{t+1} = 0 and g does not increase. It matters for "at least one dimension is left",
    which uses v_{s+1} in S_{s+1}, v_{s+1} != 0. The bound also holds for N = 0.
 6. The count of discarded dimensions is done with traces: for S' in S, T(S) - rho dim S <= T(S') - rho dim S' if
    |Eu|^2 <= rho |u|^2 for u in S orthogonal to S' (`Qd_sub`). The Ritz vectors enter only through this
-   inequality (`memory_core`), in agreement with Remark `memrem` (d).
+   inequality (`memory_core`), in agreement with Remark `memrem` (b).
 
 Modelling: gradients are directional derivatives represented by a vector (weaker than Frechet
 differentiability). dist(ystar, S_1) is expressed by "for every z in S_1". The existence of the
@@ -152,14 +151,16 @@ minimizers x(y), y_t, xh_t and ystar is a hypothesis, as in the paper. The itera
 are assumed to exist.
 
 Not formalized: the spectral theorem (eigenvectors or the vectors e_i are given), the remark after
-Theorem `main`, Remark `memrem`, the last bound for g in Theorem `main` and the second bound of E_k for a given
-start space (`warm`), lower bounds, and all numerical statements.
+Theorem `main`, Remark `memrem`, the last sentence of Corollary `seq` (additional directions in a sequence of
+problems), the second bound of R_k for a given start space (`warm`), the limit 8/5 of the factor of k in Proposition
+`additive`, lower bounds, and all numerical statements.
 
 ## Output of `Print Assumptions`
 
 The same for `corollary_gen`, `corollary_gen_maxmin`, `main_A`, `main_strongly_convex`, `additive_A`,
 `additive_strongly_convex`, `additive_gen`, `gen_full`, `main_full_A`, `main_full_strongly_convex`,
-`mem_strongly_convex`, `mem_A`, `warm_strongly_convex`, `warm_A`, `sequences`:
+`mem_strongly_convex`, `mem_A`, `warm_strongly_convex`, `warm_A`, `sequences`, `extra_A`,
+`extra_strongly_convex` (`proximal_step` needs only the second and the third):
 
     Axioms:
     ClassicalDedekindReals.sig_not_dec : forall P : Prop, {~ ~ P} + {~ P}

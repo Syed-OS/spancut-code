@@ -66,21 +66,21 @@ def compare(rows, v, rule):
 
 TEX = (('table', r'\cref{tab:newton}', 'best', 'best', 'best'), ('table', '', FULL, r'Alg.~\labelcref{alg}, full', 'best'), ('table', '', PROX, r'Alg.~\labelcref{algprox}, full', 'best'),
        ('table', '', ALT, r'two-level directions', 'best'), ('table', '', PROX, r'Alg.~\labelcref{algprox}, full', 'kind'), ('table', '', PROX, r'Alg.~\labelcref{algprox}, full', 'one'),
-       ('nobdry', 'without boundary', 'best', 'best', 'best'), ('nobdry', 'control', PROX, r'Alg.~\labelcref{algprox}, full', 'best'),
+       ('nobdry', 'no boundary control', 'best', 'best', 'best'), ('nobdry', '', PROX, r'Alg.~\labelcref{algprox}, full', 'best'),
        ('coarse', '2D, $N_h=32$', 'best', 'best', 'best'), ('fine', '2D, $N_h=128$', 'best', 'best', 'best'), ('fine', '', PROX, r'Alg.~\labelcref{algprox}, full', 'best'),
        ('fine', '', NEST, r'Alg.~\labelcref{algprox}, nested start', 'best'), ('fine', '', NEST, r'Alg.~\labelcref{algprox}, nested start', 'kind'), ('cube', '3D, $N_h=64$', 'span-alt', 'two-level directions', 'best'))
 RULE = dict(best='best', kind='per kind', one='for all')
 h = (r"\begin{table}[t]\centering\caption{Running time of Newton's method divided by that of our method for three relative gaps: geometric mean, and number of problems in which our method is faster\,/\,equally fast\,/\,slower "
-     r"(quotients between $1/1.2$ and 1.2 count as equal). ``Best'': best variant for each problem and gap, chosen afterwards; for our method only variants that the theorems cover for exact model steps (see \cref{sec:model}); two-level directions: in every other step. ``Per kind'', ``for all'': one Newton variant for each kind of problem "
-     r"(distributed, the same in three dimensions, partial, terminal, boundary), or for all problems, chosen afterwards for each gap by the mean time, where a missed gap counts as the time limit. These two comparisons and the rows with a nested start were added after the runs. Subscript: number of problems in which this variant did not reach the gap; they are left out in the "
-     r"mean and count for our method}\label{tab:counts}\footnotesize\setlength{\tabcolsep}{3.5pt}" + '\n'
+     r"(quotients between $1/1.2$ and 1.2 count as equal). ``Best'': best variant for each problem and gap, chosen afterwards; for our method only variants that the theorems cover for exact model steps (see \cref{sec:model}); two-level directions: in every second iteration. ``Per kind'', ``for all'': one Newton variant for each kind of problem "
+     r"(distributed, the same in three dimensions, partial, terminal, boundary), or for all problems, chosen afterwards for each gap by the mean time, where a missed gap counts as the time limit. These two comparisons and the rows with a nested start were added after the runs. Subscript: number of problems in which this variant did not reach the gap; they are left out of the "
+     r"mean and counted as problems in which our method is faster}\label{tab:counts}\footnotesize\setlength{\tabcolsep}{3.5pt}" + '\n'
      r'\begin{tabular}{lllrcrcrc}\toprule &&&\multicolumn{2}{c}{gap $10^{-2}$}&\multicolumn{2}{c}{gap $10^{-4}$}&\multicolumn{2}{c}{gap $10^{-6}$}\\\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9} problems&our method&Newton'
      + '&mean&count' * 3 + r'\\\midrule' + '\n')
 for j, (key, name, v, label, rule) in enumerate(TEX):
     rows = ROWS[key]
     o = compare(rows, v, rule)
     print('%-7s %2d  %-34s Newton %-5s' % (key, len(rows), v, rule), ' | '.join('%5.2f %2d/%2d/%2d (%d)' % x for x in o))
-    h += (r'\addlinespace[2pt]' if name and j and name != 'control' else '') + '%s&%s&%s' % (name + (' (%d)' % len(rows) if name else ''), label, RULE[rule]) + ''.join('&%.2f%s&%d\\,/\\,%d\\,/\\,%d' % (x[0], '$_{%d}$' % x[4] if x[4] else '', *x[1:4]) for x in o) + '\\\\\n'
+    h += (r'\addlinespace[2pt]' if name and j else '') + '%s&%s&%s' % (name + (' (%d)' % len(rows) if name else ''), label, RULE[rule]) + ''.join('&%.2f%s&%d\\,/\\,%d\\,/\\,%d' % (x[0], '$_{%d}$' % x[4] if x[4] else '', *x[1:4]) for x in o) + '\\\\\n'
 h += r'\bottomrule\end{tabular}\end{table}' + '\n'
 for v in (FULL, NEST, ALT):
     print('nobdry  13  %-34s Newton best ' % v, ' | '.join('%5.2f %2d/%2d/%2d (%d)' % x for x in compare(ROWS['nobdry'], v, 'best')))

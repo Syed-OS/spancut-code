@@ -1,27 +1,81 @@
-"""Extremal function of exact subspace minimization (theorem sharp, explicit construction of extremal_function.py), k=0: errors of w_t for varkappa = c sqrt(P), c=0, 1/4, 1/2.
-c=0 must reproduce the factor r per step; theorem prox predicts a faster decrease for c>0.
-usage: check_prox_extremal.py P N"""
-import sys, json, os, numpy as np, cvxpy as cp
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from extremal_function import minrho, feas
-P, N = float(sys.argv[1]), int(sys.argv[2]); nmax = max(N + 2, int(8 * P ** .5)); rho, x = minrho(P, nmax); mu, g = 1 - np.exp(x[0]), np.exp(x[1]); lo, hi = feas(P, rho, mu, g, nmax); F = (lo + hi) / 2
-r = 1 - rho * P ** -.5; L = P - 1; n = N + 2; z = r ** (np.arange(n) / 2); z[-1] = np.sqrt(r ** (N + 1) / (1 - r))
-X = np.array([[z[j] * (mu ** (t - j) if j < t else 1) for j in range(n)] for t in range(N + 1)] + [np.zeros(n)]); G = np.zeros((N + 2, n))
-for t in range(N + 1): G[t, t] = g * r ** (t / 2)
-f = np.append(F * r ** np.arange(N + 1), 0.); e = G - X; h = f - (X ** 2).sum(1) / 2; Xi = X - e / L; c = h - (e ** 2).sum(1) / (2 * L); out = {}
-al = cp.Variable(N + 2, nonneg=True)
-def env(xx):                                                      # f and its gradient at a point: envelope of the hull of (Xi, c)
-    p = cp.Problem(cp.Minimize(L / 2 * cp.sum_squares(xx - Xi.T @ al) + c @ al), [cp.sum(al) == 1]); p.solve(solver=cp.CLARABEL, tol_gap_abs=1e-13, tol_gap_rel=1e-13, tol_feas=1e-13)
-    return p.value + xx @ xx / 2, xx + L * (xx - Xi.T @ al.value)
-for cc in (0., .25, .5):
-    vk = cc * P ** .5; w = X[0].copy(); V = np.zeros((n, 0)); val, gr = env(w); err = [val]
-    for t in range(N):
-        gr = gr - V @ (V.T @ gr); gr = gr - V @ (V.T @ gr); V = np.column_stack([V, gr / np.linalg.norm(gr)]); q = cp.Variable(V.shape[1]); y = X[0] + V @ q
-        p = cp.Problem(cp.Minimize(cp.sum_squares(y) / 2 + vk / 2 * cp.sum_squares(y - w) + L / 2 * cp.sum_squares(y - Xi.T @ al) + c @ al), [cp.sum(al) == 1]); p.solve(solver=cp.CLARABEL, tol_gap_abs=1e-13, tol_gap_rel=1e-13, tol_feas=1e-13)
-        w = X[0] + V @ q.value; val, gr = env(w); err.append(val)
-    err = np.array(err) / err[0]; out[cc] = err.tolist(); i = N // 2
-    print("P=%g c=%.2f: error/f(0) at t=%d,%d: %.3e %.3e ; mean factor per step %.4f (r=%.4f, triple momentum %.4f)" % (P, cc, i, N, err[i], err[N], err[N] ** (1 / N), r, (1 - P ** -.5) ** 2), flush=True)
-dev = np.abs(np.array(out[0.]) / r ** np.arange(N + 1) - 1); good = int(np.argmax(dev > 5e-3)) if np.any(dev > 5e-3) else N + 1      # c=0 must reproduce r^t; later steps are not trusted
-i = min(good - 1, N // 2); print("c=0 reproduces r^t within 0.5%% for t < %d; errors at t=%d:" % (good, i), {k: float("%.4g" % v[i]) for k, v in out.items()})
-if good <= N // 2: sys.exit("INVALID: subspace problems not solved accurately enough, nothing saved")
-json.dump(dict(P=P, r=r, valid_until=good - 1, errors=out), open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../results/smooth/extremal_P%g.json" % P), "w"))
+"""Extremal function of Theorem `sharp` (k=0; the function of Lemma `interp` for the data in the proof): errors of w_t of Theorem `prox` for
+varkappa = c sqrt(P), c = 0, 1/4, 1/2.  c = 0 must reproduce the factor r = 1 - s^2 per step.
+
+f(x) = |x|^2/2 + h(x), h = Moreau envelope of phi(xi) = max_i c_i + <e_i, xi - xi_i>, that is h(x) = max over the simplex of
+sum al_i (b_i + <e_i, x>) - |E^T al|^2/(2L), L = P - 1.  So every step is a quadratic program over the simplex (active set method).
+usage: check_prox_extremal.py [P N T]    data for N + 1 steps, T <= N steps of the method (default: 100 60 12, the numbers in the paper); writes results/smooth/extremal_P<P>.json"""
+import json
+import os
+import sys
+import numpy as np
+
+P, N, T = [f(v) for f, v in zip((float, int, int), sys.argv[1:] or (100, 60, 12))]
+L = P - 1
+s = [z.real for z in np.roots([P * P, 2 * P, 0, -2 * P, 1 - 2 * P]) if abs(z.imag) < 1e-9 and 0 < z.real < 1][0]            # equation `quartic`
+r, a, h = 1 - s * s, (P * s * s - 1) / (1 + s), (1 - s) / (2 * s)
+zeta = a + 1
+F0 = P / L * (P * zeta - (h * a * a + zeta ** 2 / s ** 2 + P) / 2)
+n = N + 2
+z = zeta * r ** (np.arange(n) / 2)
+z[-1] /= s
+x = np.array([[a * (1 - s) ** (t - j) * r ** (j / 2) if j < t else z[j] for j in range(n)] for t in range(N + 1)] + [np.zeros(n)])
+g = np.diag(P * r ** (np.arange(n) / 2))
+g[-1] = 0
+F = np.append(F0 * r ** np.arange(N + 1.), 0)
+e = g - x
+b = F - (x ** 2).sum(1) / 2 - (e * x).sum(1) + (e ** 2).sum(1) / (2 * L)
+
+
+def simplex_qp(Q, q):
+    """max q'al - al'Q al/2 over the simplex"""
+    A, al = [int(np.argmax(q - np.diag(Q) / 2))], np.zeros(len(q))
+    al[A] = 1
+    for _ in range(2000):
+        while True:
+            m = len(A)
+            new = np.linalg.lstsq(np.block([[Q[np.ix_(A, A)], np.ones((m, 1))], [np.ones((1, m)), np.zeros((1, 1))]]), np.append(q[A], 1), rcond=None)[0][:-1]
+            old = al[A]
+            al[:] = 0
+            if new.min() >= -1e-13:
+                al[A] = np.maximum(new, 0)
+                break
+            bad = new < 0
+            old = old + np.min(old[bad] / (old[bad] - new[bad])) * (new - old)
+            old[old < 1e-15] = 0
+            al[A] = old
+            A = [i for i, v in zip(A, old) if v > 0]
+        gr = q - Q @ al
+        i = int(np.argmax(gr))
+        if gr[i] <= gr[A].mean() + 1e-11 * (1 + abs(gr[i])) or i in A:
+            return al
+        A.append(i)
+    raise RuntimeError('active set method')
+
+
+def f(y):
+    al = simplex_qp(e @ e.T / L, b + e @ y)
+    d = al @ e
+    return al @ (b + e @ y) - d @ d / (2 * L) + y @ y / 2, y + d
+
+
+for t in range(N + 1):
+    v, d = f(x[t])
+    assert abs(v / F[t] - 1) < 1e-9 and np.abs(d - g[t]).max() < 1e-9 * P, 'interpolation'
+out = {}
+for c in (0., .25, .5):
+    vk, w, V = c * P ** .5, x[0], np.zeros((n, 0))
+    val, d = f(w)
+    err = [val]
+    for t in range(T):
+        for _ in range(2):
+            d = d - V @ (V.T @ d)
+        V = np.column_stack([V, d / np.linalg.norm(d)])
+        k0, eV = -(V.T @ x[0] + vk * V.T @ (x[0] - w)), e @ V                       # minimizer over x_0 + span V: (1 + vk) k = k0 - eV' al
+        al = simplex_qp(e @ e.T / L + eV @ eV.T / (1 + vk), b + e @ x[0] + eV @ k0 / (1 + vk))
+        w = x[0] + V @ ((k0 - eV.T @ al) / (1 + vk))
+        val, d = f(w)
+        err.append(val)
+    out[c] = (np.array(err) / err[0]).tolist()
+    print('P=%g N=%d varkappa=%.2f sqrt(P): f(w_t)/f(0) at t=%d: %.4f   (r^t = %.4f)' % (P, N, c, T, out[c][-1], r ** T))
+assert np.abs(np.array(out[0.]) / r ** np.arange(T + 1) - 1).max() < 1e-6, 'c = 0 must give r^t'
+json.dump(dict(P=P, N=N, r=r, errors=out), open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../results/smooth/extremal_P%g.json' % P), 'w'))

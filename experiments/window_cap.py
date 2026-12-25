@@ -9,8 +9,8 @@ import spancut.fem as fem
 
 src = open(core.__file__).read()
 for a, b in (("window=0, thick=0, x0=None", "window=0, thick=0, maxvec=0, keep=0.5, x0=None"),
-             ("        reset = window and (t - 1) % window == 0\n",
-              "        reset = window and (t - 1) % window == 0\n        if maxvec and mem.k + 1 >= maxvec: reset, thick = True, max(int(keep * (maxvec - 3)), 0)\n")):
+             ("        reset = window and regular and (t - 1) // (2 if prox or direction is not None else 1) % window == 0\n",
+              "        reset = window and regular and (t - 1) // (2 if prox or direction is not None else 1) % window == 0\n        if maxvec and mem.k + 1 >= maxvec: reset, thick = True, max(int(keep * (maxvec - 3)), 0)\n")):
     assert src.count(a) == 1
     src = src.replace(a, b)
 var = types.ModuleType('spancut.core_cap'); var.__package__ = 'spancut'; sys.modules[var.__name__] = var; exec(compile(src, 'core_cap', 'exec'), var.__dict__)

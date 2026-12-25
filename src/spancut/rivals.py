@@ -13,6 +13,7 @@ A method runs until the Run raises Done; none of the methods needs a stopping ru
     ssn        semismooth Newton-CG for the reduced optimality system in the observation space, exact free line search
     pdas       primal-dual active set method on the control space with CG on the inactive set
     mprgp      modified proportioning with reduced gradient projections (Dostal)
+    spg        projected gradients with spectral step lengths (Birgin, Martinez, Raydan)
     fcgcg      fully corrective generalized conditional gradient method
 """
 import numpy as np
@@ -34,9 +35,8 @@ class Run:
         self.U, self.L, self.best, self.xa, self._seen = np.inf, -np.inf, np.inf, None, (None, None)
 
     def _count(self):
-        t = next((c for c, e in self.err if e <= self.tol), None)
-        if self.cnt >= self.cap or (t is not None and self.cnt >= 2 * t + 100):
-            raise Done                                     # after the true error is reached: wait for the free certificate, not forever
+        if self.cnt >= self.cap:
+            raise Done
         self.cnt += 1
 
     def G(self, x):
@@ -404,6 +404,35 @@ def mprgp(R, gamma=1.0, expansion="step", power=2):
         else:
             Gd, Qd = A(be); a = min((g @ be) / (Gd @ Gd + mu * be @ be), feasible(be)); move(a, be, Gd, Qd)
         g = q + mu * x; ph, be = parts(g); p = ph
+
+
+def spg(R, step="bb1", past=10):
+    """projected gradients with spectral step lengths: d = P(x - a g) - x, new point x + e d, two products per step.
+    step: 'bb1' = <s,s>/<s,y>, 'bb2' = <s,y>/<y,y>, 'abbmin' = adaptive alternation of the two (Frassoldati, Zanni, Zanghirati);
+    past: nonmonotone line search with the last `past` values (Birgin, Martinez, Raydan); 0: exact line search on [x, x + d].
+    The first a minimizes F along -g without the bounds, which takes one more product.
+    F is quadratic on the box, so the line search needs no product besides Gd."""
+    mu = R.mu; x, Gx = zero(R); r = Gx - R.b; q = R.Gt(r); g = q + mu * x; f = 0.5 * r @ r + 0.5 * mu * x @ x
+    Gg = R.G(g); a = g @ g / (Gg @ Gg + mu * g @ g); F, last, tau = [f], [], 0.5
+    while True:
+        R.point(x); R.upper(x, r + R.b); R.lower(r, q)
+        d = np.clip(x - a * g, R.l, R.u) - x; gd = g @ d
+        if gd >= 0:
+            raise Done
+        Gd = R.G(d); c = Gd @ Gd + mu * d @ d                          # F(x + e d) = f + e gd + e^2 c / 2
+        e = min(1.0, -gd / c)
+        if past:
+            e, ref = 1.0, max(F[-past:])
+            while f + e * gd + 0.5 * e * e * c > ref + 1e-4 * e * gd:
+                e = min(max(-gd / c, 0.1 * e), 0.5 * e)                # minimizer of the quadratic function, safeguarded
+        x = x + e * d; r = r + e * Gd; f = 0.5 * r @ r + 0.5 * mu * x @ x; F.append(f)
+        R.point(x); R.upper(x, r + R.b)
+        q = R.Gt(r); gn = q + mu * x; y = (gn - g) / e; g = gn          # y = (G*G + mu) d
+        b1, b2 = d @ d / c, c / (y @ y); last = (last + [b2])[-3:]
+        if step == "abbmin":
+            small = b2 / b1 < tau; a = min(last) if small else b1; tau *= 0.9 if small else 1.1
+        else:
+            a = b1 if step == "bb1" else b2
 
 
 def fcgcg(R, keep=150):

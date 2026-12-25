@@ -71,8 +71,8 @@ The code and the Coq files use the short names on the left.
 | `lowerzero` | Theorem SM12.8 |
 | `fixed` | Theorem SM12.9 |
 | `cert` | Theorem SM13.1 |
-| `interp` | Lemma SM29.1 |
-| `pxineq` | Lemma SM32.1 |
-| `pxloss` | Lemma SM32.2 |
-| `pxstep` | Lemma SM32.3 |
-| `pxcert` | Lemma SM32.4 |
+| `interp` | Lemma SM30.1 |
+| `pxineq` | Lemma SM33.1 |
+| `pxloss` | Lemma SM33.2 |
+| `pxstep` | Lemma SM33.3 |
+| `pxcert` | Lemma SM33.4 |

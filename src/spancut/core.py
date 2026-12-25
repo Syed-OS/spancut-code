@@ -275,7 +275,8 @@ def spancut(op, b, mu, l=None, u=None, tols=(1e-6,), window=0, thick=0, x0=None,
     g = G x - b - y at x = x(y).  In every other iteration S is extended by direction(g, x) instead of the residual.  The
     bounds U, L stay valid and the guarantee holds with the number of the remaining iterations, whatever the function returns.
     prox : in every other iteration x minimizes the lower model plus eta/2 |x - xh|^2 instead of the lower model.  The first eta
-    is mu sqrt(p), p the ratio of the determinants of I + GG*/mu on the last two spaces; then eta is doubled if the exact step
+    is mu sqrt(p), p the ratio of the determinants of I + GG*/mu on the last two spaces (after a reset in the first step
+    rounding can change the order of the basis; then p belongs to its last vector instead of v); then eta is doubled if the exact step
     length of the last such iteration was below 0.7 and halved if it was above 1.  Bounds and guarantee as for `direction`."""
     assert direction is None or not (track or enrich or hull), "direction cannot be combined with track, enrich or hull"
     assert not prox or not (track or enrich or hull or direction), "prox cannot be combined with track, enrich, hull or direction"
