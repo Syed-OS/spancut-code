@@ -13,9 +13,9 @@ The jobs write to `results` in this folder. Our own runs are in `../../results/c
 
 | plan (`drive.py`) | content | in the paper |
 |---|---|---|
-| `table` | 16 problems, SpanCut and all variants of Newton's method | Tables 7, 8, SM12 |
-| `prox` | the same problems with proximal steps | Tables 7, 8, SM12, SM13 |
-| `large3d` | time-dependent problems in three dimensions | Tables 8, 9, SM14 |
-| `application` | choice of the regularization parameter | Table 10, Figure 2 |
+| `table` | 16 problems, SpanCut and all variants of Newton's method | Tables 5, SM11, SM12 |
+| `prox` | the same problems with proximal steps | Tables 5, SM11-SM13 |
+| `large3d` | time-dependent problems in three dimensions | Tables SM11, SM14 |
+| `application` | choice of the regularization parameter | Table 6, Figure SM3 |
 
 In each folder of the results `runs.jsonl` contains one line per run, `log.txt` the output of the programs, `done.txt` the finished tasks, `speed.txt` the short computation before every task that shows the load of the node.

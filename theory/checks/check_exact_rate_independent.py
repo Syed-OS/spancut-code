@@ -1,10 +1,10 @@
-"""Second test of the exact rate of exact subspace minimization (Theorems conj, sharp, Corollary DT, Proposition output).
+"""Second test of the exact rate of exact subspace minimization (Theorems conj, sharp, Corollary DT).
 Own implementation, 60 digits.  Written from the text of the paper only.
  1. all interpolation inequalities from explicit vectors, relations (relP), (Fzero), closed form of W_n, signs, P=1.01...1e6
  2. exact subspace minimization on the interpolating function (two different interpolants), the space being built only from
     the computed gradients, in a randomly rotated basis; every subproblem is certified by its KKT conditions
  3. root of the quartic, monotonicity, P_c, the bound C_P, the product bound, numbers quoted in the text
- 4. constant of the proposition on other outputs
+ 4. the error at other points of the subspaces
  5. the largest possible error for small N by semidefinite performance estimation, between rbar^N and the product bound"""
 import sys, time
 import mpmath as mp

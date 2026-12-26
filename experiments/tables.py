@@ -27,20 +27,6 @@ for n in ("par_cyl", "par_term", "par_bdry", "ell2d_partial"):
     for d in json.load(open(os.path.join(R, "bounds", n + ".json"))): t = d["1e-06"]; L.append("&".join([NAME[n], fmt(d["mu"]), "%d" % d["observed"][-1], "%d" % t["new"], "%d" % t["half"], "%d" % t["super"] if t["super"] and t["super"] <= 300 else "--", "%d" % t["no_deflation"]]) + r"\\")
 L.append(r"\bottomrule\end{tabular}\end{table}"); open(os.path.join(P, "tab_bounds.tex"), "w").write("\n".join(L))
 
-L = [r"\begin{table}[t]\centering\caption{Bang-bang control ($\mu=0$): iterations (one forward and one adjoint solve each) until the certified gap relative to the value of $F$ is below the tolerance, for the continuation scheme (read off at the end of a stage) and for the conditional gradient method with exact line search; fraction of variables that the scheme leaves undecided at the end; disc.: discontinuous target. A dash means that the tolerance was not reached within about one minute or, for the conditional gradient method, 20\,000 iterations}\label{tab:bang}\small\setlength{\tabcolsep}{4pt}",
-     r"\begin{tabular}{llrrrrrrrrrr}\toprule &&&\multicolumn{4}{c}{continuation scheme}&\multicolumn{4}{c}{conditional gradient}\\ problem&target&unknowns&$10^{-2}$&$10^{-4}$&$10^{-6}$&$10^{-8}$&$10^{-2}$&$10^{-4}$&$10^{-6}$&$10^{-8}$&undec.\\\midrule"]
-for n, N, k, t, dof in (("ell2d_smoothcoef", 64, "rough", "elliptic", 63 ** 2), ("ell2d_smoothcoef", 128, "rough", "elliptic", 127 ** 2), ("ell2d_smoothcoef", 256, "rough", "elliptic", 255 ** 2), ("ell2d_smoothcoef", 128, "smooth", "elliptic", 127 ** 2), ("par_term", 32, "rough", "terminal obs.", 31 ** 2 * 32), ("par_cyl", 32, "rough", "distributed", 31 ** 2 * 32)):
-    d = json.load(open(os.path.join(R, "bangbang", "%s_%d_%s.json" % (n, N, k))))["stages"]; g = json.load(open(os.path.join(R, "bangbang", "condgrad_%s_%d_%s.json" % (n, N, k))))["iterations"]
-    L.append("&".join([t, {"rough": "disc."}.get(k, k), "%d" % dof] + [next(("%d" % a["steps"] for a in d if a["gap"] <= tol), "--") for tol in (1e-2, 1e-4, 1e-6, 1e-8)] + [str(g.get("%g" % tol, "--")) for tol in (1e-2, 1e-4, 1e-6, 1e-8)] + ["%.4f" % d[-1]["undecided"]]) + r"\\")
-L.append(r"\bottomrule\end{tabular}\end{table}"); open(os.path.join(P, "tab_bang.tex"), "w").write("\n".join(L))
-
-L = [r"\begin{table}[t]\centering\caption{Model problem with prescribed exponent $\kappa$ in \cref{str}, 20\,000 variables: iterations until the certified gap relative to $F(0)$ is below the tolerance}\label{tab:exponents}\small",
-     r"\begin{tabular}{lrrrrrrrr}\toprule &\multicolumn{4}{c}{continuation scheme}&\multicolumn{4}{c}{conditional gradient}\\ $\kappa$&$10^{-3}$&$10^{-5}$&$10^{-7}$&$10^{-9}$&$10^{-3}$&$10^{-5}$&$10^{-7}$&$10^{-9}$\\\midrule"]
-for k, lab in (("1", "$1$"), ("0.5", "$1/2$"), ("0.3333", "$1/3$")):
-    d = json.load(open(os.path.join(R, "bangbang", "exponents_%s.json" % k)))["tol"]
-    L.append("&".join([lab] + [str(d[q][i]) for i in (0, 1) for q in ("0.001", "1e-05", "1e-07", "1e-09")]) + r"\\")
-L.append(r"\bottomrule\end{tabular}\end{table}"); open(os.path.join(P, "tab_exponents.tex"), "w").write("\n".join(L))
-
 d = json.load(open(os.path.join(R, "linear.json"))); f = lambda x: "$1$" if x == 1 else "$10^{%d}$" % round(np.log10(x))
 L = [r"\begin{table}[t]\centering\caption{Linear systems $(\mu I+GG^*)y=-\mu b$ with ten outliers of size up to $s$ relative to the other eigenvalues: iterations until the squared energy norm of the error is reduced by $10^{-8}$, in double precision}\label{tab:linear}\small",
      r"\begin{tabular}{l" + "r" * len(d) + r"}\toprule $s$&" + "&".join(f(a["outliers"]) for a in d) + r"\\\midrule"]

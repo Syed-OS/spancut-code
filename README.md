@@ -16,7 +16,7 @@ when a product with `G` or its adjoint is expensive, for example the solution of
 - **No parameters to tune**, and an optional limit for the memory.
 
 One iteration uses one product with `G` and one with its adjoint. The method pays if products are expensive. If the matrices of the discretization or a hierarchy of grids are available,
-Newton methods are often faster (Tables 7 and 8 of the paper).
+Newton methods are often faster (Table 5 of the paper, Table SM11 of the supplement).
 
 ## Install
 

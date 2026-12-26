@@ -5,13 +5,13 @@ independently by `coqchk`.
 
 | file | content | paper |
 |---|---|---|
-| `Outliers.v` | inner product spaces, Bessel, Lemmas `coc`, `gain`, `step`(b), `tau`, `rec`, Corollary `gen` with the first bound, the abstract form of `ratefree` (`process_free`) and `relgap` (`relative_scalar`) | Sections 3, SM5 |
+| `Outliers.v` | inner product spaces, Bessel, Lemmas `coc`, `gain`, `step`(b), `tau`, `rec`, Corollary `gen` with the first bound, the abstract form of `ratefree` (`process_free`) and `relgap` (`relative_scalar`) | Sections 3, SM4 |
 | `Gap.v` | composite problem, Lemma `step`(a), Theorem `main` with the first bound of R_k, `ratefree`, `relgap`, number of iterations | Sections 2.1, 3 |
-| `Additive.v` | Proposition `additive`: all scalar inequalities, the polynomial p, the chain argument, final statements | Section SM4 |
-| `Spectrum.v` | second bound of R_k (constant C_k); Theorem `main` and Corollary `gen` with the full R_k | Sections 3, SM5 |
+| `Additive.v` | Proposition `additive`: all scalar inequalities, the polynomial p, the chain argument, final statements | Section SM3 |
+| `Spectrum.v` | second bound of R_k (constant C_k); Theorem `main` and Corollary `gen` with the full R_k | Sections 3, SM4 |
 | `Memory.v` | Theorem `mem` (q Ritz vectors, arbitrary resets) with Cauchy interlacing | Section 3, Limited memory |
-| `Recycling.v` | Proposition `warm`, Corollary `seq` | Sections 3, SM9 |
-| `Extra.v` | Corollary `extra` (only N' of the N iterations are those of Algorithm 1, the others arbitrary; covers proximal steps and directions from a preconditioner) with the full R_k, Proposition `proxstep` | Sections 3, SM8 |
+| `Recycling.v` | Proposition `warm`, Corollary `seq` | Sections 3, SM8 |
+| `Extra.v` | Corollary `extra` (only N' of the N iterations are those of Algorithm 1, the others arbitrary; covers proximal steps and directions from a preconditioner) with the full R_k, Proposition `proxstep` | Sections 3, SM7 |
 | `InstancesMemory.v` | an example in R^2 with a reset that discards a direction satisfies all hypotheses of Theorem `mem`; a sequence of problems for Corollary `seq` | - |
 | `Instances.v` | R^n satisfies the axioms used; two small examples satisfy all hypotheses, so the theorems are not vacuous | - |
 

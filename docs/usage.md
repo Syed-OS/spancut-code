@@ -19,7 +19,7 @@ Any object with
 | `M(y)` | optional: mass matrix of the observation space, `<Gx, y>_M = x . Gt(y)` |
 
 The Euclidean product of `x` has to be the inner product of the control space; scale the unknowns with the square root of the (lumped) mass matrix.
-`Gt` has to be the adjoint of the discrete `G` (discretize, then transpose). The certificate is only as good as the two products; Theorem SM13.1 of the paper has a bound for inexact ones.
+`Gt` has to be the adjoint of the discrete `G` (discretize, then transpose). The certificate is only as good as the two products; Theorem SM12.1 of the supplement of the paper has a bound for inexact ones.
 
 ## The call
 
@@ -46,6 +46,6 @@ that one expects. On three parabolic problems with a fixed storage of K vectors 
 
 ## Limits
 
-- `mu > 0` is needed by the solver. For `mu = 0` use the regularized sequence of Theorem SM11.2.
+- `mu > 0` is needed by the solver.
 - The model step solves a dense problem of the size of the memory by a semismooth Newton method; for cheap products (small dense matrices) it dominates the time.
 - `fem.py`, `newton.py` and `rivals.py` are the test problems and the methods for comparison of the paper. They need dolfinx, petsc4py, pyamg or numba and are not a supported interface.
