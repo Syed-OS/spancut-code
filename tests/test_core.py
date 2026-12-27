@@ -173,3 +173,24 @@ def test_first_model_step_with_a_huge_outlier():
         r = spancut(op, d, 1e-5, np.zeros(n), np.ones(n), tols=(1e-6,), maxsteps=300)
         assert r.gap <= 1e-6 * r.U and r.U < 10 * (.5 * np.sum((B @ np.full(n, .6) - d) ** 2) + .5e-5 * .36 * n); its.append(r.steps)
     assert its[1] <= its[0] + 6
+
+
+def test_inexact_step_without_new_direction():
+    """min 1/2 (x1 + x2 - 3)^2 + 1/2 |x|^2 with x1 <= 0.992: S is the whole space after the first step, and with the default accuracy of the
+    model step the gap is still 2e-5; the solver has to solve the model step more accurately instead of stopping."""
+    A = np.array([[1., 1.]])
+    for prox in (False, True):
+        r = spancut(Mat(A), np.array([3.]), 1., np.array([-2., -2.]), np.array([.992, 2.]), tols=(1e-6,), prox=prox)
+        assert r.converged and r.gap <= 1e-6 * r.U and np.allclose(r.x, [.992, 1.004], atol=2e-3)
+    r = spancut(Mat(np.diag(np.arange(1., 9.))), np.ones(8), 1e-3, np.full(8, -9.), np.full(8, 9.), tols=(1e-10,), maxsteps=2)
+    assert not r.converged and r.gap > 1e-10 * r.U
+
+
+def test_first_step_without_new_direction_and_negative_values():
+    q = 2 ** -.5; e = .008; A = np.array([[q, 1, 0], [q, 0, 1.]])      # the first step adds nothing to S; numeric `enrich` is initialized later
+    r = spancut(Mat(A), np.full(2, 3 * q), 1., np.full(3, -5.), np.array([1 - e, (1 + e / 4) * q, 5.]), tols=(1e-10,), enrich=.5)
+    assert r.converged
+    A = np.array([[.5, 0, -.5, 1, 0, 1]]); l = np.array([-.6, -1.7, -.9, -1.3, -.7, -.6]); u = np.array([.9, 1.9, .8, .6, .2, 1.1])
+    box = Box(.01, l, u, np.array([.9, 1.2, -.6, 1.5, .2, -.1]), 0.)   # linear term: F < 0 at x0
+    r = spancut(Mat(A), np.array([2.1]), .01, r=box, tols=(1e-6,), x0=np.array([-.6, -1.2, -.8, -1.3, .2, .7]), maxsteps=150)
+    assert r.U < 0 and r.L <= r.U and r.gap <= 1e-6 * abs(r.U)

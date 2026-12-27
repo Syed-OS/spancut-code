@@ -58,7 +58,8 @@ The code and the Coq files use the short names on the left.
 | `chain` | Lemma SM11.3 |
 | `nofix` | Corollary SM11.4 |
 | `opt` | Corollary SM11.5 |
-| `dims` | Remark SM11.7 |
-| `fixed` | Theorem SM11.8 |
+| `budget` | Remark SM11.7 |
+| `dims` | Remark SM11.8 |
+| `fixed` | Theorem SM11.9 |
 | `cert` | Theorem SM12.1 |
 | `interp` | Lemma SM29.1 |

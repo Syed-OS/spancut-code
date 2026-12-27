@@ -26,7 +26,7 @@ for name, box in (("with bounds, about 70 % active", .5), ("without bounds", 1e9
                 except rv.Done:
                     pass
                 row.append(next((c for c, v in r.err if v <= 1e-8), np.inf))
-            C.append(row)
+            C.append([float(c) for c in row])
         print("%-32s s = 1e%d   nonlinear CG %6g   Algorithm 1 (certified gap) %4d" % (name, e, np.median(C, 0).min(), np.median(A1)), flush=True)
-        OUT.append(dict(bounds=box < 1, factor=10. ** e, ncg=float(np.median(C, 0).min()), alg=float(np.median(A1))))
+        OUT.append(dict(bounds=box < 1, factor=10. ** e, ncg=float(np.median(C, 0).min()), alg=float(np.median(A1)), runs=dict(variants=SET, ncg=[[c if np.isfinite(c) else None for c in row] for row in C], alg=[int(a) for a in A1])))
 json.dump(OUT, open(os.path.join(H, "../../results/outliers_ncg_control.json"), "w"), indent=1)

@@ -1,5 +1,7 @@
 """Outlier insensitivity: k = 10 singular values of G are multiplied by a growing factor; box constraints stay active.
-Iterations to a certified relative gap of 1e-8 for full memory, plain window, Ritz resets, and FISTA with adaptive restart (true error), against the bounds."""
+Iterations to a certified relative gap of 1e-8 for full memory, plain window, Ritz resets, and FISTA with adaptive restart (true error, optimal value from a
+run to the gap 1e-12), against the guarantee: smallest N + 1 for which Theorem main gives g_{N+1} <= tol F*, from the bound with g_1 = F(0) - L_1 (rate) or the
+one without it (ratefree), over all k; N + 1 because the algorithm tests U_{t+1} - L_t <= g_t.  Medians of three instances; `runs`: the single values."""
 import os, sys, json, numpy as np
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "../../src"))
 from spancut import spancut, Box
@@ -37,10 +39,12 @@ if __name__ == "__main__":
             A, b, mu, l, u, s = problem(seed, k, 10. ** e); lam = 1 + s ** 2 / mu; row = {}
             for name, kw in (("full", {}), ("window 10", dict(window=10)), ("window 40", dict(window=40)), ("ritz 10+1", dict(window=1, thick=10)), ("ritz 10+10", dict(window=10, thick=10)), ("ritz 5+10", dict(window=10, thick=5))):
                 r = spancut(Op(A), b, mu, l, u, tols=(tol,), maxsteps=3000, inner=1e-3, **kw); row[name] = r.steps
-                if name == "full": F = r.L; g1 = (r.hist[0][2] - r.hist[0][3]) / F; act = np.mean((r.x <= l + 1e-6) | (r.x >= u - 1e-6))
-            lg = np.log(max(g1, 1) / tol); K = np.arange(60); D = np.r_[0, np.cumsum(np.log(lam[:60]))][:60] - K * np.log(lam[:60])
-            row["bound 2k"] = float(np.min(2 * K + .5 + (1 + np.sqrt(1 + 8 * lam[:60])) / 4 * lg)); row["bound D_k/2"] = float(np.min(D / 2 + np.sqrt(lam[:60]) * lg))
+                if name == "full": L1 = r.hist[0][3]; act = np.mean((r.x <= l + 1e-6) | (r.x >= u - 1e-6))
+            F = spancut(Op(A), b, mu, l, u, tols=(1e-12,), maxsteps=1000, inner=1e-4).L
+            K = np.arange(60); P = lam[:60]; TH = (1 + np.sqrt(1 + 8 * P)) / 4
+            row["rate"] = float(np.min(2 * K + .5 + TH * np.log((.5 * b @ b - L1) / (tol * F)))); row["ratefree"] = float(np.min(2 * K + 2.5 + TH * np.log(2 * (K + 1) * P * (F - L1) / (tol * F))))
+            row["guarantee"] = int(np.ceil(min(row["rate"], row["ratefree"]))) + 1
             row["fista"] = fista(Op(A), b, Box(mu, l, u), lam[0] * mu, F, tol, 20000) if e <= 2 else None
             row["active"] = float(act); rows.append(row)
-        med = {q: (float(np.median([w[q] for w in rows])) if rows[0][q] is not None else None) for q in rows[0]}; out.append(dict(factor=10. ** e, **med)); print(out[-1], flush=True)
+        med = {q: (float(np.median([w[q] for w in rows])) if rows[0][q] is not None else None) for q in rows[0]}; print(dict(factor=10. ** e, **med), flush=True); out.append(dict(factor=10. ** e, **med, runs=rows))
     json.dump(out, open(os.path.join(os.path.dirname(__file__), "../../results/outliers.json"), "w"), indent=1)

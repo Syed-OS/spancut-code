@@ -20,6 +20,7 @@ Every script starts with a description and its usage. The results are stored in 
 | Table 6, Figure SM3 (choice of mu) | `cluster/drive.py` with `application/run_path.py` | `cluster/application` |
 | Table SM1 (linear systems) | `linear/linear.py` | `linear.json` |
 | Table SM2 (integral equations) | `linear/integral.py` | `integral.json` |
+| Section SM14, last paragraph (influence of rounding errors) | `linear/order.py` | `integral_order.json` |
 | Table SM3 (logistic regression) | `smooth/logistic.py`, `logistic_real.py` | `logistic*.json` |
 | Table SM4, Figure SM1 (memory) | `memory/memory.py` | `memory`, `histories.json` |
 | Table SM5 (sequences) | `sequences/sequences.py` | `sequences` |

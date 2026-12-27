@@ -68,5 +68,5 @@ if __name__ == '__main__':
             row["subspace"], row["inner"] = subspace(C, f, tol, fs)
             row.update(competitors(C, f, tol, fs))
             K = np.arange(60); row["bound"] = float(np.min(2 * K + .5 + (1 + np.sqrt(1 + 8 * lam[:60])) / 4 * np.log(2 / tol))); rows.append(row)
-        med = {q: (float(np.median([r[q] for r in rows])) if all(r[q] is not None for r in rows) else None) for q in rows[0]}; out.append(dict(factor=F, **med)); print(out[-1], flush=True)
+        med = {q: (float(np.median([r[q] for r in rows])) if all(r[q] is not None for r in rows) else None) for q in rows[0]}; print(dict(factor=F, **med), flush=True); out.append(dict(factor=F, **med, runs=rows))
     json.dump(out, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../results/logistic.json"), "w"), indent=1)

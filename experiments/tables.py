@@ -34,9 +34,9 @@ for k, t in (("cg", "conjugate gradients"), ("full", r"\cref{alg}, full memory")
 L.append(r"\bottomrule\end{tabular}\end{table}"); open(os.path.join(P, "tab_linear.tex"), "w").write("\n".join(L))
 
 d = json.load(open(os.path.join(R, "integral.json")))
-L = [r"\begin{table}[t]\centering\caption{Tikhonov regularization of discretized integral equations of the first kind, $n=1000$, $\nrm G=1$: iterations until the squared energy norm of the error is reduced by $10^{-8}$, in double precision. Resets to $q$ Ritz vectors take place in every iteration. A dash means more than 1500. Last columns: guarantees of \cref{main} and of \cref{mem} for $q=20$}\label{tab:integral}\small",
+L = [r"\begin{table}[t]\centering\caption{Tikhonov regularization of discretized integral equations of the first kind, $n=1000$, $\nrm G=1$: iterations until the squared energy norm of the error is reduced by $10^{-8}$, in double precision. Resets to $q$ Ritz vectors take place in every iteration. A dash means more than 1500. Last columns: guarantees for the same error by \cref{main} (from \cref{ratedual}) and, for $q=20$, by \cref{mem} (from \cref{memrate} or \cref{memfree})}\label{tab:integral}\small",
      r"\begin{tabular}{llrrrrrrrr}\toprule &&conj.&full&\multicolumn{4}{c}{$q$ Ritz vectors}&\multicolumn{2}{c}{guarantee}\\ problem&$\mu$&grad.&memory&20&10&5&0&full&20\\\midrule"]
-for a in d: L.append("&".join([a["problem"], fmt(a["mu"])] + ["%d" % a[k] if a[k] else "--" for k in ("cg", "full", "q20", "q10", "q5", "q0")] + ["%d" % np.ceil(a["main"]), "%d" % np.ceil(a["mem20"])]) + r"\\")
+for a in d: L.append("&".join([a["problem"], fmt(a["mu"])] + ["%d" % a[k] if a[k] else "--" for k in ("cg", "full", "q20", "q10", "q5", "q0")] + ["%d" % a["main"], "%d" % a["mem20"]]) + r"\\")
 L.append(r"\bottomrule\end{tabular}\end{table}"); open(os.path.join(P, "tab_integral.tex"), "w").write("\n".join(L))
 
 d = json.load(open(os.path.join(R, "logistic.json"))); e = json.load(open(os.path.join(R, "logistic_real.json")))

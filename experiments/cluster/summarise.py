@@ -40,7 +40,7 @@ APP = (('Nested', 'S', ('spancut,nested',), r'\cref{alg}, nested iteration, noth
        ('Every', 'R', (KEEP + ',ml.5',), 'the same, two-level direction in every iteration (no bound)'),
        ('Reduced', 'N', ('newton,delta,eta.3', 'newton,delta,eta.1'), 'Newton, reduced problem'),
        ('ReducedTwo', 'P', ('newton,delta,eta.3,ml.2,finest,ctol1e-1',), 'Newton, reduced problem, two-level preconditioner'),
-       ('Schur', 'N', ('schur,dilu1', 'schur,dilu4', 'schur,chol1', 'schur,chol1,eta.3'), 'Newton, Schur complement'))
+       ('Schur', 'N', ('schur,dilu1', 'schur,dilu4', 'schur,chol1'), 'Newton, Schur complement'))   # schur,chol1,eta.3 was run, too, but is the same (.3 is the default)
 APPNAME = dict(par_partial=('Partial', 'partial obs.'), par_cyl=('Cyl', 'distributed'))
 WORD = 'no one two three four five six seven eight nine ten eleven twelve'.split()
 word = lambda n: WORD[n] if n < len(WORD) else str(n)

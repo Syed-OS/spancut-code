@@ -1,6 +1,6 @@
 # SpanCut
 
-Code, raw results and formal proofs for the paper
+Code, results and formal proofs for the paper
 
 > Syed Mahir Ahamed, *Certified subspace minimization for control-constrained problems: outlying singular values cost at most two iterations each*, 2026.
 
@@ -62,7 +62,7 @@ print(R.solves)        # number of products
 | `examples`, `docs` | a first example, description of all options |
 | `tests` | tests of the package and of the theorems on small problems |
 | `experiments` | the scripts of all experiments; [experiments/README.md](experiments/README.md) lists the script and the data of every table and figure |
-| `results` | raw results behind all tables and figures |
+| `results` | results behind all tables and figures; for the random test problems with outliers and the logistic regression the medians and the values of the single runs |
 | `theory/formal` | Coq proofs of the main theorems, see [theory/formal/README.md](theory/formal/README.md) |
 | `theory/checks` | numerical tests of the theorems, see [theory/README.md](theory/README.md) |
 

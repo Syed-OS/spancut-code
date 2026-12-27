@@ -25,7 +25,7 @@ def outliers():
     line(ax, x, [a["ncg"] / 2 for a in C if a["bounds"]], "ncg")
     ax.plot(x, [a["ncg"] / 2 for a in C if not a["bounds"]], "--", color=S["ncg"][0], marker="v", ms=4.5, lw=1.2, mfc="white", mew=.9, label="the same without bounds")
     for k, q in (("fista", "fista"), ("win", "window 10"), ("ritz", "ritz 10+1"), ("full", "full")): line(ax, x, [a[q] if a[q] else np.nan for a in d], k)
-    ax.plot(x, [a["bound 2k"] for a in d], color=MUT, lw=1, ls=":"); ax.text(x[-1], d[-1]["bound 2k"] * 1.1, "guarantee", ha="right", va="bottom", color=MUT, fontsize=7)
+    ax.plot(x, [a["guarantee"] for a in d], color=MUT, lw=1, ls=":"); ax.text(x[-1], d[-1]["guarantee"] * 1.1, "guarantee", ha="right", va="bottom", color=MUT, fontsize=7)
     ax.set_xscale("log"); ax.set_yscale("log"); ax.set_ylim(8, 5e5); ax.set_xlabel(r"factor by which the ten largest $\sigma_i$ are enlarged"); ax.set_ylabel("iterations to relative gap $10^{-8}$")
     ax.legend(frameon=False, fontsize=7, loc="upper right", bbox_to_anchor=(1.02, 1.04), ncol=2, columnspacing=1.2, handlelength=2.6); fig.tight_layout(pad=.4); fig.savefig(os.path.join(F, "outliers.pdf")); png(fig, "f1")
 

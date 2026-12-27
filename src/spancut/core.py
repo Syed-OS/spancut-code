@@ -235,7 +235,7 @@ class Model:
             y = x - self.xD; y[self.W] = 0.0
             if not y.any():
                 return c, x, L, g
-            self.rad *= 3; self._build(q, self.rad)
+            self.rad = max(3 * self.rad, 1e-12); self._build(q, self.rad)
 
 
 @dataclass
@@ -252,6 +252,7 @@ class Result:
     log: list = field(default_factory=list)       # per step: h_t, p_t, delta_t, reset flag (if track=True)
     mem: object = None
     newton: int = 0
+    converged: bool = False            # every tolerance was reached by the certified gap
 
     @property
     def gap(self):
@@ -260,9 +261,10 @@ class Result:
 
 def spancut(op, b, mu, l=None, u=None, tols=(1e-6,), window=0, thick=0, x0=None, mem=None, r=None,
             add_b=False, maxsteps=500, inner=3e-2, track=False, relative=True, hull=0, enrich=None, pairs=0, work=0.3, direction=None, prox=False):
-    """Run SpanCut until the certified gap U-L is below every tolerance in `tols` (relative to U if relative=True).
+    """Run SpanCut until the certified gap U-L is below every tolerance in `tols` (relative to U if relative=True); then
+    `converged` is True.  Otherwise (maxsteps, or rounding errors) it is False, and U, L are the bounds that were reached.
 
-    window=0 : full memory.  window=m : every m steps S is reset to span{y_t, G xh_{t+1} - b, v_{t+1}} plus the `thick`
+    window=0 : full memory.  window=m : in the (regular) steps 1, m+1, 2m+1, ... S is reset to span{y_t, G xh_{t+1} - b, v_{t+1}} plus the `thick`
     leading Ritz vectors of GG* on S (thick restart).  mem : reuse a Memory from an earlier problem with the same G.
     work : size of the working set of the model solver (affects time only, not the result).
     inner : the model step is solved until its error is below inner^2 * gap.  hull=j : average over the last j iterates.
@@ -293,7 +295,7 @@ def spancut(op, b, mu, l=None, u=None, tols=(1e-6,), window=0, thick=0, x0=None,
     mem.add(rh)
     U = 0.5 * dot(rh, rh) + r(xh); L = -np.inf; ybest = None
     nb = np.sqrt(dot(b, b)); tols = sorted(tols, reverse=True)
-    res = Result(xh, U, L, None, 0, 0, mem=mem); c = np.zeros(mem.k); X, R = [], []; nenr = 0; kept = []; model = Model(mem, r); gb = np.zeros(0); eta = None; nprox = 0
+    res = Result(xh, U, L, None, 0, 0, mem=mem); c = np.zeros(mem.k); X, R = [], []; nenr = 0; kept = []; model = Model(mem, r); gb = np.zeros(0); eta = None; nprox = 0; Lam = None
     for t in range(1, maxsteps + 1):
         k = mem.k; gb = np.r_[gb, [mem.MV[i] @ b for i in range(len(gb), k)]] if len(gb) else mem.coef(b)
         c = np.r_[c, np.zeros(k - len(c))]
@@ -347,8 +349,11 @@ def spancut(op, b, mu, l=None, u=None, tols=(1e-6,), window=0, thick=0, x0=None,
             delta = mem.add(rn, coef=cp - gp)
         else:
             delta = mem.add(direction(rn - c @ mem.V[:k], x))
-        if delta == 0 and regular:                  # x minimizes F up to rounding
-            break
+        if delta == 0 and regular:                  # nothing to add to S: x minimizes F if the model step was exact
+            if ng <= 3e-13 * nb or inner < 1e-12:
+                break
+            inner *= 1e-2                             # otherwise the error lies in S, and the model step is solved more accurately
+            continue
         cv = np.zeros(mem.k); cv[-1] = 1.0            # coordinates of the new direction v
         if reset:
             pad = lambda v, z=0.0: np.r_[v, z]
@@ -365,7 +370,7 @@ def spancut(op, b, mu, l=None, u=None, tols=(1e-6,), window=0, thick=0, x0=None,
             kept = [(pp, q.T @ pad(a, np.zeros(q.shape[0] - len(a))), q.T @ pad(f, np.zeros(q.shape[0] - len(f)))) for pp, a, f in kept]
         if track or enrich:
             ct, p = _conjugate(mem, mu, cv)
-            if t == 1:
+            if Lam is None:
                 Lam = max(np.log(gap / tols[-1]), 0)
             do = enrich == "always" or (bool(enrich) and nenr + 1 <= enrich * np.sqrt(p) * Lam)
             if do:                                    # S <- S + T_S v,  T_S v = A vt  (vt = v made A-conjugate to S)
@@ -381,6 +386,7 @@ def spancut(op, b, mu, l=None, u=None, tols=(1e-6,), window=0, thick=0, x0=None,
                 res.log.append((delta ** 2 / (dr2 + mu * (dx @ dx)), p, delta, bool(reset), bool(do)))
     res.x, res.U, res.L, res.y, res.solves, res.steps, res.enriched = xh if direction is None else xb, U, L, ybest, op.cnt - c0, t, nenr
     res.newton = model.newton + nprox
+    res.converged = not tols
     return res
 
 
