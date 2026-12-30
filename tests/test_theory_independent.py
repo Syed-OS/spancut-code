@@ -1,4 +1,4 @@
-"""Independent numerical check of every displayed inequality of the theory section.
+"""Independent numerical check of the basic inequalities behind Section 3 of the paper.  The numbers in the comments are internal ones.
 
 Self-contained: own primal active-set box-QP solver, own implementation of the method
 (window m or full memory), own evaluation of h_t, p_t, theta.  Nothing is imported from the package.

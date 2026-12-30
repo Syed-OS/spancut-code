@@ -8,10 +8,10 @@ duration of the jobs. These few runs (single, on a busy computer) showed for the
 
 ## Why
 
-1. The times in the paper come from one or two runs per method; repeated runs differ by up to 23 %. An internal review of the paper asked for five passes on a machine
+1. The times in the paper come from one or two runs per method; repeated runs differ by up to 23 %. Therefore five passes on a machine
    without other work, median and spread.
 2. In the present tests a time step takes a few milliseconds, so that dense linear algebra is a large part of the work and a small number of PDE solves
-   does not show in the time. The review asked for problems with expensive solves: three dimensions, coefficients that depend on time.
+   does not show in the time. Problems with expensive solves are needed: three dimensions, coefficients that depend on time.
 
 ## Job `table` (one process, one thread)
 
